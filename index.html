@@ -77,7 +77,23 @@
   ul.legend .sw.teal{background:#2f6d6a}
   ul.legend .sw.clay{background:#8a3f2b}
   ul.legend .sw.dash{background:repeating-linear-gradient(90deg,#8a3f2b 0 6px,transparent 6px 10px)}
+  .gallery{display:grid; gap:1rem; margin:1.1rem 0 1.4rem}
+  .gallery figure{margin:0; background:#fffdf8; border:1px solid var(--hair); border-radius:.9rem; overflow:hidden}
+  .gallery img{display:block; width:100%; height:12.5rem; object-fit:cover; background:#e7dfd0}
+  .gallery figcaption{padding:.7rem .85rem .85rem; font-size:.9rem; line-height:1.65; color:var(--ink2)}
+  .gallery .credit{display:block; margin-top:.45rem; font-size:.78rem; color:#8b8574; line-height:1.6}
+  .gallery .credit a{color:var(--teal)}
+  h3.sub{margin:1.8rem 0 .2rem; font-size:1.05rem; color:var(--clay)}
+  ul.docs{list-style:none; padding:0; margin:.9rem 0 0; display:grid; gap:.7rem}
+  ul.docs li{border:1px solid var(--hair); border-radius:.7rem; padding:.8rem .9rem; background:#fffdf8}
+  ul.docs .dt{display:block; font-size:.78rem; font-weight:700; color:var(--gold); margin-bottom:.2rem}
+  ul.docs a{font-weight:700; color:var(--teal); text-decoration:none; border-bottom:1px solid rgba(47,109,106,.35)}
+  ul.docs p{margin:.3rem 0 0; font-size:.9rem; line-height:1.7; color:var(--ink2)}
   @media (min-width:48rem){
+    .gallery{grid-template-columns:1fr 1fr}
+    .gallery img{height:14rem}
+    .gallery figure:last-child:nth-child(odd){grid-column:1 / -1}
+    .gallery figure:last-child:nth-child(odd) img{height:17rem}
     body{font-size:1.12rem}
     .wrap{padding:2.6rem 2rem 5.5rem}
     h1{font-size:2.55rem}
@@ -120,7 +136,8 @@
     <li><a href="#heroes">أبطال أكتوبر</a></li>
     <li><a href="#taba">إلى طابا</a></li>
     <li><a href="#losses">الخسائر</a></li>
-    <li><a href="#sources">المصادر</a></li>
+    <li><a href="#gallery">صور ووثائق</a></li>
+      <li><a href="#sources">المصادر</a></li>
   </ul>
 </nav>
 
@@ -284,6 +301,50 @@
   <div class="note">
     <strong>الأرقام تقديرات</strong>
     <p>المصادر الرسمية والدراسات المستقلة تختلف في حصيلة القتلى. النطاقات هنا من ويكيبيديا الإنجليزية، وتستخدم كمدى لا كرقم واحد.</p>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2><span class="kicker">المصدر والحقوق</span>صور ووثائق</h2>
+  <p>كل صورة هنا مذكور تحتها مصدرها ورخصة استخدامها، وكل وثيقة مربوطة بنصها المنشور عند جهة رسمية. الصور كلها ملكية عامة ما عدا واحدة، وهي مذكورة برخصتها، ولا صورة منها لعمل فني معاصر.</p>
+  <div class="gallery">
+    <figure>
+      <img src="photos/canal-ismailia.jpg" alt="القناة عند الإسماعيلية من الجو والتحصينات على الضفة الشرقية" width="900" height="820" loading="lazy">
+      <figcaption>القناة عند الإسماعيلية من الجو، والتحصينات على الضفة الشرقية.
+        <span class="credit">أرشيف وكالة المخابرات المركزية الأمريكية، ملكية عامة، عبر <a href="https://commons.wikimedia.org/wiki/File:Suez_Canal_Near_Ismailia,_Egypt_-_Flickr_-_The_Central_Intelligence_Agency.jpg">ويكيميديا كومنز</a>.</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="photos/barlev-1970.jpg" alt="موقع من خط بارليف على ضفة القناة سنة 1970" width="900" height="602" loading="lazy">
+      <figcaption>موقع من خط بارليف على ضفة القناة في نوفمبر ١٩٧٠، قبل الحرب بثلاث سنوات.
+        <span class="credit">وحدة الناطق باسم الجيش الإسرائيلي، رخصة CC BY-SA 3.0، عبر <a href="https://commons.wikimedia.org/wiki/File:Bar_Lev_Line,_November_1970.jpg">ويكيميديا كومنز</a>.</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="photos/barlev-prisoners.jpg" alt="أسيران إسرائيليان في أحد حصون خط بارليف" width="800" height="756" loading="lazy">
+      <figcaption>أسيران إسرائيليان في أحد حصون خط بارليف (موقع «الرصيف»)، ١٣ أكتوبر ١٩٧٣.
+        <span class="credit">ملكية عامة، عبر <a href="https://commons.wikimedia.org/wiki/File:Bar_Lev_line_with_prisoners.jpg">ويكيميديا كومنز</a>؛ والمصدر المذكور في الملف كتاب لجمال حماد عن المعارك على الجبهة المصرية.</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="photos/captured-tanks.jpg" alt="دبابات مستولى عليها يصلحها الجيش الإسرائيلي" width="800" height="790" loading="lazy">
+      <figcaption>دبابات استولى عليها الجيش الإسرائيلي، ويصلحها بعد المعارك.
+        <span class="credit">أرشيف وكالة المخابرات المركزية الأمريكية، ملكية عامة، عبر <a href="https://commons.wikimedia.org/wiki/File:Captured_Tanks_-_Flickr_-_The_Central_Intelligence_Agency.jpg">ويكيميديا كومنز</a>.</span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <h3 class="sub">وثائق</h3>
+  <ul class="docs">
+    <li><span class="dt">٢٢ نوفمبر ١٩٦٧</span><a href="https://docs.un.org/ar/S/RES/242(1967)">قرار مجلس الأمن ٢٤٢</a><p>القرار الذي طالب بالانسحاب من الأراضي التي احتُلت في ١٩٦٧، ولم يُنفَّذ. النص العربي على موقع الأمم المتحدة.</p></li>
+    <li><span class="dt">٢٢ أكتوبر ١٩٧٣</span><a href="https://docs.un.org/ar/S/RES/338(1973)">قرار مجلس الأمن ٣٣٨</a><p>قرار وقف إطلاق النار الذي صدر في الأسبوع الثالث من الحرب. النص العربي على موقع الأمم المتحدة.</p></li>
+    <li><span class="dt">٢٥ أكتوبر ١٩٧٣</span><a href="https://docs.un.org/ar/S/RES/340(1973)">قرار مجلس الأمن ٣٤٠</a><p>القرار الذي صدر بعد استمرار القتال، ودخل وقف النار حيز التنفيذ فعليًا بعده. النص العربي على موقع الأمم المتحدة.</p></li>
+    <li><span class="dt">٢٦ مارس ١٩٧٩</span><a href="https://ar.wikisource.org/wiki/%D9%85%D8%B9%D8%A7%D9%87%D8%AF%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85_%D8%A8%D9%8A%D9%86_%D9%85%D8%B5%D8%B1_%D9%88%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84">معاهدة السلام بين مصر وإسرائيل</a><p>نص المعاهدة بالعربية على ويكي مصدر. النسخة الرسمية في مجموعة معاهدات الأمم المتحدة.</p></li>
+    <li><span class="dt">٢٩ سبتمبر ١٩٨٨</span><a href="https://legal.un.org/riaa/cases/vol_XX/1-118.pdf">حكم تحكيم طابا</a><p>حكم هيئة التحكيم الخمسية في نزاع العلامات الحدودية في طابا، منشور في تقارير أحكام التحكيم الدولية للأمم المتحدة، بالإنجليزية والفرنسية (ملف PDF).</p></li>
+  </ul>
+  <div class="note">
+    <strong>ليه الروابط مش نصوص</strong>
+    <p>الوثائق هنا مربوطة بمصدرها الرسمي بدل ما ننقل نصها عندنا، عشان النسخة اللي تقراها تكون هي المنشورة عند الأمم المتحدة. أما الصور فمنسوخة عندنا لأنها ملكية عامة أو برخصة تسمح بذلك، ومصدر كل واحدة مكتوب تحتها.</p>
   </div>
 </section>
 
