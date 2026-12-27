@@ -11,60 +11,76 @@
 <meta property="og:locale" content="ar_EG">
 <style>
   :root{
-    --ink:#251f21; --ink2:#585254; --paper:#faf7f4; --card:#ffffff;
-    --hair:#e7e2dd; --teal:#2f6f62; --note:#f2ece6;
-    --max:44rem;
+    --ink:#1c2320; --ink2:#5c6157; --paper:#f6f1e7; --card:#fffdf8;
+    --hair:#e3dac9; --teal:#1f5d55; --teal-soft:#e8f0ed;
+    --gold:#a5762b; --clay:#8a3f2b; --note:#f5ead6; --note-edge:#c99a3f;
+    --max:43rem;
   }
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
   body{
     margin:0; background:var(--paper); color:var(--ink);
-    font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,"Helvetica Neue",Arial,sans-serif;
-    font-size:1.0625rem; line-height:1.9;
+    font-family:"Noto Naskh Arabic","Al Nile","Geeza Pro","Traditional Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+    font-size:1.08rem; line-height:2.05; letter-spacing:.002em;
+    -webkit-font-smoothing:antialiased;
   }
-  .wrap{max-width:var(--max); margin:0 auto; padding:1.5rem 1.25rem 4rem}
-  header.top{padding-top:2rem}
-  h1{font-size:1.9rem; line-height:1.35; margin:0 0 .5rem; letter-spacing:-.01em}
-  .dates{color:var(--teal); font-weight:600; margin:0 0 1rem; font-size:.95rem}
-  .lead{color:var(--ink2); margin:0 0 1.75rem; font-size:1.05rem}
-  h2{font-size:1.3rem; margin:2.75rem 0 .75rem; line-height:1.4}
-  h2 .kicker{display:block; font-size:.8rem; font-weight:400; color:var(--ink2); letter-spacing:.02em; margin-bottom:.25rem}
-  p{margin:0 0 1rem}
-  a{color:var(--teal)}
-  a:focus-visible, button:focus-visible{outline:2px solid var(--teal); outline-offset:3px}
-  .strip{display:flex; gap:.75rem; overflow-x:auto; margin:0 -1.25rem 1rem; padding:0 1.25rem .5rem; scroll-snap-type:x mandatory}
-  .strip figure{margin:0; flex:0 0 78%; max-width:22rem; scroll-snap-align:start}
-  .strip img{display:block; width:100%; height:15rem; object-fit:cover; border-radius:.75rem; background:#e9e4df}
-  .credit{color:var(--ink2); font-size:.8rem; margin:0 0 1.5rem}
-  nav.toc{margin:0 0 .5rem; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); padding:.9rem 0}
-  nav.toc h2{font-size:.85rem; font-weight:400; color:var(--ink2); margin:0 0 .4rem}
-  nav.toc ul{list-style:none; display:flex; flex-wrap:wrap; gap:.4rem .9rem; margin:0; padding:0; font-size:.95rem}
+  .wrap{max-width:var(--max); margin:0 auto; padding:1.6rem 1.25rem 4.5rem}
+  header.top{padding:2rem 0 .5rem; border-bottom:1px solid var(--hair)}
+  h1{font-size:2rem; line-height:1.35; margin:0 0 .55rem; letter-spacing:-.005em; font-weight:700}
+  .dates{color:var(--teal); font-weight:700; margin:0 0 1rem; font-size:.98rem}
+  .lead{color:var(--ink2); margin:0 0 1.6rem; font-size:1.06rem}
+  h2{font-size:1.34rem; margin:0 0 .9rem; line-height:1.45; font-weight:700}
+  h2 .kicker{display:block; font-size:.8rem; font-weight:700; color:var(--gold); letter-spacing:.06em; margin-bottom:.3rem}
+  p{margin:0 0 1.05rem}
+  a{color:var(--teal); text-underline-offset:.2em}
+  a:hover{color:var(--clay)}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--teal); outline-offset:3px; border-radius:4px}
+  section{padding:2.1rem 0 .4rem; border-bottom:1px solid var(--hair)}
+  section:last-of-type{border-bottom:0}
+  .strip{display:flex; gap:.75rem; overflow-x:auto; margin:0 -1.25rem 1rem; padding:.4rem 1.25rem .6rem; scroll-snap-type:x mandatory}
+  .strip figure{margin:0; flex:0 0 80%; max-width:22rem; scroll-snap-align:start}
+  .strip img{display:block; width:100%; height:15rem; object-fit:cover; border-radius:.9rem; background:#e7dfd0; box-shadow:0 1px 2px rgba(28,35,32,.08)}
+  .credit{color:var(--ink2); font-size:.8rem; margin:.2rem 0 1.6rem}
+  nav.toc{margin:0; padding:1rem 0 .4rem; border-bottom:1px solid var(--hair)}
+  nav.toc h2{font-size:.82rem; font-weight:700; color:var(--ink2); margin:0 0 .55rem; letter-spacing:.04em}
+  nav.toc ul{list-style:none; display:flex; flex-wrap:wrap; gap:.45rem; margin:0; padding:0; font-size:.92rem}
+  nav.toc a{display:inline-block; padding:.25rem .7rem; border:1px solid var(--hair); border-radius:999px; background:var(--card); text-decoration:none; color:var(--ink2)}
+  nav.toc a:hover{border-color:var(--teal); color:var(--teal); background:var(--teal-soft)}
   dl.facts{margin:0; border-top:1px solid var(--hair)}
-  dl.facts > div{display:flex; gap:1rem; justify-content:space-between; padding:.7rem 0; border-bottom:1px solid var(--hair)}
+  dl.facts > div{display:flex; gap:1rem; justify-content:space-between; padding:.75rem .6rem; border-bottom:1px solid var(--hair)}
+  dl.facts > div:nth-child(odd){background:rgba(227,218,201,.28)}
   dl.facts dt{color:var(--ink2); flex:0 0 45%}
-  dl.facts dd{margin:0; text-align:left; flex:1 1 auto; font-weight:600}
-  ol.timeline{list-style:none; counter-reset:step; margin:0; padding:0; border-top:1px solid var(--hair)}
-  ol.timeline li{counter-increment:step; display:grid; grid-template-columns:1.6rem 1fr; gap:.5rem; padding:.85rem 0; border-bottom:1px solid var(--hair)}
-  ol.timeline li::before{content:counter(step); color:var(--ink2); font-size:.85rem; line-height:1.9}
-  ol.timeline strong{display:block; font-weight:600; margin-bottom:.15rem}
-  ol.steps{list-style:none; counter-reset:step; margin:0; padding:0; border-top:1px solid var(--hair)}
-  ol.steps li{counter-increment:step; display:grid; grid-template-columns:1.6rem 1fr; gap:.5rem; padding:.8rem 0; border-bottom:1px solid var(--hair)}
-  ol.steps li::before{content:counter(step) "."; color:var(--ink2); font-size:.85rem; line-height:1.9}
-  .note{background:var(--note); border-radius:.75rem; padding:1rem 1.1rem; margin:1.25rem 0}
-  .note strong{display:block; margin-bottom:.25rem}
-  .note p{margin:0; color:var(--ink2); font-size:.95rem}
-  ul.sources{list-style:none; margin:0; padding:0; border-top:1px solid var(--hair)}
-  ul.sources li{padding:.7rem 0; border-bottom:1px solid var(--hair); overflow-wrap:anywhere}
-  footer{margin-top:2.5rem; padding-top:1rem; border-top:1px solid var(--hair); color:var(--ink2); font-size:.85rem}
+  dl.facts dd{margin:0; text-align:left; flex:1 1 auto; font-weight:700}
+  ol.steps, ol.timeline{list-style:none; counter-reset:step; margin:0; padding:0; border-top:1px solid var(--hair)}
+  ol.steps li, ol.timeline li{counter-increment:step; display:grid; grid-template-columns:1.9rem 1fr; gap:.6rem; padding:.9rem .2rem; border-bottom:1px solid var(--hair)}
+  ol.steps li::before, ol.timeline li::before{content:counter(step); color:var(--clay); font-weight:700; font-size:.9rem; line-height:2.05; text-align:center}
+  ol.timeline strong{display:block; font-weight:700; margin-bottom:.1rem; color:var(--teal)}
+  .note{background:var(--note); border-right:4px solid var(--note-edge); border-radius:.6rem; padding:1rem 1.1rem; margin:1.4rem 0 .4rem}
+  .note strong{display:block; margin-bottom:.3rem; color:#6d4a12}
+  .note p{margin:0; color:#4f4536; font-size:.97rem}
+  ul.heroes{list-style:none; counter-reset:hero; margin:1.2rem 0 .4rem; padding:0}
+  ul.heroes li{counter-increment:hero; position:relative; background:var(--card); border:1px solid var(--hair); border-radius:.8rem; padding:1rem 3.2rem 1rem 1.1rem; margin:0 0 .8rem}
+  ul.heroes li::before{content:counter(hero); position:absolute; inset-inline-start:1rem; top:1rem; width:1.6rem; height:1.6rem; border-radius:999px; background:var(--teal-soft); color:var(--teal); font-size:.85rem; font-weight:700; display:flex; align-items:center; justify-content:center}
+  ul.heroes h3{margin:0 0 .3rem; font-size:1.06rem; color:var(--clay)}
+  ul.heroes p{margin:0; color:var(--ink2); font-size:.99rem; line-height:1.95}
+  ul.sources{list-style:none; margin:.4rem 0 0; padding:0}
+  ul.sources li{margin:0 0 .5rem; padding:.75rem .9rem; background:var(--card); border:1px solid var(--hair); border-radius:.6rem; overflow-wrap:anywhere; font-size:.95rem}
+  ul.sources a{text-decoration:none}
+  ul.sources a:hover{text-decoration:underline}
+  footer{margin-top:2.6rem; padding-top:1.1rem; border-top:1px solid var(--hair); color:var(--ink2); font-size:.86rem}
   @media (min-width:48rem){
-    body{font-size:1.1rem}
-    .wrap{padding:2.5rem 2rem 5rem}
-    h1{font-size:2.4rem}
-    h2{font-size:1.55rem; margin-top:3.25rem}
+    body{font-size:1.12rem}
+    .wrap{padding:2.6rem 2rem 5.5rem}
+    h1{font-size:2.55rem}
+    h2{font-size:1.6rem}
+    section{padding:2.6rem 0 .6rem}
     .strip{overflow:visible; flex-wrap:wrap; margin:0 0 1rem; padding:0}
-    .strip figure{flex:1 1 calc(50% - .5rem); max-width:none}
+    .strip figure{flex:1 1 calc(50% - .6rem); max-width:none}
     .strip img{height:18rem}
+    ul.heroes{display:grid; grid-template-columns:1fr 1fr; gap:.9rem}
+    ul.heroes li{margin:0}
   }
+  @media (prefers-reduced-motion:no-preference){ a, nav.toc a, ul.sources li{transition:color .15s, border-color .15s, background .15s} }
 </style>
 </head>
 <body>
@@ -91,6 +107,7 @@
     <li><a href="#crossing">العبور</a></li>
     <li><a href="#golan">الجولان</a></li>
     <li><a href="#turning">الثغرة</a></li>
+    <li><a href="#heroes">أبطال أكتوبر</a></li>
     <li><a href="#taba">إلى طابا</a></li>
     <li><a href="#losses">الخسائر</a></li>
     <li><a href="#sources">المصادر</a></li>
@@ -147,6 +164,22 @@
   </div>
 </section>
 
+<section id="heroes">
+  <h2><span class="kicker">الناس</span>أبطال أكتوبر</h2>
+  <p>خمس قصص قصيرة لأشخاص كان لهم دور في الحرب. كل واحدة مسنودة إلى مصدرها في آخر الصفحة، والتفاصيل تختلف قليلًا من رواية لأخرى.</p>
+  <ul class="heroes">
+    <li><h3>محمد عبد العاطي</h3><p>جندي في سلاح المدفعية تخصّص في الصاروخ المضاد للدبابات «فهد». في أيام الحرب دمّر ٢٣ دبابة بمفرده، ولذلك لُقّب بـ«صائد الدبابات»، وحصل على وسام نجمة سيناء من الطبقة الثانية.</p></li>
+    <li><h3>إبراهيم الرفاعي</h3><p>قائد «المجموعة ٣٩ قتال»، الوحدة الخاصة التي كانت تعمل خلف خطوط العدو في سيناء منذ ١٩٦٨. قادها أثناء الحرب، واستُشهد في ١٩ أكتوبر ١٩٧٣.</p></li>
+    <li><h3>محمد علي فهمي</h3><p>أول قائد لقوات الدفاع الجوي المصري من ٢٣ يونيو ١٩٦٩. بنى «حائط الصواريخ» على الضفة الغربية للقناة، وقاد الدفاع الجوي في الحرب فأوقع بالطيران الإسرائيلي خسائر كبيرة.</p></li>
+    <li><h3>سعد الدين الشاذلي</h3><p>رئيس أركان الجيش المصري من ١٩٧١ إلى ديسمبر ١٩٧٣، وكان على رأس من خطّطوا للعبور والهجوم على خط بارليف، وهي الخطة التي نُفّذت صباح ٦ أكتوبر.</p></li>
+    <li><h3>الضفادع البشرية</h3><p>وحدة القوات الخاصة البحرية نفّذت عملية فدائية في الأيام الأولى للحرب ضد سفينتَي إمداد إسرائيليتين، «بيت شيفع» و«بات يام»: دُمّرت الأولى وأُعطبت الثانية، بحسب شهادة أحد ضباط الوحدات الخاصة البحرية.</p></li>
+  </ul>
+  <div class="note">
+    <strong>ملاحظة على الأرقام</strong>
+    <p>بعض التفاصيل، مثل عدد الدبابات أو أسماء العمليات، تختلف من مصدر لآخر. المذكور هنا هو ما ورد في المصدر المرتبط به.</p>
+  </div>
+</section>
+
 <section id="taba">
   <h2><span class="kicker">ما بعد الحرب</span>من وقف النار إلى طابا</h2>
   <ol class="timeline">
@@ -185,10 +218,15 @@
     <li><a href="https://ar.wikipedia.org/wiki/%D8%AD%D8%B1%D8%A8_%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1">ويكيبيديا العربية: حرب أكتوبر</a></li>
     <li><a href="https://en.wikipedia.org/wiki/Taba,_Egypt">Wikipedia (English): Taba, Egypt</a></li>
     <li><a href="https://sis.gov.eg/ar/%D9%85%D8%B5%D8%B1/%D8%A7%D8%B9%D9%8A%D8%A7%D8%AF-%D9%88%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA/%D8%B0%D9%83%D8%B1%D9%89-%D8%B9%D9%88%D8%AF%D8%A9-%D8%B7%D8%A7%D8%A8%D8%A7-%D9%84%D9%84%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9/">الهيئة العامة للاستعلامات: ذكرى عودة طابا للسيادة المصرية</a></li>
+    <li><a href="https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D8%B7%D9%8A">ويكيبيديا العربية: محمد عبد العاطي (صائد الدبابات)</a></li>
+    <li><a href="https://ar.wikipedia.org/wiki/%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85_%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A">ويكيبيديا العربية: إبراهيم الرفاعي</a></li>
+    <li><a href="https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A_%D9%81%D9%87%D9%85%D9%8A">ويكيبيديا العربية: محمد علي فهمي</a></li>
+    <li><a href="https://ar.wikipedia.org/wiki/%D8%B3%D8%B9%D8%AF_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%B4%D8%A7%D8%B0%D9%84%D9%8A">ويكيبيديا العربية: سعد الدين الشاذلي</a></li>
+    <li><a href="https://www.gomhuriaonline.com/1340457">الجمهورية: أكتوبر ١٩٧٣.. قصص بطولية ومواقف إنسانية</a></li>
   </ul>
 </section>
 
-<footer>راجعنا المحتوى في ٢٨ ديسمبر ٢٠٢٦. الصور ملكية عامة من ويكيميديا كومنز.</footer>
+<footer>راجعنا المحتوى في ٢٨ ديسمبر ٢٠٢٦. الصور ملكية عامة من ويكيميديا كومنز. الصفحة نص عادي بلا سكربتات ولا خطوط خارجية.</footer>
 </div>
 </body>
 </html>
