@@ -68,6 +68,15 @@
   ul.sources a{text-decoration:none}
   ul.sources a:hover{text-decoration:underline}
   footer{margin-top:2.6rem; padding-top:1.1rem; border-top:1px solid var(--hair); color:var(--ink2); font-size:.86rem}
+  figure.map{margin:1.3rem 0 .5rem}
+  figure.map svg{display:block; width:100%; height:auto; border-radius:.9rem; border:1px solid var(--hair); background:#eee2ca}
+  figure.map figcaption{margin-top:.6rem; font-size:.88rem; color:var(--ink2); line-height:1.7}
+  ul.legend{list-style:none; padding:0; margin:.9rem 0 0; display:grid; gap:.5rem; font-size:.92rem; color:var(--ink2)}
+  ul.legend li{display:flex; gap:.55rem; align-items:flex-start; line-height:1.6}
+  ul.legend .sw{flex:0 0 auto; width:1.5rem; height:.5rem; border-radius:.3rem; margin-top:.5rem}
+  ul.legend .sw.teal{background:#2f6d6a}
+  ul.legend .sw.clay{background:#8a3f2b}
+  ul.legend .sw.dash{background:repeating-linear-gradient(90deg,#8a3f2b 0 6px,transparent 6px 10px)}
   @media (min-width:48rem){
     body{font-size:1.12rem}
     .wrap{padding:2.6rem 2rem 5.5rem}
@@ -107,6 +116,7 @@
     <li><a href="#crossing">العبور</a></li>
     <li><a href="#golan">الجولان</a></li>
     <li><a href="#turning">الثغرة</a></li>
+      <li><a href="#map">الخريطة</a></li>
     <li><a href="#heroes">أبطال أكتوبر</a></li>
     <li><a href="#taba">إلى طابا</a></li>
     <li><a href="#losses">الخسائر</a></li>
@@ -155,12 +165,79 @@
     <li><div><strong>١٤ أكتوبر</strong>هجوم مصري جديد داخل سيناء لتخفيف الضغط عن الجبهة السورية، ولم يحقق هدفه.</div></li>
     <li><div><strong>١٥ و١٦ أكتوبر</strong>القوات الإسرائيلية تعبر القناة إلى الضفة الغربية، وتتجه شمالًا نحو الإسماعيلية وجنوبًا نحو السويس، وتقطع خطوط إمداد الجيشين الثاني والثالث.</div></li>
     <li><div><strong>٢٢ أكتوبر</strong>مجلس الأمن يصدر القرار ٣٣٨ بوقف إطلاق النار.</div></li>
-    <li><div><strong>٢٣ و٢٤ أكتوبر</strong>القتال يستمر بعد القرار، ومجلس الأمن يصدر القرارين ٣٣٩ و٣٤٠.</div></li>
-    <li><div><strong>٢٥ أكتوبر</strong>وقف إطلاق النار الثاني. على الجبهة المصرية دخل حيز التنفيذ فعليًا في ٢٨ أكتوبر.</div></li>
+    <li><div><strong>٢٣ أكتوبر</strong>مجلس الأمن يصدر القرار ٣٣٩ بوقف إطلاق النار، والقتال يستمر بعد القرار.</div></li>
+    <li><div><strong>٢٥ أكتوبر</strong>مجلس الأمن يصدر القرار ٣٤٠، ووقف إطلاق النار الثاني. على الجبهة المصرية دخل حيز التنفيذ فعليًا في ٢٨ أكتوبر.</div></li>
   </ol>
   <div class="note">
     <strong>الخطوط عند وقف النار الأخير</strong>
     <p>القوات المصرية كانت تسيطر على نحو ١٢٠٠ كيلومتر مربع شرق القناة، والقوات الإسرائيلية على نحو ١٦٠٠ كيلومتر مربع غربها، وحاصرت الجيش الثالث.</p>
+  </div>
+</section>
+
+<section id="map">
+  <h2><span class="kicker">للتوضيح</span>الخريطة: العبور والثغرة</h2>
+  <p>الخريطة دي توضيح بسيط لمكان العبور والثغرة، مش صورة جوية ولا خريطة عسكرية. الشمال فوق، والقناة في النص، وسيناء على اليمين، والدلتا على الشمال الغربي.</p>
+  <figure class="map">
+    <svg viewBox="0 0 430 520" role="img" aria-label="خريطة تخطيطية لقناة السويس: عبور القوات المصرية شرقًا في ٦ أكتوبر، وعبور القوات الإسرائيلية غربًا عند الدفرسوار في الثغرة">
+      <defs>
+        <marker id="arwE" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="#2f6d6a"></path>
+        </marker>
+        <marker id="arwW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="#8a3f2b"></path>
+        </marker>
+      </defs>
+      <rect x="0" y="0" width="430" height="520" fill="#eee2ca"></rect>
+      <rect x="0" y="46" width="196" height="474" fill="#e4e3ce"></rect>
+      <rect x="0" y="0" width="430" height="46" fill="#cddfe1"></rect>
+      <text x="215" y="29" text-anchor="middle" font-size="14" fill="#2b5a58">البحر المتوسط</text>
+      <path d="M200,468 L162,520 L0,520 L0,478 Z" fill="#cddfe1"></path>
+      <text x="74" y="503" text-anchor="middle" font-size="12" fill="#2b5a58">خليج السويس</text>
+      <text x="120" y="102" text-anchor="middle" font-size="12.5" fill="#2f6d6a">قناة السويس</text>
+      <line x1="214" y1="58" x2="214" y2="452" stroke="#8a3f2b" stroke-width="2" stroke-dasharray="6 5" opacity=".75"></line>
+      <rect x="196" y="46" width="8" height="422" fill="#2f6d6a"></rect>
+      <ellipse cx="212" cy="326" rx="42" ry="28" fill="#2f6d6a"></ellipse>
+      <text x="212" y="330" text-anchor="middle" font-size="11" fill="#eaf4f2">البحيرات المرة</text>
+      <text x="100" y="330" text-anchor="middle" font-size="15" fill="#8b8574">الدلتا</text>
+      <text x="342" y="300" text-anchor="middle" font-size="16" fill="#8b8574">سيناء</text>
+      <line x1="288" y1="80" x2="218" y2="92" stroke="#8a3f2b" stroke-width="1" opacity=".6"></line>
+      <text x="318" y="76" text-anchor="middle" font-size="12" fill="#8a3f2b">خط بارليف</text>
+      <line x1="186" y1="140" x2="270" y2="140" stroke="#2f6d6a" stroke-width="4" marker-end="url(#arwE)"></line>
+      <line x1="186" y1="232" x2="270" y2="232" stroke="#2f6d6a" stroke-width="4" marker-end="url(#arwE)"></line>
+      <line x1="186" y1="402" x2="270" y2="402" stroke="#2f6d6a" stroke-width="4" marker-end="url(#arwE)"></line>
+      <line x1="266" y1="292" x2="154" y2="292" stroke="#8a3f2b" stroke-width="5" marker-end="url(#arwW)"></line>
+      <text x="112" y="262" text-anchor="middle" font-size="10.5" fill="#8a3f2b">الدفرسوار، ١٥–١٦ أكتوبر</text>
+      <text x="112" y="280" text-anchor="middle" font-size="14" font-weight="700" fill="#8a3f2b">الثغرة</text>
+      <text x="312" y="196" text-anchor="middle" font-size="13" fill="#1c2320">الجيش الثاني</text>
+      <text x="312" y="440" text-anchor="middle" font-size="13" fill="#1c2320">الجيش الثالث</text>
+      <circle cx="200" cy="52" r="3.5" fill="#1c2320"></circle>
+      <text x="140" y="56" text-anchor="middle" font-size="13" fill="#1c2320">بورسعيد</text>
+      <circle cx="200" cy="140" r="3.5" fill="#1c2320"></circle>
+      <text x="144" y="144" text-anchor="middle" font-size="13" fill="#1c2320">القنطرة</text>
+      <circle cx="200" cy="232" r="3.5" fill="#1c2320"></circle>
+      <text x="126" y="236" text-anchor="middle" font-size="13" fill="#1c2320">الإسماعيلية</text>
+      <circle cx="200" cy="462" r="3.5" fill="#1c2320"></circle>
+      <text x="150" y="466" text-anchor="middle" font-size="13" fill="#1c2320">السويس</text>
+      <circle cx="70" cy="452" r="3.5" fill="#1c2320"></circle>
+      <text x="70" y="474" text-anchor="middle" font-size="13" fill="#1c2320">القاهرة</text>
+      <rect x="314" y="408" width="6" height="6" fill="#8a3f2b" opacity=".8"></rect>
+      <text x="368" y="415" text-anchor="middle" font-size="11.5" fill="#8a3f2b">ممر الجدي</text>
+      <rect x="314" y="448" width="6" height="6" fill="#8a3f2b" opacity=".8"></rect>
+      <text x="368" y="455" text-anchor="middle" font-size="11.5" fill="#8a3f2b">ممر متلا</text>
+      <line x1="30" y1="98" x2="30" y2="72" stroke="#1c2320" stroke-width="1.6"></line>
+      <path d="M30,64 L34,76 L26,76 Z" fill="#1c2320"></path>
+      <text x="30" y="112" text-anchor="middle" font-size="11" fill="#1c2320">ش</text>
+    </svg>
+    <figcaption>خريطة تخطيطية، مش بمقياس رسم. حدود الجيشين والمواقع تقريبية ومبنية على نفس المصادر في آخر الصفحة.</figcaption>
+  </figure>
+  <ul class="legend">
+    <li><span class="sw teal"></span>الأسهم الخضراء: عبور القوات المصرية شرقًا بعد الساعة ٢ ظهرًا، بعد الضربة الجوية والتمهيد المدفعي.</li>
+    <li><span class="sw clay"></span>السهم الأحمر: عبور القوات الإسرائيلية غربًا عند الدفرسوار في ١٥–١٦ أكتوبر.</li>
+    <li><span class="sw dash"></span>الخط المتقطع: خط بارليف على الضفة الشرقية.</li>
+  </ul>
+  <div class="note">
+    <strong>اللي في الخريطة واللي مش فيها</strong>
+    <p>المسافات والأحجام مش حقيقية: القناة عرضها ١٨٠ إلى ٢٠٠ متر، والبحيرات المرة مرسومة أوسع من كده عشان تبان. الخريطة بتقول إن الجيش الثاني عبر في الشمال (القنطرة والإسماعيلية) وامتد من بورسعيد إلى الدفرسوار، والجيش الثالث عبر جنوب البحيرات المرة وامتد من البحيرات إلى السويس، وإن الإسرائيليين عبروا غربًا عند الدفرسوار في المسافة بين الجيشين. أما تفاصيل المعارك والأرقام فهي في النص فوق، مش في الخريطة.</p>
   </div>
 </section>
 
@@ -171,7 +248,7 @@
     <li><h3>محمد عبد العاطي</h3><p>جندي في سلاح المدفعية تخصّص في الصاروخ المضاد للدبابات «فهد». في أيام الحرب دمّر ٢٣ دبابة بمفرده، ولذلك لُقّب بـ«صائد الدبابات»، وحصل على وسام نجمة سيناء من الطبقة الثانية.</p></li>
     <li><h3>إبراهيم الرفاعي</h3><p>قائد «المجموعة ٣٩ قتال»، الوحدة الخاصة التي كانت تعمل خلف خطوط العدو في سيناء منذ ١٩٦٨. قادها أثناء الحرب، واستُشهد في ١٩ أكتوبر ١٩٧٣.</p></li>
     <li><h3>محمد علي فهمي</h3><p>أول قائد لقوات الدفاع الجوي المصري من ٢٣ يونيو ١٩٦٩. بنى «حائط الصواريخ» على الضفة الغربية للقناة، وقاد الدفاع الجوي في الحرب فأوقع بالطيران الإسرائيلي خسائر كبيرة.</p></li>
-    <li><h3>سعد الدين الشاذلي</h3><p>رئيس أركان الجيش المصري من ١٩٧١ إلى ديسمبر ١٩٧٣، وكان على رأس من خطّطوا للعبور والهجوم على خط بارليف، وهي الخطة التي نُفّذت صباح ٦ أكتوبر.</p></li>
+    <li><h3>سعد الدين الشاذلي</h3><p>رئيس أركان الجيش المصري من ١٩٧١ إلى ديسمبر ١٩٧٣، وكان على رأس من خطّطوا للعبور والهجوم على خط بارليف، وهي الخطة التي نُفّذت الساعة ٢ ظهرًا يوم ٦ أكتوبر.</p></li>
     <li><h3>الضفادع البشرية</h3><p>وحدة القوات الخاصة البحرية نفّذت عملية فدائية في الأيام الأولى للحرب ضد سفينتَي إمداد إسرائيليتين، «بيت شيفع» و«بات يام»: دُمّرت الأولى وأُعطبت الثانية، بحسب شهادة أحد ضباط الوحدات الخاصة البحرية.</p></li>
   </ul>
   <div class="note">
