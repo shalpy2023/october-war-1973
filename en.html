@@ -164,6 +164,21 @@
     article.battle dl.facts dt{flex:none; margin-bottom:.15rem}
     article.battle dl.facts dd{text-align:start}
   }
+
+  #numbers h3{font-size:1rem; color:var(--gold); margin:1.7rem 0 .6rem; letter-spacing:.01em}
+  #numbers .stats{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.55rem; margin:.2rem 0 .4rem}
+  #numbers .stat{background:var(--card); border:1px solid var(--hair); border-radius:.7rem; padding:.7rem .75rem}
+  #numbers .stat b{display:block; font-size:1.22rem; color:var(--teal); line-height:1.35; font-variant-numeric:tabular-nums}
+  #numbers .stat:nth-child(3n+2) b{color:var(--clay)}
+  #numbers .stat:nth-child(3n) b{color:var(--gold)}
+  #numbers .stat span{display:block; font-size:.82rem; color:var(--ink2); line-height:1.55; margin-top:.15rem}
+  @media (max-width:47.99rem){
+    #numbers dl.facts > div{display:block}
+    #numbers dl.facts dd{text-align:start}
+  }
+  @media (min-width:48rem){
+    #numbers .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  }
 </style>
 </head>
 <body>
@@ -190,6 +205,7 @@
     <li><a href="#leaders">Decision makers</a></li>
     <li><a href="#tales">Stories</a></li>
     <li><a href="#taba">To Taba</a></li>
+    <li><a href="#numbers">By the numbers</a></li>
     <li><a href="#losses">Losses</a></li>
     <li><a href="#gallery">Photos &amp; documents</a></li>
     <li><a href="#sources">Sources</a></li>
@@ -581,6 +597,63 @@
   </ol>
 </section>
 
+
+<section id="numbers">
+  <h2><span class="kicker">By the numbers</span>The war on one page</h2>
+  <p>Before the detail, the figures that sum the war up: the forces that entered it, what happened on the day of the crossing, the armoured and air toll, and the political milestones through to the flag raised at Taba. Every number carries its source, and where sources disagree the figure is given as a range.</p>
+
+  <h3>The forces before the fighting</h3>
+  <div class="stats">
+    <div class="stat"><b>650,000–850,000</b><span>Egyptian troops</span></div>
+    <div class="stat"><b>150,000–300,000</b><span>Syrian troops</span></div>
+    <div class="stat"><b>375,000–415,000</b><span>Israeli troops</span></div>
+    <div class="stat"><b>1,700</b><span>Egyptian tanks</span></div>
+    <div class="stat"><b>1,200</b><span>Syrian tanks</span></div>
+    <div class="stat"><b>1,700</b><span>Israeli tanks</span></div>
+    <div class="stat"><b>400</b><span>Egyptian combat aircraft</span></div>
+    <div class="stat"><b>440</b><span>Israeli combat aircraft</span></div>
+    <div class="stat"><b>150</b><span>Egyptian surface-to-air missile batteries, 62 of them on the front line</span></div>
+  </div>
+
+  <h3>The day of the crossing, 6 October</h3>
+  <div class="stats">
+    <div class="stat"><b>2 pm</b><span>the hour the attack began</span></div>
+    <div class="stat"><b>more than 200</b><span>Egyptian aircraft in the first strike</span></div>
+    <div class="stat"><b>2,000</b><span>guns in a bombardment that lasted 53 minutes</span></div>
+    <div class="stat"><b>32,000</b><span>infantry who crossed in the first wave</span></div>
+    <div class="stat"><b>12</b><span>waves of crossing from five crossing areas, between 2:05 and 5:30 in the afternoon</span></div>
+    <div class="stat"><b>4–5 km</b><span>depth of the bridgehead east of the canal</span></div>
+    <div class="stat"><b>850</b><span>tanks across the canal by the morning of 7 October</span></div>
+    <div class="stat"><b>16</b><span>forts along the Bar-Lev Line, held by 450 Israeli soldiers</span></div>
+    <div class="stat"><b>290</b><span>Israeli tanks in all of Sinai when the war began</span></div>
+  </div>
+
+  <h3>The armoured and air toll</h3>
+  <div class="stats">
+    <div class="stat"><b>2,250–2,300</b><span>Arab tanks destroyed</span></div>
+    <div class="stat"><b>400–800</b><span>Israeli tanks destroyed, damaged or captured</span></div>
+    <div class="stat"><b>341–514</b><span>Arab aircraft destroyed</span></div>
+    <div class="stat"><b>102–387</b><span>Israeli aircraft destroyed</span></div>
+    <div class="stat"><b>75</b><span>Israeli paratroopers who crossed west of the canal on the night of 15 October, the start of the gap</span></div>
+  </div>
+
+  <h3>The milestones</h3>
+  <dl class="facts">
+    <div><dt>22 October 1973</dt><dd>Security Council resolution 338, calling for a ceasefire</dd></div>
+    <div><dt>25 October 1973</dt><dd>Resolution 340, a ceasefire and the dispatch of an international force</dd></div>
+    <div><dt>11 November 1973</dt><dd>The ceasefire agreement between Egypt and Israel</dd></div>
+    <div><dt>18 January 1974</dt><dd>The first disengagement agreement, with an Israeli withdrawal west of the Mitla and Giddi passes</dd></div>
+    <div><dt>4 September 1975</dt><dd>A second agreement, with a further withdrawal and a wider buffer zone</dd></div>
+    <div><dt>November 1977</dt><dd>President Sadat's visit to Jerusalem</dd></div>
+    <div><dt>September 1978</dt><dd>The Camp David accords</dd></div>
+    <div><dt>26 March 1979</dt><dd>The peace treaty, with full withdrawal from Sinai by 25 April 1982</dd></div>
+    <div><dt>29 September 1988</dt><dd>The arbitration panel rules for Egypt in the Taba dispute</dd></div>
+    <div><dt>19 March 1989</dt><dd>The Egyptian flag raised over Taba</dd></div>
+  </dl>
+
+  <div class="note"><strong>A note on the numbers</strong><p>Troop and loss figures are estimates; official sources and studies do not agree on a single figure, so they are given here as ranges. The figures for the day of the crossing are close across accounts but differ slightly from one source to another.</p></div>
+  <p class="tsrc">Sources: <a href="https://en.wikipedia.org/wiki/Yom_Kippur_War">Wikipedia: Yom Kippur War</a> for the force and loss figures and the detail of 6 October, <a href="https://ar.wikipedia.org/wiki/ثغرة_الدفرسوار">Wikipedia (Arabic): the Deversoir gap</a> for the number of paratroopers, and Security Council <a href="https://docs.un.org/ar/S/RES/338(1973)">resolution 338</a> and <a href="https://docs.un.org/ar/S/RES/340(1973)">resolution 340</a>. The milestones are detailed in the “To Taba” section of this page.</p>
+</section>
 <section id="losses">
   <h2><span class="kicker">The price</span>Losses</h2>
   <dl class="facts">
