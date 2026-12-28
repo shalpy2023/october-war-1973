@@ -208,6 +208,26 @@
   #quiz .qrd{margin:.3rem 0 .7rem; color:var(--ink2); font-size:.92rem}
   #quiz .qreset{font:inherit; font-size:.9rem; font-weight:700; color:var(--card); background:var(--teal); border:0; border-radius:.55rem; padding:.45rem 1.1rem; cursor:pointer}
   #quiz .qreset:hover{background:#184b45}
+
+  #map .mk{cursor:pointer}
+  #map .mkhit{fill:transparent}
+  #map .mkdot{fill:#fffdf8; stroke:#8a3f2b; stroke-width:2.2}
+  #map .mknum{font-size:11.5px; font-weight:700; fill:#8a3f2b; pointer-events:none}
+  #map .mk.on .mkdot{fill:#8a3f2b; stroke:#fffdf8; stroke-width:3}
+  #map .mk.on .mknum{fill:#fffdf8}
+  #map .mk:focus{outline:none}
+  #map .mk:focus-visible .mkdot{stroke:#a5762b; stroke-width:3.4}
+  #map .mapinfo{margin:.9rem 0 .3rem; background:var(--card); border:1px solid var(--hair); border-inline-start:4px solid var(--clay); border-radius:.7rem; padding:.75rem .9rem}
+  #map .mi-empty{margin:0; color:var(--ink2); font-size:.9rem}
+  #map .mi-item h3{margin:0 0 .1rem; font-size:1.02rem}
+  #map .mi-sub{margin:0 0 .4rem !important; font-size:.8rem; font-weight:700; color:var(--clay)}
+  #map .mi-item p{margin:0 0 .4rem; font-size:.94rem; line-height:1.9}
+  #map .mi-src{margin:0 !important; font-size:.79rem; color:var(--ink2); line-height:1.7}
+  #map .mapchips{list-style:none; display:flex; flex-wrap:wrap; gap:.4rem; padding:0; margin:.7rem 0 1rem}
+  #map .mapchips button{font:inherit; font-size:.82rem; background:#fff; border:1px solid var(--hair); border-radius:99px; padding:.28rem .7rem; cursor:pointer; color:var(--ink)}
+  #map .mapchips button:hover{border-color:var(--clay)}
+  #map .mapchips button.on{background:var(--clay); border-color:var(--clay); color:#fff}
+  #map .mapchips button:focus-visible{outline:2px solid var(--gold); outline-offset:2px}
 </style>
 </head>
 <body>
@@ -229,7 +249,7 @@
     <li><a href="#turning">The turning point</a></li>
     <li><a href="#battles">The big battles</a></li>
     <li><a href="#days">Day by day</a></li>
-    <li><a href="#map">Map</a></li>
+    <li><a href="#map">Interactive map</a></li>
     <li><a href="#heroes">Heroes</a></li>
     <li><a href="#leaders">Decision makers</a></li>
     <li><a href="#tales">Stories</a></li>
@@ -428,8 +448,8 @@
 </section>
 
 <section id="map">
-  <h2><span class="kicker">For orientation</span>The map: the crossing and the gap</h2>
-  <p>This map is a simple illustration of where the crossing and the gap were, not an aerial photograph or a military map. North is at the top, the canal in the middle, Sinai on the right and the Delta to the north-west. The labels have been translated into English for this page.</p>
+  <h2><span class="kicker">For orientation</span>Interactive map: the crossing and the battles</h2>
+  <p>A schematic map of where the crossing and the gap were, not an aerial photograph or a military map. North is at the top, the canal in the middle, Sinai on the right and the Delta to the north-west. The labels have been translated into English for this page. Tap any numbered point to read what happened there and where it comes from.</p>
   <figure class="map">
     <svg viewBox="0 0 430 520" role="img" aria-label="Schematic map of the Suez Canal: the Egyptian crossing east on 6 October, and the Israeli crossing west at Deversoir on 15-16 October">
       <defs>
@@ -480,9 +500,111 @@
       <line x1="30" y1="98" x2="30" y2="72" stroke="#1c2320" stroke-width="1.6"></line>
       <path d="M30,64 L34,76 L26,76 Z" fill="#1c2320"></path>
       <text x="30" y="112" text-anchor="middle" font-size="11" fill="#1c2320">N</text>
+          <g class="mk-g">
+        <g class="mk on" data-i="1" tabindex="0" role="button" aria-pressed="true" aria-label="Port Said">
+          <circle class="mkhit" cx="200" cy="52" r="17"></circle>
+          <circle class="mkdot" cx="200" cy="52" r="11"></circle>
+          <text class="mknum" x="200" y="56" text-anchor="middle">1</text>
+        </g>
+        <g class="mk" data-i="2" tabindex="0" role="button" aria-pressed="false" aria-label="El Qantara">
+          <circle class="mkhit" cx="200" cy="140" r="17"></circle>
+          <circle class="mkdot" cx="200" cy="140" r="11"></circle>
+          <text class="mknum" x="200" y="144" text-anchor="middle">2</text>
+        </g>
+        <g class="mk" data-i="3" tabindex="0" role="button" aria-pressed="false" aria-label="Ismailia">
+          <circle class="mkhit" cx="200" cy="232" r="17"></circle>
+          <circle class="mkdot" cx="200" cy="232" r="11"></circle>
+          <text class="mknum" x="200" y="236" text-anchor="middle">3</text>
+        </g>
+        <g class="mk" data-i="4" tabindex="0" role="button" aria-pressed="false" aria-label="Deversoir">
+          <circle class="mkhit" cx="206" cy="296" r="17"></circle>
+          <circle class="mkdot" cx="206" cy="296" r="11"></circle>
+          <text class="mknum" x="206" y="300" text-anchor="middle">4</text>
+        </g>
+        <g class="mk" data-i="5" tabindex="0" role="button" aria-pressed="false" aria-label="Chinese Farm">
+          <circle class="mkhit" cx="268" cy="300" r="17"></circle>
+          <circle class="mkdot" cx="268" cy="300" r="11"></circle>
+          <text class="mknum" x="268" y="304" text-anchor="middle">5</text>
+        </g>
+        <g class="mk" data-i="6" tabindex="0" role="button" aria-pressed="false" aria-label="The passes">
+          <circle class="mkhit" cx="272" cy="414" r="17"></circle>
+          <circle class="mkdot" cx="272" cy="414" r="11"></circle>
+          <text class="mknum" x="272" y="418" text-anchor="middle">6</text>
+        </g>
+        <g class="mk" data-i="7" tabindex="0" role="button" aria-pressed="false" aria-label="Suez">
+          <circle class="mkhit" cx="200" cy="462" r="17"></circle>
+          <circle class="mkdot" cx="200" cy="462" r="11"></circle>
+          <text class="mknum" x="200" y="466" text-anchor="middle">7</text>
+        </g>
+        <g class="mk" data-i="8" tabindex="0" role="button" aria-pressed="false" aria-label="Bar-Lev Line">
+          <circle class="mkhit" cx="230" cy="182" r="17"></circle>
+          <circle class="mkdot" cx="230" cy="182" r="11"></circle>
+          <text class="mknum" x="230" y="186" text-anchor="middle">8</text>
+        </g>
+      </g>
     </svg>
     <figcaption>A schematic map, not to scale. The lines of the two armies and the positions are approximate and built on the same sources listed at the end of the page.</figcaption>
   </figure>
+  <div class="mapinfo" aria-live="polite">
+    <div class="mi-item" data-i="1">
+      <h3>Port Said</h3>
+      <p class="mi-sub">The northern end of the canal</p>
+      <p>Where the canal meets the Mediterranean, and where the Bar-Lev line begins in the north. At the entrance to Port Fouad stood Fort Budapest, the northernmost fort of the line and the only one that never fell.</p>
+      <p class="mi-src">Source: the stories section (Fort Budapest) and <a href="https://ar.wikipedia.org/wiki/معركة_حصن_بودابست">Wikipedia (Arabic): the battle of Fort Budapest</a></p>
+    </div>
+    <div class="mi-item" data-i="2" hidden>
+      <h3>El Qantara</h3>
+      <p class="mi-sub">The northern crossing sector</p>
+      <p>At two in the afternoon on 6 October the barrage opened, and the first wave crossed the canal in five sectors. The Second Army ran from Port Said in the north to Deversoir in the south.</p>
+      <p class="mi-src">Source: the crossing and by-the-numbers sections of this page</p>
+    </div>
+    <div class="mi-item" data-i="3" hidden>
+      <h3>Ismailia</h3>
+      <p class="mi-sub">The central crossing sector</p>
+      <p>On the west bank, north of the Bitter Lakes. At the front line the canal is 180 to 200 metres wide, and the sand wall rises to 20 metres at a slope of 45 to 65 degrees.</p>
+      <p class="mi-src">Source: the Bar-Lev and canal section of this page</p>
+    </div>
+    <div class="mi-item" data-i="4" hidden>
+      <h3>Deversoir</h3>
+      <p class="mi-sub">The gap, 15-16 October</p>
+      <p>In the space between the two armies, 75 Israeli paratroopers crossed west of the canal on the night of 15 October. The pontoon bridge went in on 17 October, and the bridgehead reached four kilometres west.</p>
+      <p class="mi-src">Source: the gap section and <a href="https://ar.wikipedia.org/wiki/ثغرة_الدفرسوار">Wikipedia (Arabic): the Deversoir gap</a></p>
+    </div>
+    <div class="mi-item" data-i="5" hidden>
+      <h3>The Chinese Farm</h3>
+      <p class="mi-sub">The battle for the road to the crossing</p>
+      <p>An experimental farm of about 15 square miles east of the canal, named for Japanese pumps whose lettering the soldiers took for Chinese. Israel lost 27 tanks in a single engagement, and the Egyptian forces withdrew on the night of 17-18 October.</p>
+      <p class="mi-src">Source: the great battles section and <a href="https://ar.wikipedia.org/wiki/معركة_المزرعة_الصينية">Wikipedia (Arabic): the battle of the Chinese Farm</a></p>
+    </div>
+    <div class="mi-item" data-i="6" hidden>
+      <h3>The Mitla and Giddi passes</h3>
+      <p class="mi-sub">The gateways into central Sinai</p>
+      <p>The two passes are the natural route from the canal into the middle of Sinai. In the first disengagement agreement of 18 January 1974 Israel withdrew west of both passes, with a UN force between the armies.</p>
+      <p class="mi-src">Source: the road to Taba section and <a href="https://en.wikipedia.org/wiki/Yom_Kippur_War">Wikipedia: Yom Kippur War</a></p>
+    </div>
+    <div class="mi-item" data-i="7" hidden>
+      <h3>Suez</h3>
+      <p class="mi-sub">The city, 24 October</p>
+      <p>On 24 October an Israeli armoured force tried to enter the city and broke up in the streets, losing at least 80 killed and 120 wounded. The city stayed in Egyptian hands until the ceasefire, and the siege of the Third Army was never broken by force.</p>
+      <p class="mi-src">Source: the stories section (Suez) and <a href="https://en.wikipedia.org/wiki/Battle_of_Suez">Wikipedia: Battle of Suez</a></p>
+    </div>
+    <div class="mi-item" data-i="8" hidden>
+      <h3>The Bar-Lev Line</h3>
+      <p class="mi-sub">The fortifications on the east bank</p>
+      <p>Sixteen forts held by 450 Israeli soldiers, behind a sand wall up to 20 metres high. The line fell on the morning of 7 October; only Fort Budapest held out to the end of the war.</p>
+      <p class="mi-src">Source: the Bar-Lev section and by-the-numbers on this page</p>
+    </div>
+  </div>
+  <ul class="mapchips">
+    <li><button type="button" data-i="1" class="on">1 Port Said</button></li>
+    <li><button type="button" data-i="2">2 El Qantara</button></li>
+    <li><button type="button" data-i="3">3 Ismailia</button></li>
+    <li><button type="button" data-i="4">4 Deversoir</button></li>
+    <li><button type="button" data-i="5">5 The Chinese Farm</button></li>
+    <li><button type="button" data-i="6">6 The Mitla and Giddi passes</button></li>
+    <li><button type="button" data-i="7">7 Suez</button></li>
+    <li><button type="button" data-i="8">8 The Bar-Lev Line</button></li>
+  </ul>
   <ul class="legend">
     <li><span class="sw teal"></span>Green arrows: Egyptian forces crossing east after 2:00 pm, after the air strike and the artillery preparation.</li>
     <li><span class="sw clay"></span>Red arrow: Israeli forces crossing west at Deversoir on 15–16 October.</li>
@@ -964,6 +1086,32 @@
     sec.scrollIntoView({behavior:'smooth', block:'start'});
   });
   bar();
+})();
+</script>
+
+<script>
+(function(){
+  var sec = document.getElementById('map');
+  if(!sec || !sec.querySelectorAll) return;
+  var mks = [].slice.call(sec.querySelectorAll('.mk'));
+  var chips = [].slice.call(sec.querySelectorAll('.mapchips button'));
+  var items = [].slice.call(sec.querySelectorAll('.mi-item'));
+  function select(i){
+    items.forEach(function(it){ it.hidden = it.getAttribute('data-i') !== i; });
+    mks.forEach(function(m){
+      var on = m.getAttribute('data-i') === i;
+      m.classList.toggle('on', on);
+      m.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    chips.forEach(function(c){ c.classList.toggle('on', c.getAttribute('data-i') === i); });
+  }
+  function bind(el){
+    el.addEventListener('click', function(){ select(el.getAttribute('data-i')); });
+    el.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); select(el.getAttribute('data-i')); }
+    });
+  }
+  mks.forEach(bind); chips.forEach(bind);
 })();
 </script>
 </body>
