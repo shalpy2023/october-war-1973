@@ -161,6 +161,21 @@
     article.battle dl.facts dt{flex:none; margin-bottom:.15rem}
     article.battle dl.facts dd{text-align:start}
   }
+
+  #numbers h3{font-size:1rem; color:var(--gold); margin:1.7rem 0 .6rem; letter-spacing:.01em}
+  #numbers .stats{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.55rem; margin:.2rem 0 .4rem}
+  #numbers .stat{background:var(--card); border:1px solid var(--hair); border-radius:.7rem; padding:.7rem .75rem}
+  #numbers .stat b{display:block; font-size:1.22rem; color:var(--teal); line-height:1.35; font-variant-numeric:tabular-nums}
+  #numbers .stat:nth-child(3n+2) b{color:var(--clay)}
+  #numbers .stat:nth-child(3n) b{color:var(--gold)}
+  #numbers .stat span{display:block; font-size:.82rem; color:var(--ink2); line-height:1.55; margin-top:.15rem}
+  @media (max-width:47.99rem){
+    #numbers dl.facts > div{display:block}
+    #numbers dl.facts dd{text-align:start}
+  }
+  @media (min-width:48rem){
+    #numbers .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  }
 </style>
 </head>
 <body>
@@ -195,6 +210,7 @@
     <li><a href="#leaders">صنّاع القرار</a></li>
     <li><a href="#tales">حكايات</a></li>
     <li><a href="#taba">إلى طابا</a></li>
+    <li><a href="#numbers">بالأرقام</a></li>
     <li><a href="#losses">الخسائر</a></li>
     <li><a href="#gallery">صور ووثائق</a></li>
       <li><a href="#sources">المصادر</a></li>
@@ -597,6 +613,63 @@
   </ol>
 </section>
 
+
+<section id="numbers">
+  <h2><span class="kicker">بالأرقام</span>الحرب في صفحة واحدة</h2>
+  <p>قبل التفاصيل، هذه الأرقام التي تلخّص الحرب: القوات التي دخلتها، وما جرى في يوم العبور، وحصيلة المدرعات والطيران، ثم المحطات السياسية حتى رفع العلم على طابا. كل رقم مسند إلى مصدره، وما كان محل خلاف عُرض مدىً لا رقمًا واحدًا.</p>
+
+  <h3>القوات قبل القتال</h3>
+  <div class="stats">
+    <div class="stat"><b>٦٥٠–٨٥٠ ألف</b><span>جندي مصري</span></div>
+    <div class="stat"><b>١٥٠–٣٠٠ ألف</b><span>جندي سوري</span></div>
+    <div class="stat"><b>٣٧٥–٤١٥ ألف</b><span>جندي إسرائيلي</span></div>
+    <div class="stat"><b>١٧٠٠</b><span>دبابة مصرية</span></div>
+    <div class="stat"><b>١٢٠٠</b><span>دبابة سورية</span></div>
+    <div class="stat"><b>١٧٠٠</b><span>دبابة إسرائيلية</span></div>
+    <div class="stat"><b>٤٠٠</b><span>طائرة قتالية مصرية</span></div>
+    <div class="stat"><b>٤٤٠</b><span>طائرة قتالية إسرائيلية</span></div>
+    <div class="stat"><b>١٥٠</b><span>بطارية صواريخ أرض-جو مصرية، ٦٢ منها في الصف الأول</span></div>
+  </div>
+
+  <h3>يوم العبور، ٦ أكتوبر</h3>
+  <div class="stats">
+    <div class="stat"><b>٢ ظهرًا</b><span>ساعة بدء الهجوم</span></div>
+    <div class="stat"><b>أكثر من ٢٠٠</b><span>طائرة مصرية في الضربة الأولى</span></div>
+    <div class="stat"><b>٢٠٠٠</b><span>مدفع في تمهيد ناري استمر ٥٣ دقيقة</span></div>
+    <div class="stat"><b>٣٢ ألف</b><span>جندي مشاة عبروا في الموجة الأولى</span></div>
+    <div class="stat"><b>١٢</b><span>موجة عبور من خمس مناطق، من الثانية والدقيقة الخامسة بعد الظهر حتى الخامسة والنصف مساءً</span></div>
+    <div class="stat"><b>٤–٥ كم</b><span>عمق رأس الجسر شرق القناة</span></div>
+    <div class="stat"><b>٨٥٠</b><span>دبابة عبرت القناة بحلول صباح ٧ أكتوبر</span></div>
+    <div class="stat"><b>١٦</b><span>حصنًا على خط بارليف، يدافع عنها ٤٥٠ جنديًا إسرائيليًا</span></div>
+    <div class="stat"><b>٢٩٠</b><span>دبابة إسرائيلية في سيناء كلها عند بدء الحرب</span></div>
+  </div>
+
+  <h3>حصيلة المدرعات والطيران</h3>
+  <div class="stats">
+    <div class="stat"><b>٢٢٥٠–٢٣٠٠</b><span>دبابة عربية مدمرة</span></div>
+    <div class="stat"><b>٤٠٠–٨٠٠</b><span>دبابة إسرائيلية مدمرة أو معطلة أو مستولى عليها</span></div>
+    <div class="stat"><b>٣٤١–٥١٤</b><span>طائرة عربية مدمرة</span></div>
+    <div class="stat"><b>١٠٢–٣٨٧</b><span>طائرة إسرائيلية مدمرة</span></div>
+    <div class="stat"><b>٧٥</b><span>مظليًا إسرائيليًا عبروا غرب القناة ليلة ١٥ أكتوبر، وهي بداية الثغرة</span></div>
+  </div>
+
+  <h3>المحطات</h3>
+  <dl class="facts">
+    <div><dt>٢٢ أكتوبر ١٩٧٣</dt><dd>قرار مجلس الأمن ٣٣٨ بوقف إطلاق النار</dd></div>
+    <div><dt>٢٥ أكتوبر ١٩٧٣</dt><dd>قرار مجلس الأمن ٣٤٠ بوقف إطلاق النار ونشر قوة دولية</dd></div>
+    <div><dt>١١ نوفمبر ١٩٧٣</dt><dd>اتفاق وقف إطلاق النار بين مصر وإسرائيل</dd></div>
+    <div><dt>١٨ يناير ١٩٧٤</dt><dd>اتفاق فض الاشتباك الأول، وانسحاب إسرائيلي غرب ممرَّي متلا والجيدي</dd></div>
+    <div><dt>٤ سبتمبر ١٩٧٥</dt><dd>اتفاق ثانٍ بانسحاب إضافي وتوسيع المنطقة العازلة</dd></div>
+    <div><dt>نوفمبر ١٩٧٧</dt><dd>زيارة الرئيس أنور السادات للقدس</dd></div>
+    <div><dt>سبتمبر ١٩٧٨</dt><dd>اتفاقيات كامب ديفيد</dd></div>
+    <div><dt>٢٦ مارس ١٩٧٩</dt><dd>معاهدة السلام، وانسحاب كامل من سيناء في موعد غايته ٢٥ أبريل ١٩٨٢</dd></div>
+    <div><dt>٢٩ سبتمبر ١٩٨٨</dt><dd>هيئة التحكيم تصدر حكمها لصالح مصر في نزاع طابا</dd></div>
+    <div><dt>١٩ مارس ١٩٨٩</dt><dd>رفع العلم المصري على طابا</dd></div>
+  </dl>
+
+  <div class="note"><strong>ملاحظة على الأرقام</strong><p>أرقام القوات والخسائر تقديرات، والمصادر الرسمية والدراسات لا تتفق على رقم واحد، فوردت هنا كمدى لا كرقم. وأرقام يوم العبور متقاربة في رواياتها، لكنها تختلف قليلًا بين مصدر وآخر.</p></div>
+  <p class="tsrc">المصادر: <a href="https://en.wikipedia.org/wiki/Yom_Kippur_War" dir="ltr">Wikipedia: Yom Kippur War</a> لأرقام القوات والخسائر وتفاصيل ٦ أكتوبر، و<a href="https://ar.wikipedia.org/wiki/ثغرة_الدفرسوار">ويكيبيديا العربية: ثغرة الدفرسوار</a> لعدد المظليين، و<a href="https://docs.un.org/ar/S/RES/338(1973)">قرار مجلس الأمن ٣٣٨</a> و<a href="https://docs.un.org/ar/S/RES/340(1973)">قرار ٣٤٠</a>. تفاصيل المحطات من قسم «إلى طابا» في هذه الصفحة.</p>
+</section>
 <section id="losses">
   <h2><span class="kicker">الثمن</span>الخسائر</h2>
   <dl class="facts">
