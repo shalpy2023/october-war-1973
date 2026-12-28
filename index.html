@@ -106,6 +106,28 @@
     ul.heroes li{margin:0}
   }
   @media (prefers-reduced-motion:no-preference){ a, nav.toc a, ul.sources li{transition:color .15s, border-color .15s, background .15s} }
+
+  ol.days{list-style:none; margin:0; padding:0; border-top:1px solid var(--hair)}
+  ol.days li.d{display:block; padding:.9rem .95rem .85rem; margin:.7rem 0; border:1px solid var(--hair); border-right:5px solid var(--teal); border-radius:.7rem; background:var(--card)}
+  ol.days li.d p{margin:.35rem 0 0; font-size:.98rem; line-height:1.95; color:var(--ink)}
+  ol.days li.d.il{border-right-color:var(--clay)}
+  ol.days li.d.mixed{border-right-color:var(--gold)}
+  ol.days li.d.pol{border-right-color:#4a6b3f}
+  .dhead{display:grid; grid-template-columns:1fr auto; align-items:center; row-gap:.15rem}
+  .dh{grid-column:1 / -1; grid-row:2}
+  .dt{font-weight:700; color:var(--teal); font-size:1rem}
+  ol.days li.d.il .dt{color:var(--clay)}
+  ol.days li.d.mixed .dt{color:var(--gold)}
+  ol.days li.d.pol .dt{color:#3f5c36}
+  .dh{font-weight:700; color:var(--ink)}
+  .chip{grid-column:2; grid-row:1; justify-self:start; font-size:.72rem; font-weight:700; letter-spacing:.02em; padding:.1rem .55rem; border-radius:999px; background:var(--teal-soft); color:var(--teal)}
+  ol.days li.d.il .chip{background:#f6e5df; color:var(--clay)}
+  ol.days li.d.mixed .chip{background:var(--note); color:#6d4a12}
+  ol.days li.d.pol .chip{background:#e8efe3; color:#3f5c36}
+  .side-key{display:flex; flex-wrap:wrap; align-items:center; gap:.35rem; font-size:.85rem; color:var(--ink2); margin:.2rem 0 1rem}
+  .side-key .key{width:.7rem; height:.7rem; border-radius:.2rem; display:inline-block; margin-inline-start:.5rem}
+  .side-key .key.eg{background:var(--teal)} .side-key .key.il{background:var(--clay)}
+  .side-key .key.mixed{background:var(--gold)} .side-key .key.pol{background:#4a6b3f}
 </style>
 </head>
 <body>
@@ -132,6 +154,7 @@
     <li><a href="#crossing">العبور</a></li>
     <li><a href="#golan">الجولان</a></li>
     <li><a href="#turning">الثغرة</a></li>
+      <li><a href="#days">يوم بيوم</a></li>
       <li><a href="#map">الخريطة</a></li>
     <li><a href="#heroes">أبطال أكتوبر</a></li>
     <li><a href="#taba">إلى طابا</a></li>
@@ -189,6 +212,92 @@
     <strong>الخطوط عند وقف النار الأخير</strong>
     <p>القوات المصرية كانت تسيطر على نحو ١٢٠٠ كيلومتر مربع شرق القناة، والقوات الإسرائيلية على نحو ١٦٠٠ كيلومتر مربع غربها، وحاصرت الجيش الثالث.</p>
   </div>
+</section>
+
+
+<section id="days">
+  <h2><span class="kicker">يوم بيوم</span>من ٦ إلى ٢٤ أكتوبر: ١٨ يومًا</h2>
+  <p>يقف هذا القسم عند كل يوم من أيام القتال، ويقول ما جرى فيه على الجبهتين دون تفاصيل أخرى. استمر القتال من ٦ إلى ٢٤ أكتوبر، أي ١٨ يومًا بين اليوم الأول والأخير؛ وبعض الروايات تحسبها ١٩ يومًا لأنها تعدّ يوم ٦ نفسه. أما القرار ٣٤٠ الذي أنهى القتال فعليًا فصدر في ٢٥ أكتوبر.</p>
+  <p class="side-key"><span class="key eg"></span>مصر <span class="key il"></span>إسرائيل <span class="key mixed"></span>الجبهتان <span class="key pol"></span>سياسة والأمم المتحدة</p>
+  <ol class="days">
+      <li class="d eg">
+        <div class="dhead"><span class="dt">٦ أكتوبر</span><span class="chip">مصر</span><span class="dh">العبور</span></div>
+        <p>الساعة ٢ ظهرًا: أكثر من ٢٠٠ طائرة مصرية تضرب مطارات ومواقع في سيناء، وأكثر من ٢٠٠٠ مدفع تقصف خط بارليف ٥٣ دقيقة. من ١٤:٠٥ بدأت الموجات تعبر القناة، وفي المساء عبرت أول الدبابات. وفي الساعة نفسها هاجمت سوريا في الجولان، وسقط موقع حرمون في يدها.</p>
+      </li>
+      <li class="d eg">
+        <div class="dhead"><span class="dt">٧ أكتوبر</span><span class="chip">مصر</span><span class="dh">توسيع الرؤوس وتثبيت الجولان</span></div>
+        <p>المصريون يوسّعون الرؤوس أربعة كيلومترات أخرى ويصدّون هجمات مضادة، ويستكملون السيطرة على القنطرة الشرقية. وفي الشمال تسيطر سوريا على معظم جنوب الجولان، وتبدأ إسرائيل دفع الاحتياط على دفعات.</p>
+      </li>
+      <li class="d il">
+        <div class="dhead"><span class="dt">٨ أكتوبر</span><span class="chip">إسرائيل</span><span class="dh">أول هجوم مضاد يفشل</span></div>
+        <p>فرقة أدان المدرعة تهاجم جنوبًا نحو المواقع المقابلة للإسماعيلية، فتتلقاها مشاة متحصنة بصواريخ مضادة للدروع: كتيبة كاملة تفقد ١٨ دبابة من ٢٥ في دقائق. في المساء يعمّق المصريون رؤوسهم إلى ٨–١٠ كيلومترات شرق القناة.</p>
+      </li>
+      <li class="d mixed">
+        <div class="dhead"><span class="dt">٩ أكتوبر</span><span class="chip">الجبهتان</span><span class="dh">الجولان يتوقف، وسيناء تهدأ</span></div>
+        <p>في «وادي الدموع» عند ممر القنيطرة تصدّ كتيبة مدرعة إسرائيلية لواءً سوريًا وتفقده نحو ٢٦٠ دبابة منذ بداية الحرب. وفي البحر تغرق زوارق إسرائيلية ثلاثة زوارق مصرية قبالة الدلتا. وتقرر إسرائيل وقف الهجوم في سيناء والتركيز على الشمال.</p>
+      </li>
+      <li class="d il">
+        <div class="dhead"><span class="dt">١٠ أكتوبر</span><span class="chip">إسرائيل</span><span class="dh">آخر جندي سوري يعود</span></div>
+        <p>آخر وحدة سورية تعود إلى ما وراء الخط البنفسجي، خط وقف النار قبل الحرب، بعد أن فقدت نحو ٩٠٠ دبابة. وتضرب إسرائيل محطات كهرباء ومطارات ومصافي في عمق سوريا، ويبدأ اتحاد سوفييتي جسرًا جويًا لإعادة التسليح.</p>
+      </li>
+      <li class="d il">
+        <div class="dhead"><span class="dt">١١ أكتوبر</span><span class="chip">إسرائيل</span><span class="dh">الطريق إلى دمشق</span></div>
+        <p>بعد نقاش حكومي، تقرر إسرائيل عبور الخط البنفسجي. قواتها تتقدم على محور القنيطرة–دمشق وتأخذ خان أرنبة ومزرعة بيت جن، ويحذر السوفييت واشنطن من اقتراب القتال من دمشق.</p>
+      </li>
+      <li class="d pol">
+        <div class="dhead"><span class="dt">١٢ أكتوبر</span><span class="chip">السياسة والأمم المتحدة</span><span class="dh">جسر جوي أمريكي ووقف نار مرفوض</span></div>
+        <p>واشنطن تبدأ جسرًا جويًا لتسليح إسرائيل. إسرائيل تقبل وقف إطلاق نار في مكانه لأن مخزونها شارف على النفاد، ويرفض السادات لأنه يرى أن القوات المصرية لم تحقق بعد ما يكفي سياسيًا.</p>
+      </li>
+      <li class="d mixed">
+        <div class="dhead"><span class="dt">١٣ أكتوبر</span><span class="chip">الجبهتان</span><span class="dh">العراق والأردن يدخلان الجبهة</span></div>
+        <p>فرقة مدرعة عراقية تصل إلى الجولان وتضرب الجناح الجنوبي للجيوب الإسرائيلي في سوريا، ويلحقها لواء أردني. المعارك على تلال حرمون وتل عنتر وتل العلقية تتحول إلى كرّ وفرّ لعدة أيام.</p>
+      </li>
+      <li class="d eg">
+        <div class="dhead"><span class="dt">١٤ أكتوبر</span><span class="chip">مصر</span><span class="dh">هجوم السادات المدرع</span></div>
+        <p>الساعة ٦:٣٠ صباحًا: لواءات مدرعة وميكانيكية مصرية تتقدم شرقًا نحو مضيقي متلا والجدي وقاعدة رفيديم، خارج مظلة الصواريخ. تُدمَّر نحو ٢٠٠–٢٥٠ دبابة مصرية، وتفقد إسرائيل عشرات الدبابات فقط، ويتوقف الهجوم. هذه المعركة هي التي فتحت الباب أمام العبور الإسرائيلي غربًا.</p>
+      </li>
+      <li class="d il">
+        <div class="dhead"><span class="dt">١٥ أكتوبر</span><span class="chip">إسرائيل</span><span class="dh">الدفرسوار: بداية العبور المضاد</span></div>
+        <p>فرقة شارون تفتح ممرًا بين الجيشين الثاني والثالث عند البحيرات المرة، في المسافة التي لم تكن محتلة بقوة. «المزرعة الصينية»، وهي محطة تجارب زراعية، تصبح ساحة قتال قاسية على الطريق إلى نقطة العبور.</p>
+      </li>
+      <li class="d il">
+        <div class="dhead"><span class="dt">١٦ أكتوبر</span><span class="chip">إسرائيل</span><span class="dh">أول قوات إسرائيلية غرب القناة</span></div>
+        <p>الساعة ١:٣٥ صباحًا: مظليون إسرائيليون يعبرون القناة في زوارق مطاطية ويجدون الضفة الغربية خالية. في اليوم نفسه يطلب السادات من السوفييت تحريك مجلس الأمن لوقف إطلاق النار.</p>
+      </li>
+      <li class="d pol">
+        <div class="dhead"><span class="dt">١٧ أكتوبر</span><span class="chip">السياسة والأمم المتحدة</span><span class="dh">كوبري فوق القناة وحظر نفطي</span></div>
+        <p>كوبري عائم يصل إلى القناة قبل الفجر ويفتح نحو الساعة ٤ عصرًا، فتبدأ الدبابات بالعبور غربًا. وفي اليوم نفسه تعلن عشر دول عربية في أوبك تقليص إنتاج النفط حتى انسحاب إسرائيل من الأراضي التي احتلتها ١٩٦٧.</p>
+      </li>
+      <li class="d il">
+        <div class="dhead"><span class="dt">١٨ أكتوبر</span><span class="chip">إسرائيل</span><span class="dh">فرقتان غرب القناة</span></div>
+        <p>فرقتا أدان وماجن تعبران إلى الضفة الغربية وتتجهان جنوبًا خلف الجيش الثالث، وتدمران بطاريات صواريخ أرض-جو على الطريق، فيصبح الطيران الإسرائيلي أكثر حرية في العمل.</p>
+      </li>
+      <li class="d mixed">
+        <div class="dhead"><span class="dt">١٩ أكتوبر</span><span class="chip">الجبهتان</span><span class="dh">نحو الإسماعيلية</span></div>
+        <p>شارون يدفع شمالًا لقطع طرق إمداد الجيش الثاني، وتصدّه قوات مظلات ووحدات صاعقة مصرية جنوب الإسماعيلية. وتستمر المعارك على محور «طُرتور» بين نقطة العبور والجيش الثاني.</p>
+      </li>
+      <li class="d il">
+        <div class="dhead"><span class="dt">٢٠ أكتوبر</span><span class="chip">إسرائيل</span><span class="dh">دمشق على مرمى النيران</span></div>
+        <p>في الشمال تصل القوات الإسرائيلية إلى نحو ٣٠ كيلومترًا من دمشق وتقصف أطرافها، وتتوقف بعدها بسبب وصول القوات العراقية والأردنية وضغط سياسي دولي.</p>
+      </li>
+      <li class="d il">
+        <div class="dhead"><span class="dt">٢١ أكتوبر</span><span class="chip">إسرائيل</span><span class="dh">حصار الجيش الثالث</span></div>
+        <p>أدان يقطع آخر طريق يربط الجيش الثالث المصري بشرق القناة، فيصبح الحصار كاملًا على نحو ٣٠–٤٥ ألف جندي. وفي ليل ٢١–٢٢ أكتوبر تستعيد إسرائيل موقع حرمون.</p>
+      </li>
+      <li class="d pol">
+        <div class="dhead"><span class="dt">٢٢ أكتوبر</span><span class="chip">السياسة والأمم المتحدة</span><span class="dh">القرار ٣٣٨</span></div>
+        <p>مجلس الأمن يصدر القرار ٣٣٨: وقف إطلاق النار خلال ١٢ ساعة، وتنفيذ القرار ٢٤٢ والتفاوض. وقف النار يدخل حيز التنفيذ الساعة ٦:٥٢ مساءً، وينهار في الساعات نفسها مع تبادل الاتهامات، وتُطلق صواريخ سكود على مواقع إسرائيلية.</p>
+      </li>
+      <li class="d pol">
+        <div class="dhead"><span class="dt">٢٣ أكتوبر</span><span class="chip">السياسة والأمم المتحدة</span><span class="dh">القرار ٣٣٩ والقتال يكمل</span></div>
+        <p>مجلس الأمن يصدر القرار ٣٣٩ بتأكيد وقف النار وإرسال مراقبين. على الأرض يستأنف أدان التقدم جنوبًا ويحكم الحصار على الجيش الثالث، والقتال يستمر على الجبهتين.</p>
+      </li>
+      <li class="d mixed">
+        <div class="dhead"><span class="dt">٢٤ أكتوبر</span><span class="chip">الجبهتان</span><span class="dh">السويس ووقف النار الثاني</span></div>
+        <p>محاولة إسرائيلية لدخول مدينة السويس تُصد وتفقد نحو ٨٠ قتيلًا. الاتحاد السوفييتي يهدد بإرسال قوات، وترفع الولايات المتحدة استعداد قواتها النووية. مجلس الأمن يصدر القرار ٣٤٠ في ٢٥ أكتوبر، ويصمد وقف النار هذه المرة، وعلى الجبهة المصرية صار فعليًا في ٢٨ أكتوبر.</p>
+      </li>
+  </ol>
+  <p class="credit">الأيام والمواعيد من <a href="https://en.wikipedia.org/wiki/Yom_Kippur_War">ويكيبيديا الإنجليزية: حرب أكتوبر</a> و<a href="https://waratlas.app/campaign/yom-kippur-1973/">War Atlas: Yom Kippur War 1973</a> و<a href="https://www.jta.org/archive/timeline-of-yom-kippur-war-2">الوكالة اليهودية للأنباء: خط زمني للحرب</a>. الأرقام تقديرية وتختلف من مصدر لآخر.</p>
 </section>
 
 <section id="map">
