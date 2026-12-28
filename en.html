@@ -240,6 +240,26 @@
   #memory h3{font-size:1.05rem; color:var(--gold); margin:1.5rem 0 .4rem}
   @media (min-width:48rem){ #memory .mem{grid-template-columns:repeat(2,minmax(0,1fr))} }
   #memory .ar-title{font-size:.85em; font-weight:400; color:var(--ink2); display:inline-block; margin-inline-start:.25rem}
+
+  #golan-map .mk{cursor:pointer}
+  #golan-map .mkhit{fill:transparent}
+  #golan-map .mkdot{fill:#fffdf8; stroke:#8a3f2b; stroke-width:2.2}
+  #golan-map .mknum{font-size:11px; font-weight:700; fill:#8a3f2b; pointer-events:none}
+  #golan-map .mklab{font-size:10px; fill:#1c2320; pointer-events:none; paint-order:stroke; stroke:#eee2ca; stroke-width:3px; stroke-linejoin:round}
+  #golan-map .mk.on .mkdot{fill:#8a3f2b; stroke:#fffdf8; stroke-width:3}
+  #golan-map .mk.on .mknum{fill:#fffdf8}
+  #golan-map .mk:focus{outline:none}
+  #golan-map .mk:focus-visible .mkdot{stroke:#a5762b; stroke-width:3.4}
+  #golan-map .mapinfo{margin:.9rem 0 .3rem; background:var(--card); border:1px solid var(--hair); border-inline-start:4px solid var(--clay); border-radius:.7rem; padding:.75rem .9rem}
+  #golan-map .mi-item h3{margin:0 0 .1rem; font-size:1.02rem}
+  #golan-map .mi-sub{margin:0 0 .4rem !important; font-size:.8rem; font-weight:700; color:var(--clay)}
+  #golan-map .mi-item p{margin:0 0 .4rem; font-size:.94rem; line-height:1.9}
+  #golan-map .mi-src{margin:0 !important; font-size:.79rem; color:var(--ink2); line-height:1.7}
+  #golan-map .mapchips{list-style:none; display:flex; flex-wrap:wrap; gap:.4rem; padding:0; margin:.7rem 0 1rem}
+  #golan-map .mapchips button{font:inherit; font-size:.82rem; background:#fff; border:1px solid var(--hair); border-radius:99px; padding:.28rem .7rem; cursor:pointer; color:var(--ink)}
+  #golan-map .mapchips button:hover{border-color:var(--clay)}
+  #golan-map .mapchips button.on{background:var(--clay); border-color:var(--clay); color:#fff}
+  #golan-map .mapchips button:focus-visible{outline:2px solid var(--gold); outline-offset:2px}
 </style>
 </head>
 <body>
@@ -258,6 +278,7 @@
     <li><a href="#barlev">Bar-Lev Line</a></li>
     <li><a href="#crossing">The crossing</a></li>
     <li><a href="#golan">The Golan</a></li>
+      <li><a href="#golan-map">Golan map</a></li>
     <li><a href="#turning">The turning point</a></li>
     <li><a href="#battles">The big battles</a></li>
     <li><a href="#days">Day by day</a></li>
@@ -310,6 +331,120 @@
   <p>At the same hour Syria attacked on the Golan front, and in the first days its forces reached advanced positions inside the plateau. Israel mobilised its reserves and pushed the Syrian forces back to the previous ceasefire line in about three days, then counter-attacked as far as the edge of the plateau on the Damascus road and shelled its outskirts.</p>
 </section>
 
+
+<section id="golan-map">
+  <h2><span class="kicker">For orientation</span>The Golan map, point by point</h2>
+  <p>A small schematic map of the Golan front in October 1973, not an aerial photograph or a military map. North is at the top, Galilee to the west, the Golan plateau in the middle and Damascus to the east. Tap any numbered point to read what happened there and where it comes from.</p>
+  <figure class="map">
+    <svg viewBox="0 0 400 520" role="img" aria-label="Schematic map of the Golan front in October 1973: the Syrian attack, then the Israeli counter-offensive to the outskirts of Damascus">
+      <defs>
+        <marker id="garwA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="#2f6d6a"></path>
+        </marker>
+        <marker id="garwI" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="#8a3f2b"></path>
+        </marker>
+      </defs>
+      <rect x="0" y="0" width="400" height="520" fill="#eee2ca"></rect>
+      <rect x="0" y="0" width="112" height="520" fill="#e2e8d2"></rect>
+      <ellipse cx="78" cy="452" rx="36" ry="26" fill="#cddfe1"></ellipse>
+      <text x="78" y="496" text-anchor="middle" font-size="11" fill="#2b5a58">Sea of Galilee</text>
+      <text x="52" y="60" text-anchor="middle" font-size="12" fill="#8b8574">Galilee</text>
+      <text x="162" y="486" text-anchor="middle" font-size="14" fill="#8b8574">The Golan</text>
+      <text x="338" y="464" text-anchor="middle" font-size="11" fill="#8b8574">Syria</text>
+      <path d="M246,44 C238,110 242,170 234,240 C228,310 216,380 206,470" fill="none" stroke="#7a4b9c" stroke-width="2" stroke-dasharray="6 5" opacity=".85"></path>
+      <polygon points="186,104 230,104 208,54" fill="#cfd3c0" stroke="#b9bda6" stroke-width="1"></polygon>
+      <path d="M160,158 L212,150" stroke="#b9bda6" stroke-width="7" stroke-linecap="round"></path>
+      <line x1="345" y1="150" x2="230" y2="136" stroke="#2f6d6a" stroke-width="4" marker-end="url(#garwA)"></line>
+      <line x1="352" y1="246" x2="200" y2="262" stroke="#2f6d6a" stroke-width="4" marker-end="url(#garwA)"></line>
+      <text x="306" y="196" text-anchor="middle" font-size="10.5" fill="#2f6d6a" paint-order="stroke" stroke="#eee2ca" stroke-width="3" stroke-linejoin="round">Syrian attack</text>
+      <line x1="176" y1="284" x2="326" y2="356" stroke="#8a3f2b" stroke-width="4.5" marker-end="url(#garwI)"></line>
+      <text x="238" y="352" text-anchor="middle" font-size="10.5" fill="#8a3f2b" paint-order="stroke" stroke="#eee2ca" stroke-width="3" stroke-linejoin="round">Counter-attack</text>
+      <line x1="332" y1="360" x2="386" y2="384" stroke="#8b8574" stroke-width="2.5" stroke-dasharray="3 4"></line>
+      <g class="mk-g">
+        <g class="mk on" data-i="1" tabindex="0" role="button" aria-pressed="true" aria-label="Mount Hermon">
+          <circle class="mkhit" cx="208" cy="80" r="17"></circle>
+          <circle class="mkdot" cx="208" cy="80" r="11"></circle>
+          <text class="mknum" x="208" y="84" text-anchor="middle">1</text>
+          <text class="mklab" x="196" y="120" text-anchor="middle">Mount Hermon</text>
+        </g>
+        <g class="mk" data-i="2" tabindex="0" role="button" aria-pressed="false" aria-label="Valley of Tears">
+          <circle class="mkhit" cx="186" cy="152" r="17"></circle>
+          <circle class="mkdot" cx="186" cy="152" r="11"></circle>
+          <text class="mknum" x="186" y="156" text-anchor="middle">2</text>
+          <text class="mklab" x="186" y="190" text-anchor="middle">Valley of Tears</text>
+        </g>
+        <g class="mk" data-i="3" tabindex="0" role="button" aria-pressed="false" aria-label="Quneitra">
+          <circle class="mkhit" cx="152" cy="258" r="17"></circle>
+          <circle class="mkdot" cx="152" cy="258" r="11"></circle>
+          <text class="mknum" x="152" y="262" text-anchor="middle">3</text>
+          <text class="mklab" x="152" y="236" text-anchor="middle">Quneitra</text>
+        </g>
+        <g class="mk" data-i="4" tabindex="0" role="button" aria-pressed="false" aria-label="Purple Line">
+          <circle class="mkhit" cx="216" cy="430" r="17"></circle>
+          <circle class="mkdot" cx="216" cy="430" r="11"></circle>
+          <text class="mknum" x="216" y="434" text-anchor="middle">4</text>
+          <text class="mklab" x="164" y="438" text-anchor="middle">Purple Line</text>
+        </g>
+        <g class="mk" data-i="5" tabindex="0" role="button" aria-pressed="false" aria-label="Road to Damascus">
+          <circle class="mkhit" cx="352" cy="372" r="17"></circle>
+          <circle class="mkdot" cx="352" cy="372" r="11"></circle>
+          <text class="mknum" x="352" y="376" text-anchor="middle">5</text>
+          <text class="mklab" x="352" y="404" text-anchor="middle">Road to Damascus</text>
+        </g>
+      </g>
+    </svg>
+    <figcaption>A schematic map, not to scale. The positions are approximate and built on the sources given under each point.</figcaption>
+  </figure>
+  <div class="mapinfo" aria-live="polite">
+    <div class="mi-item" data-i="1">
+      <h3>Mount Hermon</h3>
+      <p class="mi-sub">The far north of the Golan</p>
+      <p>The Israeli position on the mountain fell on 6 October, an attempt to retake it the next day failed, and the summit was recovered on the night of 21-22 October, the last night of fighting in the north.</p>
+      <p class="mi-src">Source: <a href="https://en.wikipedia.org/wiki/Third_Battle_of_Mount_Hermon">Wikipedia: Third Battle of Mount Hermon</a></p>
+    </div>
+    <div class="mi-item" data-i="2" hidden>
+      <h3>The Valley of Tears</h3>
+      <p class="mi-sub">6-9 October</p>
+      <p>In a valley between a hill and a ridge in the northern Golan, Israel&#8217;s 7th Armored Brigade stopped a Syrian advance several times its size, and the battle has kept the name since.</p>
+      <p class="mi-src">Source: <a href="https://www.warsofisrael.com/en/battles/battle-of-the-valley-of-tears-1973/">Wars of Israel: the Valley of Tears</a> and <a href="https://en.wikipedia.org/wiki/Valley_of_Tears">Wikipedia: Valley of Tears</a></p>
+    </div>
+    <div class="mi-item" data-i="3" hidden>
+      <h3>Quneitra</h3>
+      <p class="mi-sub">The capital of the Golan</p>
+      <p>It had been in Israeli hands since 10 June 1967. Syrian forces took it in the first days of the October fighting, Israel retook it in the counter-offensive, and it was badly damaged.</p>
+      <p class="mi-src">Source: <a href="https://en.wikipedia.org/wiki/Quneitra">Wikipedia: Quneitra</a> and <a href="https://en.wikipedia.org/wiki/Quneitra_Governorate">Wikipedia: Quneitra Governorate</a></p>
+    </div>
+    <div class="mi-item" data-i="4" hidden>
+      <h3>The Purple Line</h3>
+      <p class="mi-sub">The ceasefire line after June 1967</p>
+      <p>This is where the fighting stopped in June 1967, and the line that stood until October 1973. Syrian forces crossed it westward in the first days; after three days Israel pushed them back to it, then began the counter-offensive into Syria.</p>
+      <p class="mi-src">Source: <a href="https://en.wikipedia.org/wiki/Syrian_Front_(Yom_Kippur_War)">Wikipedia: the Syrian front in the Yom Kippur War</a></p>
+    </div>
+    <div class="mi-item" data-i="5" hidden>
+      <h3>The road to Damascus</h3>
+      <p class="mi-sub">The counter-offensive</p>
+      <p>After recovering the positions, Israeli forces advanced east and shelled the outskirts of Damascus, then the advance stopped.</p>
+      <p class="mi-src">Source: <a href="https://en.wikipedia.org/wiki/1973_October_War">Wikipedia: 1973 October War</a></p>
+    </div>
+  </div>
+  <ul class="mapchips">
+    <li><button type="button" data-i="1" class="on">1 Mount Hermon</button></li>
+    <li><button type="button" data-i="2">2 The Valley of Tears</button></li>
+    <li><button type="button" data-i="3">3 Quneitra</button></li>
+    <li><button type="button" data-i="4">4 The Purple Line</button></li>
+    <li><button type="button" data-i="5">5 The road to Damascus</button></li>
+  </ul>
+  <ul class="legend">
+    <li><span class="sw teal"></span>Green arrows: the Syrian attack westward on 6 October.</li>
+    <li><span class="sw clay"></span>Red arrow: the Israeli counter-attack east to the outskirts of Damascus.</li>
+    <li><span class="sw dash"></span>The dashed purple line: the ceasefire line after June 1967, the line standing when the war began.</li>
+  </ul>
+  <div class="note">
+    <strong>What the map shows and what it does not</strong>
+    <p>The map shows the directions of the fighting and the positions, not the numbers of forces or losses: estimates for the Syrian front differ widely between sources, and the detail is in the Golan section and in the sources under each point. The distances are not real.</p>
+  </div>
+</section>
 <section id="turning">
   <h2><span class="kicker">The second week</span>The gap and the ceasefires</h2>
   <ol class="timeline">
@@ -1169,6 +1304,32 @@
 <script>
 (function(){
   var sec = document.getElementById('map');
+  if(!sec || !sec.querySelectorAll) return;
+  var mks = [].slice.call(sec.querySelectorAll('.mk'));
+  var chips = [].slice.call(sec.querySelectorAll('.mapchips button'));
+  var items = [].slice.call(sec.querySelectorAll('.mi-item'));
+  function select(i){
+    items.forEach(function(it){ it.hidden = it.getAttribute('data-i') !== i; });
+    mks.forEach(function(m){
+      var on = m.getAttribute('data-i') === i;
+      m.classList.toggle('on', on);
+      m.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    chips.forEach(function(c){ c.classList.toggle('on', c.getAttribute('data-i') === i); });
+  }
+  function bind(el){
+    el.addEventListener('click', function(){ select(el.getAttribute('data-i')); });
+    el.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); select(el.getAttribute('data-i')); }
+    });
+  }
+  mks.forEach(bind); chips.forEach(bind);
+})();
+</script>
+
+<script>
+(function(){
+  var sec = document.getElementById('golan-map');
   if(!sec || !sec.querySelectorAll) return;
   var mks = [].slice.call(sec.querySelectorAll('.mk'));
   var chips = [].slice.call(sec.querySelectorAll('.mapchips button'));
