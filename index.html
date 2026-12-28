@@ -176,6 +176,35 @@
   @media (min-width:48rem){
     #numbers .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
   }
+
+  #quiz .quizbar{display:flex; flex-wrap:wrap; justify-content:space-between; gap:.4rem .8rem; font-size:.85rem; color:var(--ink2); background:var(--teal-soft); border:1px solid var(--hair); border-radius:.7rem; padding:.5rem .85rem; margin:.3rem 0 1.1rem}
+  #quiz .qscore{color:var(--teal); font-weight:700}
+  #quiz ol.quiz{list-style:none; margin:0; padding:0; counter-reset:q}
+  #quiz .q{background:var(--card); border:1px solid var(--hair); border-radius:.8rem; padding:.85rem .9rem 1rem; margin:0 0 .85rem}
+  #quiz .qt{font-weight:700; margin:0 0 .65rem; line-height:1.75; position:relative; padding-inline-start:2rem; min-height:1.75rem}
+  #quiz .qt::before{counter-increment:q; content:counter(q, arabic-indic); position:absolute; inset-inline-start:0; top:.1rem; width:1.5rem; height:1.5rem; line-height:1.5rem; text-align:center; font-size:.8rem; font-weight:700; color:var(--teal); background:var(--teal-soft); border:1px solid var(--hair); border-radius:50%}
+  #quiz .opts{list-style:none; margin:0; padding:0; display:grid; gap:.4rem}
+  #quiz .opt{width:100%; text-align:start; font:inherit; font-size:.95rem; line-height:1.7; color:var(--ink); background:#fff; border:1px solid var(--hair); border-radius:.6rem; padding:.5rem .8rem; cursor:pointer}
+  #quiz .opt:hover{border-color:var(--teal); background:var(--teal-soft)}
+  #quiz .opt:focus-visible{outline:2px solid var(--gold); outline-offset:2px}
+  #quiz .q.done .opt{cursor:default}
+  #quiz .q.done .opt:hover{border-color:var(--hair); background:#fff}
+  #quiz .opt.ok{border-color:var(--teal); background:var(--teal-soft); color:var(--teal); font-weight:700}
+  #quiz .q.done .opt.ok:hover{border-color:var(--teal); background:var(--teal-soft)}
+  #quiz .opt.bad{border-color:var(--clay); background:#f9ebe6; color:var(--clay); font-weight:700}
+  #quiz .q.done .opt.bad:hover{border-color:var(--clay); background:#f9ebe6}
+  #quiz .opt:disabled{opacity:1}
+  #quiz .fb{margin:.7rem 0 0; border-inline-start:3px solid var(--teal); background:var(--teal-soft); border-radius:.4rem; padding:.5rem .8rem; font-size:.9rem; line-height:1.7}
+  #quiz .fb.bad{border-color:var(--clay); background:#f9ebe6}
+  #quiz .fb p{margin:0}
+  #quiz .fbt{font-weight:700; color:var(--teal)}
+  #quiz .fb.bad .fbt{color:var(--clay)}
+  #quiz .fbs{color:var(--ink2); margin-top:.2rem !important}
+  #quiz .qresult{margin:1rem 0 0; background:var(--note); border:1px solid var(--note-edge); border-radius:.8rem; padding:.9rem 1rem; text-align:center}
+  #quiz .qrt{margin:0; font-weight:700; font-size:1.15rem; color:var(--clay)}
+  #quiz .qrd{margin:.3rem 0 .7rem; color:var(--ink2); font-size:.92rem}
+  #quiz .qreset{font:inherit; font-size:.9rem; font-weight:700; color:var(--card); background:var(--teal); border:0; border-radius:.55rem; padding:.45rem 1.1rem; cursor:pointer}
+  #quiz .qreset:hover{background:#184b45}
 </style>
 </head>
 <body>
@@ -213,6 +242,7 @@
     <li><a href="#numbers">بالأرقام</a></li>
     <li><a href="#losses">الخسائر</a></li>
     <li><a href="#gallery">صور ووثائق</a></li>
+      <li><a href="#quiz">اختبر معلوماتك</a></li>
       <li><a href="#sources">المصادر</a></li>
   </ul>
 </nav>
@@ -728,6 +758,134 @@
   </div>
 </section>
 
+
+<section id="quiz" data-digits="ar">
+  <h2><span class="kicker">اختبر معلوماتك</span>كم تعرف عن أكتوبر ١٩٧٣؟</h2>
+  <p>عشرة أسئلة، كلها من هذه الصفحة: التوقيت، والمانع، والعبور، والمعارك، والقرارات، وحتى طابا. اختر إجابة واحدة لكل سؤال، فيظهر لك التصحيح مع سببه، ثم نتيجتك في النهاية.</p>
+
+  <div class="quizbar">
+    <span class="qcount" aria-live="polite">لم تُجب بعد</span>
+    <span class="qscore" aria-live="polite"></span>
+  </div>
+
+  <ol class="quiz">
+    <li class="q" data-answer="2">
+      <p class="qt">في أي ساعة بدأ الهجوم المصري يوم ٦ أكتوبر ١٩٧٣؟</p>
+      <ul class="opts">
+        <li><button type="button" class="opt">السادسة صباحًا</button></li>
+        <li><button type="button" class="opt">العاشرة صباحًا</button></li>
+        <li><button type="button" class="opt">الثانية بعد الظهر</button></li>
+        <li><button type="button" class="opt">السادسة مساءً</button></li>
+      </ul>
+      <div class="fb" hidden><p class="fbt"></p><p class="fbs">بدأ التمهيد الناري في الثانية بعد الظهر واستمر ٥٣ دقيقة، ثم عبرت الموجة الأولى. التفصيل في <a href="#crossing">قسم «العبور»</a>.</p></div>
+    </li>
+
+    <li class="q" data-answer="1">
+      <p class="qt">ما اسم خط التحصينات الإسرائيلي على الضفة الشرقية للقناة؟</p>
+      <ul class="opts">
+        <li><button type="button" class="opt">خط مجينو</button></li>
+        <li><button type="button" class="opt">خط بارليف</button></li>
+        <li><button type="button" class="opt">خط غور</button></li>
+        <li><button type="button" class="opt">خط اللطرون</button></li>
+      </ul>
+      <div class="fb" hidden><p class="fbt"></p><p class="fbs">حمل الاسم من حاييم بارليف، رئيس الأركان الإسرائيلي الذي أشرف على بنائه. التفصيل في <a href="#barlev">قسم «خط بارليف»</a>.</p></div>
+    </li>
+
+    <li class="q" data-answer="1">
+      <p class="qt">كم كان عرض قناة السويس عند خط المواجهة؟</p>
+      <ul class="opts">
+        <li><button type="button" class="opt">من ٨٠ إلى ١٠٠ متر</button></li>
+        <li><button type="button" class="opt">من ١٨٠ إلى ٢٠٠ متر</button></li>
+        <li><button type="button" class="opt">من ٣٠٠ إلى ٣٥٠ مترًا</button></li>
+        <li><button type="button" class="opt">نحو ٥٠٠ متر</button></li>
+      </ul>
+      <div class="fb" hidden><p class="fbt"></p><p class="fbs">عرض القناة من ١٨٠ إلى ٢٠٠ متر، والساتر الترابي حتى ٢٠ مترًا بميل من ٤٥ إلى ٦٥ درجة. في <a href="#barlev">قسم «خط بارليف والقناة»</a>.</p></div>
+    </li>
+
+    <li class="q" data-answer="1">
+      <p class="qt">كم حصنًا كان على خط بارليف، وكم جنديًا كان يدافع عنها؟</p>
+      <ul class="opts">
+        <li><button type="button" class="opt">٨ حصون و٢٠٠ جندي</button></li>
+        <li><button type="button" class="opt">١٦ حصنًا و٤٥٠ جنديًا</button></li>
+        <li><button type="button" class="opt">٣٠ حصنًا و٩٠٠ جندي</button></li>
+        <li><button type="button" class="opt">٤٠ حصنًا و١٥٠٠ جندي</button></li>
+      </ul>
+      <div class="fb" hidden><p class="fbt"></p><p class="fbs">ستة عشر حصنًا يدافع عنها ٤٥٠ جنديًا إسرائيليًا. الرقم في <a href="#numbers">قسم «بالأرقام»</a>.</p></div>
+    </li>
+
+    <li class="q" data-answer="1">
+      <p class="qt">من أين جاء اسم «المزرعة الصينية»؟</p>
+      <ul class="opts">
+        <li><button type="button" class="opt">من وحدة صينية شاركت في القتال</button></li>
+        <li><button type="button" class="opt">من مضخات يابانية ظنّ الجنود أن حروفها صينية</button></li>
+        <li><button type="button" class="opt">من اسم مزرعة مصرية قديمة</button></li>
+        <li><button type="button" class="opt">من قرية على الضفة الشرقية</button></li>
+      </ul>
+      <div class="fb" hidden><p class="fbt"></p><p class="fbs">محطة زراعية أنشأتها الحكومة المصرية في الخمسينيات واستوردت مضخاتها من اليابان، وحين احتلتها إسرائيل في ١٩٦٧ ظنّ الجنود أن الحروف على المضخات صينية. في <a href="#battles">قسم «المعارك الكبيرة»</a>.</p></div>
+    </li>
+
+    <li class="q" data-answer="1">
+      <p class="qt">كم دبابة إسرائيلية فُقدت في اشتباك واحد داخل المزرعة الصينية؟</p>
+      <ul class="opts">
+        <li><button type="button" class="opt">٧ دبابات</button></li>
+        <li><button type="button" class="opt">٢٧ دبابة</button></li>
+        <li><button type="button" class="opt">٧٥ دبابة</button></li>
+        <li><button type="button" class="opt">١٣٠ دبابة</button></li>
+      </ul>
+      <div class="fb" hidden><p class="fbt"></p><p class="fbs">٢٧ دبابة في اشتباك واحد، فجرّب الإسرائيليون محاور أخرى. في <a href="#battles">قسم «المعارك الكبيرة»</a>.</p></div>
+    </li>
+
+    <li class="q" data-answer="0">
+      <p class="qt">كم مظليًا إسرائيليًا عبروا غرب القناة في الليلة الأولى من الثغرة؟</p>
+      <ul class="opts">
+        <li><button type="button" class="opt">٧٥ مظليًا</button></li>
+        <li><button type="button" class="opt">٢٥٠ مظليًا</button></li>
+        <li><button type="button" class="opt">٥٠٠ مظلي</button></li>
+        <li><button type="button" class="opt">٧٥٠ مظليًا</button></li>
+      </ul>
+      <div class="fb" hidden><p class="fbt"></p><p class="fbs">٧٥ مظليًا في ليلة ١٥ أكتوبر، وكانت هذه بداية الثغرة. في <a href="#turning">قسم «الثغرة»</a> و<a href="#numbers">قسم «بالأرقام»</a>.</p></div>
+    </li>
+
+    <li class="q" data-answer="1">
+      <p class="qt">من كان رئيس أركان القوات المسلحة المصرية وقت الحرب؟</p>
+      <ul class="opts">
+        <li><button type="button" class="opt">عبد الغني الجمسي</button></li>
+        <li><button type="button" class="opt">سعد الدين الشاذلي</button></li>
+        <li><button type="button" class="opt">أحمد إسماعيل علي</button></li>
+        <li><button type="button" class="opt">محمد فوزي</button></li>
+      </ul>
+      <div class="fb" hidden><p class="fbt"></p><p class="fbs">سعد الدين الشاذلي رئيس الأركان، وعبد الغني الجمسي رئيس هيئة العمليات، وأحمد إسماعيل علي وزير الحربية والقائد العام. في <a href="#leaders">قسم «صنّاع القرار»</a>.</p></div>
+    </li>
+
+    <li class="q" data-answer="1">
+      <p class="qt">أي قرار لمجلس الأمن دعا إلى وقف إطلاق النار في ٢٢ أكتوبر ١٩٧٣؟</p>
+      <ul class="opts">
+        <li><button type="button" class="opt">القرار ٢٤٢</button></li>
+        <li><button type="button" class="opt">القرار ٣٣٨</button></li>
+        <li><button type="button" class="opt">القرار ٣٤٠</button></li>
+        <li><button type="button" class="opt">القرار ٤٢٥</button></li>
+      </ul>
+      <div class="fb" hidden><p class="fbt"></p><p class="fbs">القرار ٣٣٨ في ٢٢ أكتوبر، ثم القرار ٣٤٠ في ٢٥ أكتوبر بنشر قوة دولية. في <a href="#numbers">قسم «بالأرقام»</a> و<a href="#taba">قسم «إلى طابا»</a>.</p></div>
+    </li>
+
+    <li class="q" data-answer="2">
+      <p class="qt">متى رُفع العلم المصري على طابا؟</p>
+      <ul class="opts">
+        <li><button type="button" class="opt">٢٥ أبريل ١٩٨٢</button></li>
+        <li><button type="button" class="opt">٢٩ سبتمبر ١٩٨٨</button></li>
+        <li><button type="button" class="opt">١٩ مارس ١٩٨٩</button></li>
+        <li><button type="button" class="opt">٦ أكتوبر ١٩٨١</button></li>
+      </ul>
+      <div class="fb" hidden><p class="fbt"></p><p class="fbs">حكمت هيئة التحكيم في ٢٩ سبتمبر ١٩٨٨، ورُفع العلم في ١٩ مارس ١٩٨٩. التفصيل في <a href="#taba">قسم «إلى طابا»</a>.</p></div>
+    </li>
+  </ol>
+
+  <div class="qresult" hidden>
+    <p class="qrt"></p>
+    <p class="qrd"></p>
+    <button type="button" class="qreset">أعد المحاولة</button>
+  </div>
+</section>
 <section id="sources">
   <h2><span class="kicker">للتحقق</span>المصادر</h2>
   <ul class="sources">
@@ -746,5 +904,83 @@
 
 <footer>راجعنا المحتوى في ٢٨ ديسمبر ٢٠٢٦. الصور ملكية عامة من ويكيميديا كومنز. الصفحة نص عادي بلا سكربتات ولا خطوط خارجية.</footer>
 </div>
+
+<script>
+(function(){
+  var sec = document.getElementById('quiz');
+  if(!sec || !sec.querySelectorAll) return;
+  var ar = sec.getAttribute('data-digits') === 'ar';
+  function num(n){ return ar ? String(n).replace(/[0-9]/g, function(d){ return '٠١٢٣٤٥٦٧٨٩'[+d]; }) : String(n); }
+  var qs = [].slice.call(sec.querySelectorAll('.q'));
+  var total = qs.length, answered = 0, score = 0;
+  var countEl = sec.querySelector('.qcount'), scoreEl = sec.querySelector('.qscore');
+  var resultEl = sec.querySelector('.qresult');
+  var T = ar
+    ? {none:'لم تُجب بعد', q:'سؤال', of:'من', right:'صحيحة', ok:'إجابة صحيحة.', bad:'ليست الإجابة الصحيحة.', done:'انتهت الأسئلة'}
+    : {none:'Nothing answered yet', q:'Question', of:'of', right:'correct', ok:'Correct.', bad:'Not the right answer.', done:'That is all ten'};
+  function band(s){
+    var p = s/total;
+    if(ar){
+      if(p===1) return ['علامة كاملة','أجبت على العشرة كلها صحيحة. الصفحة لم يفتها عليك شيء.'];
+      if(p>=0.8) return ['قريب جدًا','بقيت تفصيلة أو اثنتان، وكلها في الأقسام أعلاه.'];
+      if(p>=0.5) return ['أساس جيد','نصف الطريق. الفروق الدقيقة في المعارك والتواريخ تنتظرك في الصفحة.'];
+      return ['البداية من هنا','الصفحة تحكي الحرب بالترتيب، والقصة تبدأ من قسم «قبل الحرب».'];
+    }
+    if(p===1) return ['Full marks','All ten right. Nothing on this page got past you.'];
+    if(p>=0.8) return ['Very close','A detail or two left, and they are all in the sections above.'];
+    if(p>=0.5) return ['A fair base','Halfway there. The finer points of the battles and the dates are waiting on the page.'];
+    return ['Start here','The page tells the war in order, and the story begins with the section before the war.'];
+  }
+  function bar(){
+    if(!answered){ countEl.textContent = T.none; scoreEl.textContent = ''; return; }
+    countEl.textContent = T.q + ' ' + num(answered) + ' ' + T.of + ' ' + num(total);
+    scoreEl.textContent = num(score) + ' ' + T.right;
+  }
+  function finish(){
+    var b = band(score);
+    resultEl.querySelector('.qrt').textContent = b[0] + ' — ' + num(score) + ' ' + T.of + ' ' + num(total);
+    resultEl.querySelector('.qrd').textContent = b[1];
+    resultEl.hidden = false;
+  }
+  qs.forEach(function(q){
+    var opts = [].slice.call(q.querySelectorAll('.opt'));
+    var ans = parseInt(q.getAttribute('data-answer'), 10);
+    opts.forEach(function(btn, i){
+      btn.addEventListener('click', function(){
+        if(q.classList.contains('done')) return;
+        q.classList.add('done');
+        var good = (i === ans);
+        opts.forEach(function(b, j){
+          b.disabled = true;
+          if(j === ans) b.classList.add('ok');
+        });
+        if(!good) btn.classList.add('bad');
+        if(good) score++;
+        answered++;
+        var fb = q.querySelector('.fb');
+        fb.querySelector('.fbt').textContent = good ? T.ok : T.bad;
+        fb.classList.toggle('bad', !good);
+        fb.hidden = false;
+        fb.setAttribute('tabindex','-1');
+        bar();
+        if(answered === total) finish();
+      });
+    });
+  });
+  sec.querySelector('.qreset').addEventListener('click', function(){
+    answered = 0; score = 0;
+    qs.forEach(function(q){
+      q.classList.remove('done');
+      [].slice.call(q.querySelectorAll('.opt')).forEach(function(b){ b.disabled = false; b.classList.remove('ok','bad'); });
+      var fb = q.querySelector('.fb'); fb.hidden = true; fb.classList.remove('bad');
+      fb.removeAttribute('tabindex');
+    });
+    resultEl.hidden = true;
+    bar();
+    sec.scrollIntoView({behavior:'smooth', block:'start'});
+  });
+  bar();
+})();
+</script>
 </body>
 </html>
