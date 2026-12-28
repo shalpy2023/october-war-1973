@@ -128,6 +128,23 @@
   .side-key .key{width:.7rem; height:.7rem; border-radius:.2rem; display:inline-block; margin-inline-start:.5rem}
   .side-key .key.eg{background:var(--teal)} .side-key .key.il{background:var(--clay)}
   .side-key .key.mixed{background:var(--gold)} .side-key .key.pol{background:#4a6b3f}
+
+  ul.tales{list-style:none; margin:1rem 0 0; padding:0}
+  ul.tales li.t{border:1px solid var(--hair); border-right:5px solid var(--teal); border-radius:.7rem; background:var(--card); padding:1rem 1rem .9rem; margin:.9rem 0}
+  ul.tales li.t.gold{border-right-color:var(--gold)}
+  ul.tales li.t.clay{border-right-color:var(--clay)}
+  .thead{display:flex; align-items:center; gap:.6rem; flex-wrap:wrap}
+  .tname{font-weight:700; font-size:1.06rem; color:var(--teal)}
+  ul.tales li.t.gold .tname{color:#8a5a13}
+  ul.tales li.t.clay .tname{color:var(--clay)}
+  .tkind{font-size:.74rem; font-weight:700; padding:.1rem .55rem; border-radius:999px; background:var(--teal-soft); color:var(--teal)}
+  ul.tales li.t.gold .tkind{background:var(--note); color:#6d4a12}
+  ul.tales li.t.clay .tkind{background:#f6e5df; color:var(--clay)}
+  h3.theadline{margin:.35rem 0 .5rem; font-size:1.02rem; font-weight:700; color:var(--ink); line-height:1.6}
+  ul.tales li.t p{margin:0 0 .6rem; font-size:.98rem; line-height:1.95}
+  .tcaveat{color:var(--ink2); font-size:.9rem !important; border-inline-start:3px solid var(--hair); padding-inline-start:.6rem}
+  .tsrc{font-size:.85rem !important; color:var(--ink2); margin:0 !important}
+  .tsrc a{color:var(--teal)}
 </style>
 </head>
 <body>
@@ -157,6 +174,7 @@
       <li><a href="#days">يوم بيوم</a></li>
       <li><a href="#map">الخريطة</a></li>
     <li><a href="#heroes">أبطال أكتوبر</a></li>
+    <li><a href="#tales">حكايات</a></li>
     <li><a href="#taba">إلى طابا</a></li>
     <li><a href="#losses">الخسائر</a></li>
     <li><a href="#gallery">صور ووثائق</a></li>
@@ -381,6 +399,49 @@
     <strong>ملاحظة على الأرقام</strong>
     <p>بعض التفاصيل، مثل عدد الدبابات أو أسماء العمليات، تختلف من مصدر لآخر. المذكور هنا هو ما ورد في المصدر المرتبط به.</p>
   </div>
+</section>
+
+
+<section id="tales">
+  <h2><span class="kicker">حكايات</span>خمس حكايات لجنود وطيارين</h2>
+  <p>ليست الحرب معارك وأرقامًا فقط. يحكي هذا القسم خمس حكايات قصيرة: طيارين، وجنديًا، وحصنًا، ومدينة. تحت كل حكاية مصدرها، ومكتوب كذلك ما فيها من جزء غير موثق أو رواية شخصية، حتى تعرف ما هو مؤكد وما هو متوارث.</p>
+  <ul class="tales">
+    <li class="t teal">
+      <div class="thead"><span class="tname">إسماعيل إمام</span><span class="tkind">طيار مقاتل، مصر</span></div>
+      <h3 class="theadline">الطيار الذي أسقط فانتوم فوق كوبري بنها</h3>
+      <p>نقيب طيار في السرب ٤٤ باللواء الجوي ١٠٤، قاعدة المنصورة. شارك في الضربة الجوية الأولى صباح ٦ أكتوبر. وفي ١١ أكتوبر أسقط طائرة فانتوم إف-٤إي من السرب ٢٠١ فوق منطقة كوبري بنها. وفي ١٧ أكتوبر كلّفته قيادته بالاشتباك مع طائرتين ميراج، فأسقط واحدة، واستُشهد في الطلعة نفسها. حصل على نجمة سيناء من الطبقة الأولى في فبراير ١٩٧٤.</p>
+      <p class="tcaveat">الروايات المصرية تنسب له ٨ إسقاطات في ٤ اشتباكات، والمؤكد منها إسقاطان فقط.</p>
+      <p class="tsrc">المصدر: <a href="https://ar.wikipedia.org/wiki/إسماعيل_إمام">ويكيبيديا العربية: إسماعيل إمام</a></p>
+    </li>
+    <li class="t teal">
+      <div class="thead"><span class="tname">فاروق حماده</span><span class="tkind">طيار مقاتل، مصر</span></div>
+      <h3 class="theadline">آخر طلعة: ٢٢ أكتوبر</h3>
+      <p>في آخر طلعاته يوم ٢٢ أكتوبر، كان الهدف ضرب خزانات وقود العدو في أبو رديس لفك الثغرة. أُصيبت طائرته وتعطّل ذراع كرسي القفز، فأبلغ قيادته بالعطل وأخبرها بأنه سيرتطم بالخزانات بطيارته. اقتحمها وانفجرت الطائرة. حصل على نجمة الشرف العسكرية، وكتب عنه محمد علي فهمي في «القوة الرابعة» أنه قاد المجموعة ٨٢ القتالية.</p>
+      <p class="tcaveat">التفاصيل من روايات مصرية منشورة عن الحادثة، مش من تحقيق مستقل.</p>
+      <p class="tsrc">المصدر: <a href="https://ar.wikipedia.org/wiki/فاروق_حماده">ويكيبيديا العربية: فاروق حماده</a></p>
+    </li>
+    <li class="t gold">
+      <div class="thead"><span class="tname">محمد العباسي</span><span class="tkind">جندي مشاة، مصر</span></div>
+      <h3 class="theadline">العلم على خط بارليف</h3>
+      <p>جندي من مدينة القرين بمحافظة الشرقية، مواليد ١٩٤٧. يُعرف بأنه أول جندي مصري رفع العلم على خط بارليف بعد العبور. ظل يحكي تفاصيل اليوم بنفسه للصحف والمحطات لسنوات، وكان يقول إنه احتفظ بصورته مع العلم. توفي في يوليو ٢٠١٩، ونعته محافظة الشرقية رسميًا.</p>
+      <p class="tcaveat">القصة مسنودة إلى روايته هو وإلى تغطية صحفية مصرية، مش إلى وثيقة عسكرية.</p>
+      <p class="tsrc">المصدر: <a href="https://www.alarabiya.net/arab-and-world/egypt/2019/07/01/وفاة-أول-جندي-مصري-رفع-علم-بلاده-على-خط-بارليف">العربية: وفاة أول جندي رفع علم مصر على خط بارليف</a></p>
+    </li>
+    <li class="t clay">
+      <div class="thead"><span class="tname">حصن بودابست</span><span class="tkind">وحدة، الجانبان</span></div>
+      <h3 class="theadline">الحصن الذي لم يسقط</h3>
+      <p>أقصى حصون خط بارليف شمالًا، عند مدخل بورفؤاد. في ١٥ أكتوبر شنّ اللواء ١٣٥ مشاة هجومًا عليه بعد تمهيد مدفعي بدأ ٣:٣٠ صباحًا، واقتحام من الغرب والشرق معًا. الهجوم فشل، وانسحبت القوات عبر ملاحات الجنوب، وأعيد تجميعها شرق بورفؤاد. ظل بودابست الحصن الوحيد من خط بارليف اللي ما سقطش لحد آخر الحرب.</p>
+      <p class="tcaveat">المصدر الأساسي للحسابات المصرية: جمال حماد، المعارك العسكرية على الجبهة المصرية (٢٠٠٢).</p>
+      <p class="tsrc">المصدر: <a href="https://ar.wikipedia.org/wiki/معركة_حصن_بودابست">ويكيبيديا العربية: معركة حصن بودابست</a></p>
+    </li>
+    <li class="t clay">
+      <div class="thead"><span class="tname">السويس</span><span class="tkind">مدينة، مصر</span></div>
+      <h3 class="theadline">٢٤ أكتوبر: المدرعات في الشوارع</h3>
+      <p>في ٢٤ أكتوبر حاولت قوة إسرائيلية مدرعة تدخل مدينة السويس. المدينة كانت محمية بوحدات خفيفة وفرق مضادة للدروع وشرطة وميليشيا شعبية، مش بدبابات. تكسرت القوة في الشوارع وفقدت ٨٠ قتيلًا على الأقل و١٢٠ جريحًا، والمدينة فضلت في إيد مصر لحد وقف النار، وحصار الجيش الثالث ما انفكش بالقوة.</p>
+      <p class="tcaveat">الحساب من الموسوعة الإنجليزية للمعركة، ومن أرقام الخسائر الواردة فيها.</p>
+      <p class="tsrc">المصدر: <a href="https://en.wikipedia.org/wiki/Battle_of_Suez">ويكيبيديا الإنجليزية: Battle of Suez</a></p>
+    </li>
+  </ul>
 </section>
 
 <section id="taba">
