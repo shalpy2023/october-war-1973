@@ -179,6 +179,35 @@
   @media (min-width:48rem){
     #numbers .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
   }
+
+  #quiz .quizbar{display:flex; flex-wrap:wrap; justify-content:space-between; gap:.4rem .8rem; font-size:.85rem; color:var(--ink2); background:var(--teal-soft); border:1px solid var(--hair); border-radius:.7rem; padding:.5rem .85rem; margin:.3rem 0 1.1rem}
+  #quiz .qscore{color:var(--teal); font-weight:700}
+  #quiz ol.quiz{list-style:none; margin:0; padding:0; counter-reset:q}
+  #quiz .q{background:var(--card); border:1px solid var(--hair); border-radius:.8rem; padding:.85rem .9rem 1rem; margin:0 0 .85rem}
+  #quiz .qt{font-weight:700; margin:0 0 .65rem; line-height:1.75; position:relative; padding-inline-start:2rem; min-height:1.75rem}
+  #quiz .qt::before{counter-increment:q; content:counter(q, decimal); position:absolute; inset-inline-start:0; top:.1rem; width:1.5rem; height:1.5rem; line-height:1.5rem; text-align:center; font-size:.8rem; font-weight:700; color:var(--teal); background:var(--teal-soft); border:1px solid var(--hair); border-radius:50%}
+  #quiz .opts{list-style:none; margin:0; padding:0; display:grid; gap:.4rem}
+  #quiz .opt{width:100%; text-align:start; font:inherit; font-size:.95rem; line-height:1.7; color:var(--ink); background:#fff; border:1px solid var(--hair); border-radius:.6rem; padding:.5rem .8rem; cursor:pointer}
+  #quiz .opt:hover{border-color:var(--teal); background:var(--teal-soft)}
+  #quiz .opt:focus-visible{outline:2px solid var(--gold); outline-offset:2px}
+  #quiz .q.done .opt{cursor:default}
+  #quiz .q.done .opt:hover{border-color:var(--hair); background:#fff}
+  #quiz .opt.ok{border-color:var(--teal); background:var(--teal-soft); color:var(--teal); font-weight:700}
+  #quiz .q.done .opt.ok:hover{border-color:var(--teal); background:var(--teal-soft)}
+  #quiz .opt.bad{border-color:var(--clay); background:#f9ebe6; color:var(--clay); font-weight:700}
+  #quiz .q.done .opt.bad:hover{border-color:var(--clay); background:#f9ebe6}
+  #quiz .opt:disabled{opacity:1}
+  #quiz .fb{margin:.7rem 0 0; border-inline-start:3px solid var(--teal); background:var(--teal-soft); border-radius:.4rem; padding:.5rem .8rem; font-size:.9rem; line-height:1.7}
+  #quiz .fb.bad{border-color:var(--clay); background:#f9ebe6}
+  #quiz .fb p{margin:0}
+  #quiz .fbt{font-weight:700; color:var(--teal)}
+  #quiz .fb.bad .fbt{color:var(--clay)}
+  #quiz .fbs{color:var(--ink2); margin-top:.2rem !important}
+  #quiz .qresult{margin:1rem 0 0; background:var(--note); border:1px solid var(--note-edge); border-radius:.8rem; padding:.9rem 1rem; text-align:center}
+  #quiz .qrt{margin:0; font-weight:700; font-size:1.15rem; color:var(--clay)}
+  #quiz .qrd{margin:.3rem 0 .7rem; color:var(--ink2); font-size:.92rem}
+  #quiz .qreset{font:inherit; font-size:.9rem; font-weight:700; color:var(--card); background:var(--teal); border:0; border-radius:.55rem; padding:.45rem 1.1rem; cursor:pointer}
+  #quiz .qreset:hover{background:#184b45}
 </style>
 </head>
 <body>
@@ -208,7 +237,8 @@
     <li><a href="#numbers">By the numbers</a></li>
     <li><a href="#losses">Losses</a></li>
     <li><a href="#gallery">Photos &amp; documents</a></li>
-    <li><a href="#sources">Sources</a></li>
+    <li><a href="#quiz">Test yourself</a></li>
+      <li><a href="#sources">Sources</a></li>
   </ul>
 </nav>
 
@@ -706,6 +736,134 @@
   <div class="note"><strong>Why the documents are links, not text</strong><p>The documents here are linked to their official source rather than copied onto this site, so that the version you read is the one published by the United Nations. The photos are copied here because they are public domain or under a licence that allows it, and each one carries its source underneath.</p></div>
 </section>
 
+
+<section id="quiz" data-digits="latin">
+  <h2><span class="kicker">Test yourself</span>How much do you know about October 1973?</h2>
+  <p>Ten questions, all of them from this page: the timing, the barrier, the crossing, the battles, the decisions, and Taba. Pick one answer for each question; the correction and its reason appear right away, then your score at the end.</p>
+
+  <div class="quizbar">
+    <span class="qcount" aria-live="polite">Nothing answered yet</span>
+    <span class="qscore" aria-live="polite"></span>
+  </div>
+
+  <ol class="quiz">
+    <li class="q" data-answer="2">
+      <p class="qt">At what time did the Egyptian attack begin on 6 October 1973?</p>
+      <ul class="opts">
+        <li><button type="button" class="opt">6 a.m.</button></li>
+        <li><button type="button" class="opt">10 a.m.</button></li>
+        <li><button type="button" class="opt">2 p.m.</button></li>
+        <li><button type="button" class="opt">6 p.m.</button></li>
+      </ul>
+      <div class="fb" hidden><p class="fbt"></p><p class="fbs">The barrage opened at 2 p.m. and lasted 53 minutes, then the first wave crossed. Detail in <a href="#crossing">the crossing section</a>.</p></div>
+    </li>
+
+    <li class="q" data-answer="1">
+      <p class="qt">What was the Israeli line of fortifications on the east bank of the canal called?</p>
+      <ul class="opts">
+        <li><button type="button" class="opt">The Maginot Line</button></li>
+        <li><button type="button" class="opt">The Bar-Lev Line</button></li>
+        <li><button type="button" class="opt">The Ghor Line</button></li>
+        <li><button type="button" class="opt">The Latrun Line</button></li>
+      </ul>
+      <div class="fb" hidden><p class="fbt"></p><p class="fbs">It took its name from Haim Bar-Lev, the Israeli chief of staff who oversaw its construction. Detail in <a href="#barlev">the Bar-Lev section</a>.</p></div>
+    </li>
+
+    <li class="q" data-answer="1">
+      <p class="qt">How wide was the Suez Canal at the front line?</p>
+      <ul class="opts">
+        <li><button type="button" class="opt">80 to 100 metres</button></li>
+        <li><button type="button" class="opt">180 to 200 metres</button></li>
+        <li><button type="button" class="opt">300 to 350 metres</button></li>
+        <li><button type="button" class="opt">About 500 metres</button></li>
+      </ul>
+      <div class="fb" hidden><p class="fbt"></p><p class="fbs">The canal is 180 to 200 metres wide, and the sand wall rises to 20 metres at a slope of 45 to 65 degrees. See <a href="#barlev">the Bar-Lev and the canal section</a>.</p></div>
+    </li>
+
+    <li class="q" data-answer="1">
+      <p class="qt">How many forts stood on the Bar-Lev line, and how many soldiers held them?</p>
+      <ul class="opts">
+        <li><button type="button" class="opt">8 forts and 200 soldiers</button></li>
+        <li><button type="button" class="opt">16 forts and 450 soldiers</button></li>
+        <li><button type="button" class="opt">30 forts and 900 soldiers</button></li>
+        <li><button type="button" class="opt">40 forts and 1,500 soldiers</button></li>
+      </ul>
+      <div class="fb" hidden><p class="fbt"></p><p class="fbs">Sixteen forts held by 450 Israeli soldiers. The figure is in <a href="#numbers">the by-the-numbers section</a>.</p></div>
+    </li>
+
+    <li class="q" data-answer="1">
+      <p class="qt">Where did the name “the Chinese Farm” come from?</p>
+      <ul class="opts">
+        <li><button type="button" class="opt">From a Chinese unit that fought there</button></li>
+        <li><button type="button" class="opt">From Japanese pumps whose lettering the soldiers took for Chinese</button></li>
+        <li><button type="button" class="opt">From the name of an old Egyptian farm</button></li>
+        <li><button type="button" class="opt">From a village on the east bank</button></li>
+      </ul>
+      <div class="fb" hidden><p class="fbt"></p><p class="fbs">An experimental farm the Egyptian government set up in the 1950s and equipped with pumps imported from Japan; when Israel took it in 1967 the soldiers read the lettering as Chinese. See <a href="#battles">the great battles section</a>.</p></div>
+    </li>
+
+    <li class="q" data-answer="1">
+      <p class="qt">How many Israeli tanks were lost in a single engagement inside the Chinese Farm?</p>
+      <ul class="opts">
+        <li><button type="button" class="opt">7 tanks</button></li>
+        <li><button type="button" class="opt">27 tanks</button></li>
+        <li><button type="button" class="opt">75 tanks</button></li>
+        <li><button type="button" class="opt">130 tanks</button></li>
+      </ul>
+      <div class="fb" hidden><p class="fbt"></p><p class="fbs">Twenty-seven tanks in one engagement, which pushed the Israelis to try other axes. See <a href="#battles">the great battles section</a>.</p></div>
+    </li>
+
+    <li class="q" data-answer="0">
+      <p class="qt">How many Israeli paratroopers crossed west of the canal on the first night of the gap?</p>
+      <ul class="opts">
+        <li><button type="button" class="opt">75 paratroopers</button></li>
+        <li><button type="button" class="opt">250 paratroopers</button></li>
+        <li><button type="button" class="opt">500 paratroopers</button></li>
+        <li><button type="button" class="opt">750 paratroopers</button></li>
+      </ul>
+      <div class="fb" hidden><p class="fbt"></p><p class="fbs">Seventy-five on the night of 15 October, and that was the start of the gap. See <a href="#turning">the gap section</a> and <a href="#numbers">by the numbers</a>.</p></div>
+    </li>
+
+    <li class="q" data-answer="1">
+      <p class="qt">Who was chief of staff of the Egyptian armed forces during the war?</p>
+      <ul class="opts">
+        <li><button type="button" class="opt">Abdel Ghani el-Gamasy</button></li>
+        <li><button type="button" class="opt">Saad el-Shazly</button></li>
+        <li><button type="button" class="opt">Ahmed Ismail Ali</button></li>
+        <li><button type="button" class="opt">Mohamed Fawzi</button></li>
+      </ul>
+      <div class="fb" hidden><p class="fbt"></p><p class="fbs">Saad el-Shazly was chief of staff, el-Gamasy headed operations, and Ahmed Ismail Ali was minister of war and commander-in-chief. See <a href="#leaders">the decision makers section</a>.</p></div>
+    </li>
+
+    <li class="q" data-answer="1">
+      <p class="qt">Which Security Council resolution called for a ceasefire on 22 October 1973?</p>
+      <ul class="opts">
+        <li><button type="button" class="opt">Resolution 242</button></li>
+        <li><button type="button" class="opt">Resolution 338</button></li>
+        <li><button type="button" class="opt">Resolution 340</button></li>
+        <li><button type="button" class="opt">Resolution 425</button></li>
+      </ul>
+      <div class="fb" hidden><p class="fbt"></p><p class="fbs">Resolution 338 on 22 October, then resolution 340 on 25 October with an international force. See <a href="#numbers">by the numbers</a> and <a href="#taba">the road to Taba</a>.</p></div>
+    </li>
+
+    <li class="q" data-answer="2">
+      <p class="qt">When was the Egyptian flag raised over Taba?</p>
+      <ul class="opts">
+        <li><button type="button" class="opt">25 April 1982</button></li>
+        <li><button type="button" class="opt">29 September 1988</button></li>
+        <li><button type="button" class="opt">19 March 1989</button></li>
+        <li><button type="button" class="opt">6 October 1981</button></li>
+      </ul>
+      <div class="fb" hidden><p class="fbt"></p><p class="fbs">The arbitration panel ruled on 29 September 1988, and the flag went up on 19 March 1989. Detail in <a href="#taba">the road to Taba section</a>.</p></div>
+    </li>
+  </ol>
+
+  <div class="qresult" hidden>
+    <p class="qrt"></p>
+    <p class="qrd"></p>
+    <button type="button" class="qreset">Try again</button>
+  </div>
+</section>
 <section id="sources">
   <h2><span class="kicker">To check</span>Sources</h2>
   <ul class="sources">
@@ -730,5 +888,83 @@
 
 <footer dir="ltr">Content reviewed on 28 December 2026. The photos are public domain, from Wikimedia Commons. The page is plain text with no scripts and no external fonts.</footer>
 </div>
+
+<script>
+(function(){
+  var sec = document.getElementById('quiz');
+  if(!sec || !sec.querySelectorAll) return;
+  var ar = sec.getAttribute('data-digits') === 'ar';
+  function num(n){ return ar ? String(n).replace(/[0-9]/g, function(d){ return '٠١٢٣٤٥٦٧٨٩'[+d]; }) : String(n); }
+  var qs = [].slice.call(sec.querySelectorAll('.q'));
+  var total = qs.length, answered = 0, score = 0;
+  var countEl = sec.querySelector('.qcount'), scoreEl = sec.querySelector('.qscore');
+  var resultEl = sec.querySelector('.qresult');
+  var T = ar
+    ? {none:'لم تُجب بعد', q:'سؤال', of:'من', right:'صحيحة', ok:'إجابة صحيحة.', bad:'ليست الإجابة الصحيحة.', done:'انتهت الأسئلة'}
+    : {none:'Nothing answered yet', q:'Question', of:'of', right:'correct', ok:'Correct.', bad:'Not the right answer.', done:'That is all ten'};
+  function band(s){
+    var p = s/total;
+    if(ar){
+      if(p===1) return ['علامة كاملة','أجبت على العشرة كلها صحيحة. الصفحة لم يفتها عليك شيء.'];
+      if(p>=0.8) return ['قريب جدًا','بقيت تفصيلة أو اثنتان، وكلها في الأقسام أعلاه.'];
+      if(p>=0.5) return ['أساس جيد','نصف الطريق. الفروق الدقيقة في المعارك والتواريخ تنتظرك في الصفحة.'];
+      return ['البداية من هنا','الصفحة تحكي الحرب بالترتيب، والقصة تبدأ من قسم «قبل الحرب».'];
+    }
+    if(p===1) return ['Full marks','All ten right. Nothing on this page got past you.'];
+    if(p>=0.8) return ['Very close','A detail or two left, and they are all in the sections above.'];
+    if(p>=0.5) return ['A fair base','Halfway there. The finer points of the battles and the dates are waiting on the page.'];
+    return ['Start here','The page tells the war in order, and the story begins with the section before the war.'];
+  }
+  function bar(){
+    if(!answered){ countEl.textContent = T.none; scoreEl.textContent = ''; return; }
+    countEl.textContent = T.q + ' ' + num(answered) + ' ' + T.of + ' ' + num(total);
+    scoreEl.textContent = num(score) + ' ' + T.right;
+  }
+  function finish(){
+    var b = band(score);
+    resultEl.querySelector('.qrt').textContent = b[0] + ' — ' + num(score) + ' ' + T.of + ' ' + num(total);
+    resultEl.querySelector('.qrd').textContent = b[1];
+    resultEl.hidden = false;
+  }
+  qs.forEach(function(q){
+    var opts = [].slice.call(q.querySelectorAll('.opt'));
+    var ans = parseInt(q.getAttribute('data-answer'), 10);
+    opts.forEach(function(btn, i){
+      btn.addEventListener('click', function(){
+        if(q.classList.contains('done')) return;
+        q.classList.add('done');
+        var good = (i === ans);
+        opts.forEach(function(b, j){
+          b.disabled = true;
+          if(j === ans) b.classList.add('ok');
+        });
+        if(!good) btn.classList.add('bad');
+        if(good) score++;
+        answered++;
+        var fb = q.querySelector('.fb');
+        fb.querySelector('.fbt').textContent = good ? T.ok : T.bad;
+        fb.classList.toggle('bad', !good);
+        fb.hidden = false;
+        fb.setAttribute('tabindex','-1');
+        bar();
+        if(answered === total) finish();
+      });
+    });
+  });
+  sec.querySelector('.qreset').addEventListener('click', function(){
+    answered = 0; score = 0;
+    qs.forEach(function(q){
+      q.classList.remove('done');
+      [].slice.call(q.querySelectorAll('.opt')).forEach(function(b){ b.disabled = false; b.classList.remove('ok','bad'); });
+      var fb = q.querySelector('.fb'); fb.hidden = true; fb.classList.remove('bad');
+      fb.removeAttribute('tabindex');
+    });
+    resultEl.hidden = true;
+    bar();
+    sec.scrollIntoView({behavior:'smooth', block:'start'});
+  });
+  bar();
+})();
+</script>
 </body>
 </html>
