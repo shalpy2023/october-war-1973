@@ -146,7 +146,7 @@
   ul.tales li.t p{margin:0 0 .6rem; font-size:.98rem; line-height:1.95}
   .tcaveat{color:var(--ink2); font-size:.9rem !important; border-inline-start:3px solid var(--hair); padding-inline-start:.6rem}
   .tsrc{font-size:.85rem !important; color:var(--ink2); margin:0 !important}
-  .tsrc a{color:var(--teal)}
+  .tsrc a{color:var(--teal); unicode-bidi:isolate}
   .lang-switch{margin:.4rem 0 0; font-size:.9rem}
   .lang-switch a{display:inline-block; padding:.22rem .75rem; border:1px solid var(--hair); border-radius:999px; text-decoration:none; color:var(--ink2); background:var(--card)}
   .lang-switch a:hover{border-color:var(--teal); color:var(--teal); background:var(--teal-soft)}
@@ -292,6 +292,13 @@
   #world .stat span{display:block; font-size:.82rem; color:var(--ink2); line-height:1.55; margin-top:.15rem}
   #world article.battle:first-of-type{margin-top:1.4rem}
   @media (min-width:48rem){ #world .stats{grid-template-columns:repeat(4,minmax(0,1fr))} }
+  #airsea .stats{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.55rem; margin:.9rem 0 1.2rem}
+  #airsea .stat{background:var(--card); border:1px solid var(--hair); border-radius:.7rem; padding:.7rem .75rem}
+  #airsea .stat b{display:block; font-size:1.02rem; color:var(--teal); line-height:1.5}
+  #airsea .stat:nth-child(2n) b{color:var(--clay)}
+  #airsea .stat span{display:block; font-size:.82rem; color:var(--ink2); line-height:1.55; margin-top:.15rem}
+  #airsea article.battle:first-of-type{margin-top:1.4rem}
+  @media (min-width:48rem){ #airsea .stats{grid-template-columns:repeat(4,minmax(0,1fr))} }
 </style>
 </head>
 <body>
@@ -341,6 +348,7 @@
       <li><a href="#golan-map">خريطة الجولان</a></li>
     <li><a href="#turning">الثغرة</a></li>
       <li><a href="#battles">المعارك الكبيرة</a></li>
+    <li><a href="#airsea">الجو والبحر</a></li>
     <li><a href="#days">يوم بيوم</a></li>
       <li><a href="#map">الخريطة التفاعلية</a></li>
     <li><a href="#heroes">أبطال أكتوبر</a></li>
@@ -575,6 +583,84 @@
     <p class="tsrc">المصادر: <a href="https://ar.wikipedia.org/wiki/ثغرة_الدفرسوار">ويكيبيديا العربية: ثغرة الدفرسوار</a>، و<a href="https://en.wikipedia.org/wiki/Battle_of_Suez" dir="ltr">Wikipedia (English): Battle of Suez</a>.</p>
   </article>
 </section>
+<section id="airsea">
+  <h2><span class="kicker">الجو والبحر</span>حائط الصواريخ والأسطول: الحرب فوق القناة وبعيدًا عنها</h2>
+  <p>المعركة على الأرض كانت نصف الحرب. النصف الآخر دار في السماء فوق القناة، وفي البحر على مسافة ألف ميل من الجبهة. مصر بنت حائطًا من الصواريخ ليحمي عبورها من الطيران الإسرائيلي، وأرسلت مدمراتها وغواصاتها إلى باب المندب لتقطع طريق إيلات. هذا ما جرى في الجو والبحر، وكل رقم بمصدره.</p>
+
+  <div class="stats">
+    <div class="stat"><b>٣٠ يونيو ١٩٧٠</b><span>أول فانتوم تُسقطها الصواريخ المصرية</span></div>
+    <div class="stat"><b>١٤ أكتوبر ١٩٧٣</b><span>أكبر معركة جوية في الحرب، فوق دلتا النيل</span></div>
+    <div class="stat"><b>١٣ سفينة</b><span>عالقة في ميناء إيلات بسبب الحصار في البحر الأحمر</span></div>
+    <div class="stat"><b>٤٢ قتيلًا</b><span>على ثلاثة زوارق مصرية في معركة بلطيم</span></div>
+  </div>
+
+  <article class="battle">
+    <h3>حائط الصواريخ: من قرار ١٩٦٨ إلى ٣٠ يونيو ١٩٧٠</h3>
+    <dl class="facts">
+      <div><dt>١ فبراير ١٩٦٨</dt><dd>قرار جمهوري رقم ١٩٩ بإنشاء قوات الدفاع الجوي قوةً رابعة مستقلة</dd></div>
+      <div><dt>٢٠ يوليو ١٩٦٩</dt><dd>أول كتيبة صواريخ تظهر قرب بورسعيد، وتُدكّ بعد أيام بـ٤٦ طائرة</dd></div>
+      <div><dt>٣٠ يونيو ١٩٧٠</dt><dd>البطاريات تظهر على مقربة من القناة، وأول فانتوم تسقطها الصواريخ المصرية</dd></div>
+      <div><dt>التسليح</dt><dd>سام-٢ وسام-٣ للارتفاعات المتوسطة والعالية، وسام-٦ متحرك للارتفاع المنخفض، مع سام-٧ ومدافع مضادة للطائرات</dd></div>
+      <div><dt>٦ أكتوبر ١٩٧٣</dt><dd>الطيران الإسرائيلي يتجنّب الاقتراب من القناة بعد ساعات من بدء الحرب، بحسب الرواية المصرية</dd></div>
+    </dl>
+    <p>بعد ١٩٦٧ كان الطيران الإسرائيلي هو الذراع الطويلة التي لا تُواجه. الطائرات المصرية كانت أخف وأقصر مدى، ووصول الفانتوم إلى إسرائيل في سبتمبر ١٩٦٩ وسّع الفجوة. وخلصت القيادة المصرية إلى أن منازلة إسرائيل في الجو غير ممكنة، وأن الحل في الصاروخ لا في المقاتلة.</p>
+    <p>والحائط لم يكن بطاريات فقط، بل شبكة: رادارات وإنذار ومراكز قيادة مشتركة ومدفعية مضادة للطائرات وصواريخ على أكثر من ارتفاع. والطريقة كانت الوثب: البطاريات تتقدم عشرة كيلومترات نحو القناة، تثبت، ثم تتقدم عشرة أخرى، مع تغيير المواقع والترددات الإلكترونية حتى لا تُلتقط. والثمن دفعه مدنيون: عمال بناء قتلوا في القصف وهم يعيدون بناء القواعد التي هُدمت قبل أن يجف أسمنتها.</p>
+    <p>وفي الحرب كان أثر الحائط أن الطيران الإسرائيلي فقد حرية الحركة فوق القناة. خسائره بلغت نحو ثلاث طائرات لكل مائتي طلعة، وهو معدل لم يكن ممكنًا الاستمرار عليه، فطوّر تكتيكات جديدة وضرب البطاريات لاحقًا بعد عبوره غرب القناة. وبهذا بقيت جسور العبور في الأيام الأولى، وهي اللحظة التي كان يمكن أن تُفشل الحرب كلها.</p>
+    <p class="tsrc">المصادر: <a href="https://en.wikipedia.org/wiki/Yom_Kippur_War" dir="ltr">Yom Kippur War (Wikipedia)</a>، و<a href="https://en.wikipedia.org/wiki/Israeli_Air_Force" dir="ltr">Israeli Air Force (Wikipedia)</a>، و<a href="https://gate.ahram.org.eg/daily/NewsPrint/917648.aspx">الأهرام اليومي: «حائط الصواريخ» أسطورة مصرية</a>، و<a href="https://group73historians.com/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9/205-%D8%AD%D8%A7%D8%A6%D8%B7-%D8%A7%D9%84%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A">مجموعة ٧٣ للمؤرخين: حائط الصواريخ المصري</a></p>
+  </article>
+
+  <article class="battle">
+    <h3>الطيران: ١٤ أكتوبر، أكبر معركة جوية في الحرب</h3>
+    <dl class="facts">
+      <div><dt>٦ أكتوبر، ٢ ظهرًا</dt><dd>الضربة الجوية الأولى تفتح الحرب على الجبهتين، وتفاصيلها في قسم العبور</dd></div>
+      <div><dt>١٤ أكتوبر</dt><dd>هجوم إسرائيلي على مطارات الدلتا، وهدفه الرئيسي طنطا</dd></div>
+      <div><dt>القوة</dt><dd>بين ١٢٠ و١٦٠ طائرة إسرائيلية في ثلاث موجات، مقابل ٦٢ ميج-٢١ مصرية</dd></div>
+      <div><dt>البلاغ ٣٩</dt><dd>١٥ طائرة إسرائيلية في المعركة و٤٤ في اليوم كله، مقابل ٣ طائرات مصرية</dd></div>
+      <div><dt>الرواية الإسرائيلية</dt><dd>طائرتان فانتوم في ذلك اليوم، إحداهما بنيران صديقة، ومصر تعترف بسبع ميج-٢١</dd></div>
+      <div><dt>بعد المعركة</dt><dd>إسرائيل تتوقف عن مهاجمة المطارات المصرية، و١٤ أكتوبر يصبح عيدًا للقوات الجوية</dd></div>
+    </dl>
+    <p>السبب كان سياسيًا وعسكريًا معًا: بعد أن دفعت مصر بلواءات مدرعة داخل سيناء في ١٤ أكتوبر، أرادت إسرائيل أن تُخرج الطيران المصري من المعركة قبل أن يتحول الأمر إلى هجوم عام. وكان في مطار طنطا سرب من طائرات ميراج-٥ وصلت من ليبيا، وإسرائيل كانت تخشى أن تُستخدم في ضرب العمق.</p>
+    <p>والهجوم جاء على ثلاث موجات: الأولى لاستدراج الميج بعيدًا عن قواعدها، والثانية لإسكات الدفاع الجوي والرادارات، والثالثة لضرب الممرات. والقيادة المصرية قرأت الدرس من الطلعات السابقة، فأمرت الميج بالبقاء فوق القاعدة وعدم اللحاق بالطائرات الإسرائيلية. الطائرات الإسرائيلية وصلت إلى ممرات المنصورة وقصفتها، لكن الممرات أُصلحت في أثناء المعركة، والطائرات كانت في دشم خرسانية بُنيت بعد ١٩٦٧، فلم تتكرر خسائر ١٩٦٧ على الأرض.</p>
+    <p>وأما الحصيلة فهي أكثر ما اختلف عليه الطرفان. البيان المصري قال ١٥ طائرة في المعركة، ثم استقرت الرواية المصرية على ١٧، وإسرائيل تعترف بطائرتين. وفي كل الروايات النتيجة العملية واحدة: المطارات لم تخرج من الخدمة، والطيران المصري بقي يقاتل حتى آخر يوم.</p>
+    <p class="tsrc">المصادر: <a href="https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9">ويكيبيديا العربية: معركة المنصورة الجوية</a>، و<a href="https://en.wikipedia.org/wiki/Air_battle_of_Mansoura" dir="ltr">Air battle of Mansoura (Wikipedia)</a>، و<a href="https://acig.org/artman/publish/article_266.shtml" dir="ltr">ACIG: el-Mansourah</a></p>
+  </article>
+
+  <article class="battle">
+    <h3>البحر الأحمر: باب المندب</h3>
+    <dl class="facts">
+      <div><dt>من أول أيام الحرب</dt><dd>مصر تعلن مياه البحر الأحمر شمال خط عرض ٢٣ منطقة عمليات حربية</dd></div>
+      <div><dt>القوة</dt><dd>مدمرتان وعدة غواصات عند المدخل الجنوبي للبحر الأحمر</dd></div>
+      <div><dt>الأثر</dt><dd>١٣ سفينة شحن عالقة في إيلات، وتوقف وصول النفط إلى الميناء</dd></div>
+      <div><dt>٧ نوفمبر ١٩٧٣</dt><dd>المضيق ما زال مغلقًا بعد وقف إطلاق النار</dd></div>
+      <div><dt>يناير ١٩٧٤</dt><dd>الحصار قائم بحسب قائد البحرية المصرية، ورفعه كان من أوائل مطالب إسرائيل في المفاوضات</dd></div>
+    </dl>
+    <p>إيلات كانت نافذة إسرائيل على آسيا وأفريقيا، والنفط الإيراني كان يصل عبرها. واحتلال شرم الشيخ في ١٩٦٧ كان يُفترض أنه يضمن الملاحة في خليج العقبة، لكن الحرب أثبتت أن السيطرة على شرم الشيخ لا تُغني عن تأمين المضيق على مسافة ألف ميل إلى الجنوب.</p>
+    <p>ومصر لم تعلن «حصارًا» على مضيق دولي بالمعنى القانوني، بل أعلنت منطقة عمليات حربية وأرسلت مدمرتين وغواصات تردّ السفن المتجهة إلى إيلات وتحذّرها. والأثر كان كاملًا: الملاحة إلى إيلات توقفت، والسفن التي كانت في الميناء بقيت فيه.</p>
+    <p>ولم تُحاول إسرائيل فك الحصار بالقوة: زوارقها الصاروخية كانت كلها في البحر المتوسط، والبحر الأحمر لم يكن فيه ما يواجه مدمرات وغواصات. ولذلك صار رفع الحصار من أوائل ما طلبت إسرائيل في المفاوضات بعد وقف النار.</p>
+    <p class="tsrc">المصادر: <a href="https://www.usni.org/magazines/proceedings/1995/march/how-egyptian-navy-fought-october-war" dir="ltr">USNI Proceedings (١٩٩٥)</a>، و<a href="https://www.usni.org/magazines/proceedings/1974/october/professional-notes" dir="ltr">USNI Professional Notes (١٩٧٤)</a>، و<a href="https://www.jta.org/archive/blockade-of-bab-el-mandab-continues" dir="ltr">JTA، ٢ نوفمبر ١٩٧٣</a>، و<a href="https://www.jta.org/archive/bab-el-mandeb-blockade-aimed-at-stifling-israel" dir="ltr">JTA، ٧ نوفمبر ١٩٧٣</a></p>
+  </article>
+
+  <article class="battle">
+    <h3>البحر المتوسط: معارك الزوارق الصاروخية</h3>
+    <dl class="facts">
+      <div><dt>٧ أكتوبر، اللاذقية</dt><dd>أول معركة في التاريخ بين زوارق صواريخ: خمس سفن سورية أُغرقت</dd></div>
+      <div><dt>بعدها</dt><dd>الأسطول السوري يبقى في مرافئه لبقية الحرب</dd></div>
+      <div><dt>٨–٩ أكتوبر، بلطيم</dt><dd>أربعة زوارق أوسا مصرية ضد ستة زوارق ساعر إسرائيلية: ثلاثة غرقت و٤٢ قتيلًا، وبلا خسائر إسرائيلية</dd></div>
+      <div><dt>المدى</dt><dd>صاروخ ستيكس السوفيتي ٤٥ كم، وصاروخ جابرييل الإسرائيلي ٢٥ كم</dd></div>
+      <div><dt>شهادة</dt><dd>قائد البحرية المصرية الأسبق: التفوق في القتال بين الزوارق كان لإسرائيل</dd></div>
+    </dl>
+    <p>الخطة المصرية لم تكن تقوم على الاشتباك مع البحرية الإسرائيلية. السفن المصرية كانت في مرمى الطيران الإسرائيلي بلا غطاء جوي، وصواريخ ستيكس كانت قد تقادمت وأصبحت غير دقيقة ضد الأهداف الصغيرة. فاختارت القيادة ألّا تُقايض أسطولها في معركة لا تُغيّر شيئًا.</p>
+    <p>فكان العمل في ثلاثة اتجاهات: الحصار بعيدًا في البحر الأحمر، والألغام عند مدخل خليج السويس لقطع نفط الآبار التي تحتلها إسرائيل في سيناء، وعمليات الضفادع البشرية على السفن والمرافئ. وفي المتوسط، حين اشتبكت الزوارق، كان التفوق الإسرائيلي واضحًا: حرب إلكترونية وتشويش وتنسيق مع الطيران، مقابل صواريخ أطول مدى لكن أعمى.</p>
+    <p>والنتيجة أن إسرائيل كسبت معارك الزوارق وخسرت الحرب البحرية الاستراتيجية: لم تستطع حماية طريق إيلات، ولم تُغيّر انتصاراتها في المتوسط شيئًا في مسار الحرب على الأرض.</p>
+    <p class="tsrc">المصادر: <a href="https://en.wikipedia.org/wiki/Battle_of_Latakia" dir="ltr">Battle of Latakia (Wikipedia)</a>، و<a href="https://en.wikipedia.org/wiki/Battle_of_Baltim" dir="ltr">Battle of Baltim (Wikipedia)</a>، و<a href="https://www.usni.org/magazines/proceedings/1995/march/how-egyptian-navy-fought-october-war" dir="ltr">USNI Proceedings (١٩٩٥)</a>، و<a href="https://ar.wikipedia.org/wiki/%D8%A5%D8%BA%D9%84%D8%A7%D9%82_%D9%85%D8%B6%D9%8A%D9%82_%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%85%D9%86%D8%AF%D8%A8_(1973)">ويكيبيديا العربية: إغلاق مضيق باب المندب (١٩٧٣)</a></p>
+  </article>
+
+  <div class="note">
+    <strong>ملاحظة على الأرقام</strong>
+    <p>خسائر الطيران الإسرائيلي أكثر ما تختلف عليه المصادر. الرقم الرسمي الإسرائيلي ١٠٢ طائرة في الحرب كلها، منها ٣٢ فانتوم و٥٣ سكاي هوك و١١ ميراج و٦ ساعر، وحسابات أخرى ترفعه إلى ١٢٨. أما البيانات المصرية فتذكر أرقامًا أكبر بكثير، من ١٢٠ إلى ٣٢٦ طائرة، وتُنسب إلى الدفاع الجوي وحده في بعضها وإلى مجموع الخسائر في غيرها. وفي المنصورة قال البلاغ المصري ١٥ طائرة، ثم صارت الرواية المصرية ١٧، وإسرائيل تعترف بطائرتين. وأما باب المندب فمصادر مصرية تؤرخ أول تخفيف للحصار في ١ نوفمبر ١٩٧٣، حين سُمح بناقلة إسرائيلية بالدخول مقابل إمداد الجيش الثالث المحاصر، بينما تقارير ٧ نوفمبر تصف المضيق بأنه ما زال مغلقًا، وقائد البحرية المصرية يقول إن الحصار استمر إلى يناير ١٩٧٤. المذكور في الصفحة هو الرواية المعاصرة، والرواية المصرية مذكورة بجانبها.</p>
+  </div>
+</section>
+
 <section id="days">
   <h2><span class="kicker">يوم بيوم</span>من ٦ إلى ٢٤ أكتوبر: ١٨ يومًا</h2>
   <p>يقف هذا القسم عند كل يوم من أيام القتال، ويقول ما جرى فيه على الجبهتين دون تفاصيل أخرى. استمر القتال من ٦ إلى ٢٤ أكتوبر، أي ١٨ يومًا بين اليوم الأول والأخير؛ وبعض الروايات تحسبها ١٩ يومًا لأنها تعدّ يوم ٦ نفسه. أما القرار ٣٤٠ الذي أنهى القتال فعليًا فصدر في ٢٥ أكتوبر.</p>
@@ -1402,10 +1488,23 @@
     <li><a href="https://en.wikipedia.org/wiki/Geneva_Conference_(1973)">Wikipedia (English): Geneva Conference (1973)</a></li>
     <li><a href="https://doi.org/10.1080/13530190802180621">British Journal of Middle Eastern Studies: Israel&#8217;s Exit from Africa, 1973</a></li>
     <li><a href="https://www.nytimes.com/1973/11/06/archives/israel-isolated-in-black-africa-keeps-ties-with-only-5-of-31arab.html">The New York Times، ٦ نوفمبر ١٩٧٣: إسرائيل معزولة في أفريقيا السوداء</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Israeli_Air_Force">Wikipedia (English): Israeli Air Force</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Air_battle_of_Mansoura">Wikipedia (English): Air battle of Mansoura</a></li>
+    <li><a href="https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9">ويكيبيديا العربية: معركة المنصورة الجوية</a></li>
+    <li><a href="https://acig.org/artman/publish/article_266.shtml">ACIG: Battle of el-Mansourah (David Nicolle and Sherif Sharmy)</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Battle_of_Latakia">Wikipedia (English): Battle of Latakia</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Battle_of_Baltim">Wikipedia (English): Battle of Baltim</a></li>
+    <li><a href="https://www.usni.org/magazines/proceedings/1995/march/how-egyptian-navy-fought-october-war">USNI Proceedings: How the Egyptian Navy Fought the October War (March 1995)</a></li>
+    <li><a href="https://www.usni.org/magazines/proceedings/1974/october/professional-notes">USNI Proceedings: Professional Notes (October 1974): the Red Sea war zone</a></li>
+    <li><a href="https://www.jta.org/archive/blockade-of-bab-el-mandab-continues">JTA، ٢ نوفمبر ١٩٧٣: الحصار على باب المندب مستمر</a></li>
+    <li><a href="https://www.jta.org/archive/bab-el-mandeb-blockade-aimed-at-stifling-israel">JTA، ٧ نوفمبر ١٩٧٣: حصار باب المندب لخنق إسرائيل</a></li>
+    <li><a href="https://ar.wikipedia.org/wiki/%D8%A5%D8%BA%D9%84%D8%A7%D9%82_%D9%85%D8%B6%D9%8A%D9%82_%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D9%85%D9%86%D8%AF%D8%A8_(1973)">ويكيبيديا العربية: إغلاق مضيق باب المندب (١٩٧٣)</a></li>
+    <li><a href="https://gate.ahram.org.eg/daily/NewsPrint/917648.aspx">الأهرام اليومي، ١٦ أكتوبر ٢٠٢٣: «حائط الصواريخ» أسطورة مصرية</a></li>
+    <li><a href="https://group73historians.com/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9/205-%D8%AD%D8%A7%D8%A6%D8%B7-%D8%A7%D9%84%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A">مجموعة ٧٣ للمؤرخين: حائط الصواريخ المصري</a></li>
 </ul>
 </section>
 
-<footer>راجعنا المحتوى في ٢٨ ديسمبر ٢٠٢٦. الصور ملكية عامة من ويكيميديا كومنز. الصفحة نص عادي بلا سكربتات ولا خطوط خارجية.</footer>
+<footer>راجعنا المحتوى في ٢٩ ديسمبر ٢٠٢٦. الصور ملكية عامة من ويكيميديا كومنز. الصفحة نص عادي بلا سكربتات ولا خطوط خارجية.</footer>
 </div>
 
 <script>
