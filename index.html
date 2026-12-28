@@ -225,6 +225,26 @@
   #tales .aptime{flex:0 0 auto; font-size:.76rem; color:var(--ink2); font-variant-numeric:tabular-nums; min-width:4.4rem; text-align:center; letter-spacing:.02em; direction:ltr}
   #tales .ap.err .apbtn{background:#b9b2a5; border-color:#b9b2a5; cursor:default}
   #tales .ap.err .aptrack{cursor:default}
+
+  #map .mk{cursor:pointer}
+  #map .mkhit{fill:transparent}
+  #map .mkdot{fill:#fffdf8; stroke:#8a3f2b; stroke-width:2.2}
+  #map .mknum{font-size:11.5px; font-weight:700; fill:#8a3f2b; pointer-events:none}
+  #map .mk.on .mkdot{fill:#8a3f2b; stroke:#fffdf8; stroke-width:3}
+  #map .mk.on .mknum{fill:#fffdf8}
+  #map .mk:focus{outline:none}
+  #map .mk:focus-visible .mkdot{stroke:#a5762b; stroke-width:3.4}
+  #map .mapinfo{margin:.9rem 0 .3rem; background:var(--card); border:1px solid var(--hair); border-inline-start:4px solid var(--clay); border-radius:.7rem; padding:.75rem .9rem}
+  #map .mi-empty{margin:0; color:var(--ink2); font-size:.9rem}
+  #map .mi-item h3{margin:0 0 .1rem; font-size:1.02rem}
+  #map .mi-sub{margin:0 0 .4rem !important; font-size:.8rem; font-weight:700; color:var(--clay)}
+  #map .mi-item p{margin:0 0 .4rem; font-size:.94rem; line-height:1.9}
+  #map .mi-src{margin:0 !important; font-size:.79rem; color:var(--ink2); line-height:1.7}
+  #map .mapchips{list-style:none; display:flex; flex-wrap:wrap; gap:.4rem; padding:0; margin:.7rem 0 1rem}
+  #map .mapchips button{font:inherit; font-size:.82rem; background:#fff; border:1px solid var(--hair); border-radius:99px; padding:.28rem .7rem; cursor:pointer; color:var(--ink)}
+  #map .mapchips button:hover{border-color:var(--clay)}
+  #map .mapchips button.on{background:var(--clay); border-color:var(--clay); color:#fff}
+  #map .mapchips button:focus-visible{outline:2px solid var(--gold); outline-offset:2px}
 </style>
 </head>
 <body>
@@ -254,7 +274,7 @@
     <li><a href="#turning">الثغرة</a></li>
       <li><a href="#battles">المعارك الكبيرة</a></li>
     <li><a href="#days">يوم بيوم</a></li>
-      <li><a href="#map">الخريطة</a></li>
+      <li><a href="#map">الخريطة التفاعلية</a></li>
     <li><a href="#heroes">أبطال أكتوبر</a></li>
     <li><a href="#leaders">صنّاع القرار</a></li>
     <li><a href="#tales">حكايات</a></li>
@@ -457,8 +477,8 @@
 </section>
 
 <section id="map">
-  <h2><span class="kicker">للتوضيح</span>الخريطة: العبور والثغرة</h2>
-  <p>الخريطة دي توضيح بسيط لمكان العبور والثغرة، مش صورة جوية ولا خريطة عسكرية. الشمال فوق، والقناة في النص، وسيناء على اليمين، والدلتا على الشمال الغربي.</p>
+  <h2><span class="kicker">للتوضيح</span>الخريطة التفاعلية: العبور والمعارك</h2>
+  <p>خريطة تخطيطية لمكان العبور والثغرة، وليست صورة جوية ولا خريطة عسكرية. الشمال في الأعلى، والقناة في الوسط، وسيناء على اليمين، والدلتا في الشمال الغربي. اضغط على أي نقطة مرقّمة لتقرأ ما جرى فيها ومصدره.</p>
   <figure class="map">
     <svg viewBox="0 0 430 520" role="img" aria-label="خريطة تخطيطية لقناة السويس: عبور القوات المصرية شرقًا في ٦ أكتوبر، وعبور القوات الإسرائيلية غربًا عند الدفرسوار في الثغرة">
       <defs>
@@ -509,17 +529,119 @@
       <line x1="30" y1="98" x2="30" y2="72" stroke="#1c2320" stroke-width="1.6"></line>
       <path d="M30,64 L34,76 L26,76 Z" fill="#1c2320"></path>
       <text x="30" y="112" text-anchor="middle" font-size="11" fill="#1c2320">ش</text>
+          <g class="mk-g">
+        <g class="mk on" data-i="1" tabindex="0" role="button" aria-pressed="true" aria-label="بورسعيد">
+          <circle class="mkhit" cx="200" cy="52" r="17"></circle>
+          <circle class="mkdot" cx="200" cy="52" r="11"></circle>
+          <text class="mknum" x="200" y="56" text-anchor="middle">١</text>
+        </g>
+        <g class="mk" data-i="2" tabindex="0" role="button" aria-pressed="false" aria-label="القنطرة">
+          <circle class="mkhit" cx="200" cy="140" r="17"></circle>
+          <circle class="mkdot" cx="200" cy="140" r="11"></circle>
+          <text class="mknum" x="200" y="144" text-anchor="middle">٢</text>
+        </g>
+        <g class="mk" data-i="3" tabindex="0" role="button" aria-pressed="false" aria-label="الإسماعيلية">
+          <circle class="mkhit" cx="200" cy="232" r="17"></circle>
+          <circle class="mkdot" cx="200" cy="232" r="11"></circle>
+          <text class="mknum" x="200" y="236" text-anchor="middle">٣</text>
+        </g>
+        <g class="mk" data-i="4" tabindex="0" role="button" aria-pressed="false" aria-label="الدفرسوار">
+          <circle class="mkhit" cx="206" cy="296" r="17"></circle>
+          <circle class="mkdot" cx="206" cy="296" r="11"></circle>
+          <text class="mknum" x="206" y="300" text-anchor="middle">٤</text>
+        </g>
+        <g class="mk" data-i="5" tabindex="0" role="button" aria-pressed="false" aria-label="المزرعة الصينية">
+          <circle class="mkhit" cx="268" cy="300" r="17"></circle>
+          <circle class="mkdot" cx="268" cy="300" r="11"></circle>
+          <text class="mknum" x="268" y="304" text-anchor="middle">٥</text>
+        </g>
+        <g class="mk" data-i="6" tabindex="0" role="button" aria-pressed="false" aria-label="الممران">
+          <circle class="mkhit" cx="272" cy="414" r="17"></circle>
+          <circle class="mkdot" cx="272" cy="414" r="11"></circle>
+          <text class="mknum" x="272" y="418" text-anchor="middle">٦</text>
+        </g>
+        <g class="mk" data-i="7" tabindex="0" role="button" aria-pressed="false" aria-label="السويس">
+          <circle class="mkhit" cx="200" cy="462" r="17"></circle>
+          <circle class="mkdot" cx="200" cy="462" r="11"></circle>
+          <text class="mknum" x="200" y="466" text-anchor="middle">٧</text>
+        </g>
+        <g class="mk" data-i="8" tabindex="0" role="button" aria-pressed="false" aria-label="خط بارليف">
+          <circle class="mkhit" cx="230" cy="182" r="17"></circle>
+          <circle class="mkdot" cx="230" cy="182" r="11"></circle>
+          <text class="mknum" x="230" y="186" text-anchor="middle">٨</text>
+        </g>
+      </g>
     </svg>
-    <figcaption>خريطة تخطيطية، مش بمقياس رسم. حدود الجيشين والمواقع تقريبية ومبنية على نفس المصادر في آخر الصفحة.</figcaption>
+    <figcaption>خريطة تخطيطية، وليست بمقياس رسم. حدود الجيشين والمواقع تقريبية، ومبنية على المصادر نفسها في آخر الصفحة.</figcaption>
   </figure>
+  <div class="mapinfo" aria-live="polite">
+    <div class="mi-item" data-i="1">
+      <h3>بورسعيد</h3>
+      <p class="mi-sub">أقصى شمال القناة</p>
+      <p>مدخل القناة من البحر المتوسط، ومنها يبدأ خط بارليف شمالًا. وعند مدخل بورفؤاد كان حصن بودابست، أقصى حصون الخط شمالًا، وهو الحصن الوحيد الذي لم يسقط حتى آخر الحرب.</p>
+      <p class="mi-src">المصدر: قسم «حكايات: حصن بودابست» و<a href="https://ar.wikipedia.org/wiki/معركة_حصن_بودابست">ويكيبيديا العربية: معركة حصن بودابست</a></p>
+    </div>
+    <div class="mi-item" data-i="2" hidden>
+      <h3>القنطرة</h3>
+      <p class="mi-sub">قطاع العبور الشمالي</p>
+      <p>في الثانية بعد الظهر يوم ٦ أكتوبر بدأ التمهيد الناري، وعبرت الموجة الأولى القناة في خمس مناطق. وامتد الجيش الثاني من بورسعيد شمالًا إلى الدفرسوار جنوبًا.</p>
+      <p class="mi-src">المصدر: قسم «العبور» وقسم «بالأرقام» في هذه الصفحة</p>
+    </div>
+    <div class="mi-item" data-i="3" hidden>
+      <h3>الإسماعيلية</h3>
+      <p class="mi-sub">القطاع الأوسط للعبور</p>
+      <p>على الضفة الغربية للقناة، شمال البحيرات المرة. وعند خط المواجهة يبلغ عرض القناة من ١٨٠ إلى ٢٠٠ متر، والساتر الترابي حتى ٢٠ مترًا بميل من ٤٥ إلى ٦٥ درجة.</p>
+      <p class="mi-src">المصدر: قسم «خط بارليف والقناة» في هذه الصفحة</p>
+    </div>
+    <div class="mi-item" data-i="4" hidden>
+      <h3>الدفرسوار</h3>
+      <p class="mi-sub">الثغرة، ١٥–١٦ أكتوبر</p>
+      <p>في المسافة بين الجيشين، عبر ٧٥ مظليًا إسرائيليًا غرب القناة ليلة ١٥ أكتوبر، ثم أُقيم الكوبري العائم في ١٧ أكتوبر، واتسع رأس الجسر إلى ٤ كيلومترات غربًا.</p>
+      <p class="mi-src">المصدر: قسم «الثغرة» و<a href="https://ar.wikipedia.org/wiki/ثغرة_الدفرسوار">ويكيبيديا العربية: ثغرة الدفرسوار</a></p>
+    </div>
+    <div class="mi-item" data-i="5" hidden>
+      <h3>المزرعة الصينية</h3>
+      <p class="mi-sub">معركة الطريق إلى نقطة العبور</p>
+      <p>محطة زراعية بنحو ١٥ ميلًا مربعًا شرق القناة، واسمها من مضخات يابانية ظنّ الجنود أن حروفها صينية. فقد الإسرائيليون ٢٧ دبابة في اشتباك واحد، وانسحبت القوات المصرية منها ليلة ١٧–١٨ أكتوبر.</p>
+      <p class="mi-src">المصدر: قسم «المعارك الكبيرة» و<a href="https://ar.wikipedia.org/wiki/معركة_المزرعة_الصينية">ويكيبيديا العربية: معركة المزرعة الصينية</a></p>
+    </div>
+    <div class="mi-item" data-i="6" hidden>
+      <h3>ممرَّا متلا والجدي</h3>
+      <p class="mi-sub">المعبران إلى قلب سيناء</p>
+      <p>الممران هما الطريق الطبيعي من القناة إلى وسط سيناء. وفي اتفاق فض الاشتباك الأول، ١٨ يناير ١٩٧٤، انسحبت إسرائيل غرب الممرَّين، وفصلت قوة أممية بين الجيشين.</p>
+      <p class="mi-src">المصدر: قسم «إلى طابا» و<a href="https://en.wikipedia.org/wiki/Yom_Kippur_War">Wikipedia: Yom Kippur War</a></p>
+    </div>
+    <div class="mi-item" data-i="7" hidden>
+      <h3>السويس</h3>
+      <p class="mi-sub">المدينة، ٢٤ أكتوبر</p>
+      <p>في ٢٤ أكتوبر حاولت قوة إسرائيلية مدرعة دخول المدينة، فتكسرت في الشوارع وفقدت ٨٠ قتيلًا على الأقل و١٢٠ جريحًا. وبقيت المدينة في يد مصر حتى وقف النار، ولم يُفك حصار الجيش الثالث بالقوة.</p>
+      <p class="mi-src">المصدر: قسم «حكايات: السويس» و<a href="https://en.wikipedia.org/wiki/Battle_of_Suez">Wikipedia: Battle of Suez</a></p>
+    </div>
+    <div class="mi-item" data-i="8" hidden>
+      <h3>خط بارليف</h3>
+      <p class="mi-sub">التحصينات على الضفة الشرقية</p>
+      <p>ستة عشر حصنًا يدافع عنها ٤٥٠ جنديًا إسرائيليًا، خلف ساتر ترابي حتى ٢٠ مترًا. سقط الخط صباح ٧ أكتوبر، وبقي حصن بودابست وحده حتى آخر الحرب.</p>
+      <p class="mi-src">المصدر: قسم «خط بارليف» وقسم «بالأرقام» في هذه الصفحة</p>
+    </div>
+  </div>
+  <ul class="mapchips">
+    <li><button type="button" data-i="1" class="on">١ بورسعيد</button></li>
+    <li><button type="button" data-i="2">٢ القنطرة</button></li>
+    <li><button type="button" data-i="3">٣ الإسماعيلية</button></li>
+    <li><button type="button" data-i="4">٤ الدفرسوار</button></li>
+    <li><button type="button" data-i="5">٥ المزرعة الصينية</button></li>
+    <li><button type="button" data-i="6">٦ ممرَّا متلا والجدي</button></li>
+    <li><button type="button" data-i="7">٧ السويس</button></li>
+    <li><button type="button" data-i="8">٨ خط بارليف</button></li>
+  </ul>
   <ul class="legend">
     <li><span class="sw teal"></span>الأسهم الخضراء: عبور القوات المصرية شرقًا بعد الساعة ٢ ظهرًا، بعد الضربة الجوية والتمهيد المدفعي.</li>
     <li><span class="sw clay"></span>السهم الأحمر: عبور القوات الإسرائيلية غربًا عند الدفرسوار في ١٥–١٦ أكتوبر.</li>
     <li><span class="sw dash"></span>الخط المتقطع: خط بارليف على الضفة الشرقية.</li>
   </ul>
   <div class="note">
-    <strong>اللي في الخريطة واللي مش فيها</strong>
-    <p>المسافات والأحجام مش حقيقية: القناة عرضها ١٨٠ إلى ٢٠٠ متر، والبحيرات المرة مرسومة أوسع من كده عشان تبان. الخريطة بتقول إن الجيش الثاني عبر في الشمال (القنطرة والإسماعيلية) وامتد من بورسعيد إلى الدفرسوار، والجيش الثالث عبر جنوب البحيرات المرة وامتد من البحيرات إلى السويس، وإن الإسرائيليين عبروا غربًا عند الدفرسوار في المسافة بين الجيشين. أما تفاصيل المعارك والأرقام فهي في النص فوق، مش في الخريطة.</p>
+    <strong>ما في الخريطة وما ليس فيها</strong>
+    <p>المسافات والأحجام ليست حقيقية: القناة عرضها ١٨٠ إلى ٢٠٠ متر، والبحيرات المرة مرسومة أوسع من ذلك لتظهر. وتقول الخريطة إن الجيش الثاني عبر في الشمال (القنطرة والإسماعيلية) وامتد من بورسعيد إلى الدفرسوار، وإن الجيش الثالث عبر جنوب البحيرات المرة وامتد من البحيرات إلى السويس، وإن الإسرائيليين عبروا غربًا عند الدفرسوار في المسافة بين الجيشين. أما تفاصيل المعارك والأرقام فهي في النص أعلاه، وليست في الخريطة.</p>
   </div>
 </section>
 
@@ -1081,6 +1203,32 @@
     });
     paint();
   });
+})();
+</script>
+
+<script>
+(function(){
+  var sec = document.getElementById('map');
+  if(!sec || !sec.querySelectorAll) return;
+  var mks = [].slice.call(sec.querySelectorAll('.mk'));
+  var chips = [].slice.call(sec.querySelectorAll('.mapchips button'));
+  var items = [].slice.call(sec.querySelectorAll('.mi-item'));
+  function select(i){
+    items.forEach(function(it){ it.hidden = it.getAttribute('data-i') !== i; });
+    mks.forEach(function(m){
+      var on = m.getAttribute('data-i') === i;
+      m.classList.toggle('on', on);
+      m.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    chips.forEach(function(c){ c.classList.toggle('on', c.getAttribute('data-i') === i); });
+  }
+  function bind(el){
+    el.addEventListener('click', function(){ select(el.getAttribute('data-i')); });
+    el.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); select(el.getAttribute('data-i')); }
+    });
+  }
+  mks.forEach(bind); chips.forEach(bind);
 })();
 </script>
 </body>
