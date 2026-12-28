@@ -263,6 +263,14 @@
   .pcredits ol{margin:.25rem 0 0; padding-inline-start:1.2rem}
   .pcredits li{margin:.2rem 0; line-height:1.75}
   .pcredits li a{color:var(--teal)}
+
+  #world .stats{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.55rem; margin:.9rem 0 1.2rem}
+  #world .stat{background:var(--card); border:1px solid var(--hair); border-radius:.7rem; padding:.7rem .75rem}
+  #world .stat b{display:block; font-size:1.18rem; color:var(--teal); line-height:1.4; font-variant-numeric:tabular-nums}
+  #world .stat:nth-child(2n) b{color:var(--clay)}
+  #world .stat span{display:block; font-size:.82rem; color:var(--ink2); line-height:1.55; margin-top:.15rem}
+  #world article.battle:first-of-type{margin-top:1.4rem}
+  @media (min-width:48rem){ #world .stats{grid-template-columns:repeat(4,minmax(0,1fr))} }
 </style>
 </head>
 <body>
@@ -304,6 +312,7 @@
     <li><a href="#heroes">Heroes</a></li>
     <li><a href="#leaders">Decision makers</a></li>
     <li><a href="#tales">Stories</a></li>
+    <li><a href="#world">Oil and the world</a></li>
     <li><a href="#taba">To Taba</a></li>
     <li><a href="#memory">Memory</a></li>
     <li><a href="#numbers">By the numbers</a></li>
@@ -899,6 +908,75 @@
   </ul>
 </section>
 
+<section id="world">
+  <h2><span class="kicker">Beyond the front</span>The war that crossed borders: oil and the world</h2>
+  <p>The outcome of October 1973 was not settled on the battlefield alone. In the same weeks, Arab oil entered the war as a weapon, Washington and Moscow ran competing airlifts, and the world spent a night on the edge of a superpower confrontation. Each figure here carries its source.</p>
+
+  <div class="stats">
+    <div class="stat"><b>$3 → $11.65</b><span>a barrel, from before the embargo to January 1974</span></div>
+    <div class="stat"><b>22,325 tons</b><span>flown to Israel by the U.S., 14 October to 14 November</span></div>
+    <div class="stat"><b>25%</b><span>cut in Arab production below September output, then 5% more in December</span></div>
+    <div class="stat"><b>25 states</b><span>in Africa cut ties with Israel during 1973</span></div>
+  </div>
+
+  <article class="battle">
+    <h3>Oil as a weapon: from production cuts to a full embargo</h3>
+    <dl class="facts">
+      <div><dt>16 October 1973</dt><dd>Arab oil ministers in Kuwait: the barrel goes from $3.01 to $5.12</dd></div>
+      <div><dt>17 October</dt><dd>Production cut by 5%, with a threatened embargo on Israel&#8217;s supporters</dd></div>
+      <div><dt>19–20 October</dt><dd>King Faisal declares a total embargo on oil exports to the United States</dd></div>
+      <div><dt>5 November 1973</dt><dd>OAPEC decides on a 25% cut below September output, then 5% more from November output</dd></div>
+      <div><dt>18 March 1974</dt><dd>The embargo is lifted; the price stays near $12 a barrel</dd></div>
+    </dl>
+    <p>The embargo followed Nixon&#8217;s request to Congress for $2.2 billion of arms for Israel on 18–19 October, against the $850 million Israel had asked for. It first targeted the United States, the Netherlands, Britain, Canada and Japan, then added Portugal, Rhodesia and South Africa.</p>
+    <p class="tsrc">Sources: <a href="https://en.wikipedia.org/wiki/1973_oil_crisis">Wikipedia: 1973 oil crisis</a>, <a href="https://www.federalreservehistory.org/essays/oil-shock-of-1973-74">Federal Reserve History: Oil Shock of 1973–74</a>, and the OAPEC statement of 5 November 1973 in <a href="https://wikileaks.org/plusd/cables/1973KUWAIT03940_b.html">the U.S. embassy cable from Kuwait</a></p>
+  </article>
+
+  <article class="battle">
+    <h3>Two airlifts: Washington and Moscow supply the war</h3>
+    <dl class="facts">
+      <div><dt>12 October</dt><dd>Nixon orders the airlift to Israel, Operation Nickel Grass</dd></div>
+      <div><dt>14 October – 14 November</dt><dd>About 22,325 tons by air, and 33,210 tons by sea by 30 October</dd></div>
+      <div><dt>Europe</dt><dd>Refused refuelling and overflight; only Portugal opened Lajes in the Azores</dd></div>
+      <div><dt>Soviet Union</dt><dd>12,500–15,000 tons by air, more than half to Syria, and about 63,000 tons by sea</dd></div>
+    </dl>
+    <p>The war became an indirect contest between the two powers. American transports flew a narrow corridor between Arab and European airspace, and without the Azores base the route itself might not have worked.</p>
+    <p class="tsrc">Source: <a href="https://en.wikipedia.org/wiki/Operation_Nickel_Grass">Wikipedia: Operation Nickel Grass</a>; sea tonnage as given by Saad el-Shazly, The Crossing of the Suez</p>
+  </article>
+
+  <article class="battle">
+    <h3>24–25 October: the world at the edge</h3>
+    <dl class="facts">
+      <div><dt>24 October</dt><dd>Brezhnev proposes joint Soviet and American troops to enforce the ceasefire, and threatens to act alone</dd></div>
+      <div><dt>25 October</dt><dd>Washington raises the alert level of all its forces worldwide to DEFCON 3</dd></div>
+      <div><dt>25 October</dt><dd>Resolution 340: a ceasefire, a return to the 22 October lines, and international observers</dd></div>
+    </dl>
+    <p>The crisis came from the encirclement of Egypt&#8217;s Third Army. Sadat asked for forces to enforce the ceasefire, Moscow proposed a joint Soviet-American contingent, and Washington answered with a global alert and a conciliatory note at once. Sadat withdrew the request and Resolution 340 passed the same day. The State Department&#8217;s own historians call that night the closest the two powers came to nuclear confrontation since Cuba.</p>
+    <p class="tsrc">Sources: <a href="https://history.state.gov/milestones/1969-1976/arab-israeli-war-1973">Office of the Historian (U.S. State Dept): The Arab-Israeli War of 1973</a>, <a href="https://www.nixonfoundation.org/2014/10/defcon-iii/">Richard Nixon Foundation: DefCon III</a></p>
+  </article>
+
+  <article class="battle">
+    <h3>Positions: Europe refuses, Africa cuts ties</h3>
+    <dl class="facts">
+      <div><dt>Europe</dt><dd>Most governments refused landing rights to American supply flights and blamed Washington for provoking the embargo</dd></div>
+      <div><dt>Africa</dt><dd>25 states severed diplomatic relations with Israel during 1973</dd></div>
+      <div><dt>November 1973</dt><dd>Israel was left with five missions in sub-Saharan Africa, down from 31</dd></div>
+    </dl>
+    <p>Europe split from Washington because Europe and Japan drew some 75% of their oil from the Middle East, far more than the United States did. In Africa the breaks came in waves from the first days of the war.</p>
+    <p class="tsrc">Sources: <a href="https://doi.org/10.1080/13530190802180621">British Journal of Middle Eastern Studies: Israel&#8217;s Exit from Africa, 1973</a>, <a href="https://www.nytimes.com/1973/11/06/archives/israel-isolated-in-black-africa-keeps-ties-with-only-5-of-31arab.html">The New York Times, 6 November 1973</a></p>
+  </article>
+
+  <h3 class="sub">From the war to the table: Geneva</h3>
+  <p>The Geneva conference opened on 21 December 1973 under joint American and Soviet chairmanship, with Egypt, Jordan and Israel at the table and Syria&#8217;s seat empty. It reached no agreement of its own, but it opened the way to disengagement: with Egypt on 18 January 1974 and with Syria on 31 May 1974.</p>
+  <p class="tsrc">Source: <a href="https://en.wikipedia.org/wiki/Geneva_Conference_(1973)">Wikipedia: Geneva Conference (1973)</a></p>
+
+  <div class="note">
+    <strong>A note on the figures</strong>
+    <p>Oil prices and shipping tonnages are estimates that differ from one source to another, the American embargo is dated 19 October in some accounts (the king decided that evening) and 20 October in others, and the number of African states that cut ties is given as 25, 26 or 27 depending on the source. The embargo itself was a political decision, not a commercial one. What is written here is what the linked source for each line says.</p>
+  </div>
+</section>
+
+
 <section id="taba">
   <h2><span class="kicker">After the war</span>From the ceasefire to Taba</h2>
   <ol class="timeline">
@@ -1235,7 +1313,16 @@
     <li><a href="https://en.wikipedia.org/wiki/Battle_of_Suez">Wikipedia (English): Battle of Suez</a></li>
     <li><a href="https://waratlas.app/campaign/yom-kippur-1973/">War Atlas: Yom Kippur War 1973</a></li>
     <li><a href="https://www.jta.org/archive/timeline-of-yom-kippur-war-2">JTA: Timeline of the Yom Kippur War</a></li>
-  </ul>
+      <li><a href="https://en.wikipedia.org/wiki/1973_oil_crisis">Wikipedia (English): 1973 oil crisis</a></li>
+    <li><a href="https://www.federalreservehistory.org/essays/oil-shock-of-1973-74">Federal Reserve History: Oil Shock of 1973–74</a></li>
+    <li><a href="https://wikileaks.org/plusd/cables/1973KUWAIT03940_b.html">OAPEC statement, 5 November 1973 (U.S. embassy cable from Kuwait)</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Operation_Nickel_Grass">Wikipedia (English): Operation Nickel Grass</a></li>
+    <li><a href="https://history.state.gov/milestones/1969-1976/arab-israeli-war-1973">Office of the Historian (U.S. State Department): The Arab-Israeli War of 1973</a></li>
+    <li><a href="https://www.nixonfoundation.org/2014/10/defcon-iii/">Richard Nixon Foundation: DefCon III</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Geneva_Conference_(1973)">Wikipedia (English): Geneva Conference (1973)</a></li>
+    <li><a href="https://doi.org/10.1080/13530190802180621">British Journal of Middle Eastern Studies: Israel&#8217;s Exit from Africa, 1973</a></li>
+    <li><a href="https://www.nytimes.com/1973/11/06/archives/israel-isolated-in-black-africa-keeps-ties-with-only-5-of-31arab.html">The New York Times, 6 November 1973: Israel Isolated in Black Africa</a></li>
+</ul>
 </section>
 
 <footer dir="ltr">Content reviewed on 28 December 2026. The photos are public domain, from Wikimedia Commons. The page is plain text with no scripts and no external fonts.</footer>
@@ -1372,3 +1459,4 @@
 </script>
 </body>
 </html>
+

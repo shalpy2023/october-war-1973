@@ -284,6 +284,14 @@
   .reel{margin:.8rem 0 0; display:flex; flex-direction:column; align-items:center}
   .reel video{width:100%; max-width:20rem; height:auto; border-radius:1rem; background:#000; display:block; box-shadow:0 2px 12px rgba(28,35,32,.18)}
   .reel figcaption{font-size:.8rem; color:var(--ink2); margin-top:.5rem; text-align:center}
+
+  #world .stats{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.55rem; margin:.9rem 0 1.2rem}
+  #world .stat{background:var(--card); border:1px solid var(--hair); border-radius:.7rem; padding:.7rem .75rem}
+  #world .stat b{display:block; font-size:1.18rem; color:var(--teal); line-height:1.4; font-variant-numeric:tabular-nums}
+  #world .stat:nth-child(2n) b{color:var(--clay)}
+  #world .stat span{display:block; font-size:.82rem; color:var(--ink2); line-height:1.55; margin-top:.15rem}
+  #world article.battle:first-of-type{margin-top:1.4rem}
+  @media (min-width:48rem){ #world .stats{grid-template-columns:repeat(4,minmax(0,1fr))} }
 </style>
 </head>
 <body>
@@ -338,6 +346,7 @@
     <li><a href="#heroes">أبطال أكتوبر</a></li>
     <li><a href="#leaders">صنّاع القرار</a></li>
     <li><a href="#tales">حكايات</a></li>
+    <li><a href="#world">النفط والعالم</a></li>
     <li><a href="#taba">إلى طابا</a></li>
     <li><a href="#memory">الذاكرة في عيون المصريين</a></li>
     <li><a href="#numbers">بالأرقام</a></li>
@@ -979,6 +988,75 @@
   </ul>
 </section>
 
+<section id="world">
+  <h2><span class="kicker">خارج الجبهة</span>الحرب اللي عدّت الحدود: النفط والعالم</h2>
+  <p>الحرب لم تُحسم على الأرض وحدها. في الأسابيع نفسها، دخل البترول العربي الحرب كسلاح، وتبادلت واشنطن وموسكو شحن السلاح، ووقف العالم ليلة كاملة على حافة مواجهة بين القوتين. هذا ما جرى خارج الجبهة، وكل رقم بمصدره.</p>
+
+  <div class="stats">
+    <div class="stat"><b>من نحو ٣ إلى ١١٫٦٥ دولارًا</b><span>سعر البرميل من قبل الحظر إلى يناير ١٩٧٤</span></div>
+    <div class="stat"><b>٢٢٬٣٢٥ طنًا</b><span>شحن جوي أمريكي إلى إسرائيل، ١٤ أكتوبر – ١٤ نوفمبر</span></div>
+    <div class="stat"><b>٢٥٪</b><span>خفض الإنتاج العربي عن مستوى سبتمبر، ثم ٥٪ أخرى في ديسمبر</span></div>
+    <div class="stat"><b>٢٥ دولة</b><span>أفريقية قطعت علاقاتها بإسرائيل سنة ١٩٧٣</span></div>
+  </div>
+
+  <article class="battle">
+    <h3>البترول كسلاح: من خفض الإنتاج إلى الحظر الكامل</h3>
+    <dl class="facts">
+      <div><dt>١٦ أكتوبر ١٩٧٣</dt><dd>اجتماع الدول العربية المصدرة للبترول في الكويت: البرميل من ٣٫٠١ إلى ٥٫١٢ دولار</dd></div>
+      <div><dt>١٧ أكتوبر</dt><dd>خفض الإنتاج ٥٪، وتهديد بحظر على الدول التي تدعم إسرائيل</dd></div>
+      <div><dt>١٩–٢٠ أكتوبر</dt><dd>الملك فيصل يعلن حظرًا كاملًا على تصدير البترول إلى الولايات المتحدة</dd></div>
+      <div><dt>٥ نوفمبر ١٩٧٣</dt><dd>قرار الأوابك بخفض الإنتاج ٢٥٪ عن مستوى سبتمبر، ثم ٥٪ أخرى من إنتاج نوفمبر</dd></div>
+      <div><dt>١٨ مارس ١٩٧٤</dt><dd>رفع الحظر، والسعر يبقى قرب ١٢ دولارًا للبرميل</dd></div>
+    </dl>
+    <p>الحظر جاء بعد أن طلب نيكسون من الكونجرس ٢٫٢ مليار دولار من السلاح لإسرائيل في ١٨–١٩ أكتوبر، بدلًا من الـ٨٥٠ مليونًا التي طلبتها إسرائيل. استهدف في البداية الولايات المتحدة وهولندا وبريطانيا وكندا واليابان، ثم أُضيفت البرتغال وروديسيا وجنوب أفريقيا.</p>
+    <p class="tsrc">المصادر: <a href="https://en.wikipedia.org/wiki/1973_oil_crisis">Wikipedia (English): 1973 oil crisis</a>، و<a href="https://www.federalreservehistory.org/essays/oil-shock-of-1973-74">Federal Reserve History: Oil Shock of 1973–74</a>، ونص بيان الأوابك في <a href="https://wikileaks.org/plusd/cables/1973KUWAIT03940_b.html">برقية السفارة الأمريكية في الكويت، ٥ نوفمبر ١٩٧٣</a></p>
+  </article>
+
+  <article class="battle">
+    <h3>جسران في الهواء: واشنطن وموسكو تعبّئان الحرب</h3>
+    <dl class="facts">
+      <div><dt>١٢ أكتوبر</dt><dd>نيكسون يأمر بجسر جوي إلى إسرائيل، عملية «نيكل جراس»</dd></div>
+      <div><dt>١٤ أكتوبر – ١٤ نوفمبر</dt><dd>نحو ٢٢٬٣٢٥ طنًا جوًا، و٣٣٬٢١٠ أطنان بحرًا حتى ٣٠ أكتوبر</dd></div>
+      <div><dt>أوروبا</dt><dd>رفضت التزود بالوقود والتحليق فوق أراضيها، والبرتغال وحدها فتحت قاعدة لاجيش في الأزور</dd></div>
+      <div><dt>الاتحاد السوفيتي</dt><dd>١٢٬٥٠٠–١٥٬٠٠٠ طن جوًا، أكثر من نصفها لسوريا، ونحو ٦٣٬٠٠٠ طن بحرًا</dd></div>
+    </dl>
+    <p>الحرب صارت مواجهة غير مباشرة بين القوتين. الطائرات الأمريكية كانت تطير في ممر ضيق بين المجال الجوي العربي والأوروبي، وبدون قاعدة الأزور كانت الرحلة نفسها على وشك أن تتعطّل.</p>
+    <p class="tsrc">المصدر: <a href="https://en.wikipedia.org/wiki/Operation_Nickel_Grass">Wikipedia (English): Operation Nickel Grass</a>، وأرقام الشحن البحري من سعد الدين الشاذلي: The Crossing of the Suez</p>
+  </article>
+
+  <article class="battle">
+    <h3>ليلة ٢٤–٢٥ أكتوبر: العالم على حافة المواجهة</h3>
+    <dl class="facts">
+      <div><dt>٢٤ أكتوبر</dt><dd>بريجنيف يقترح على نيكسون قوات سوفيتية وأمريكية مشتركة لفرض وقف النار، ويهدد بالتحرك منفردًا</dd></div>
+      <div><dt>٢٥ أكتوبر</dt><dd>واشنطن ترفع استعداد قواتها في العالم كله إلى «ديفكون ٣»</dd></div>
+      <div><dt>٢٥ أكتوبر</dt><dd>القرار ٣٤٠: وقف النار، والعودة إلى مواقع ٢٢ أكتوبر، وقوة دولية للمراقبة</dd></div>
+    </dl>
+    <p>سبب الأزمة حصار الجيش الثالث. السادات طلب قوات لفرض وقف النار، وموسكو اقترحت أن تكون سوفيتية وأمريكية مشتركة، فردّت واشنطن بإنذار عسكري عالمي ومذكرة تهدئة في الوقت نفسه. السادات تراجع، والقرار ٣٤٠ مرّ في اليوم نفسه. المؤرخون الأمريكيون يعدّون تلك الليلة أقرب نقطة لمواجهة نووية بين القوتين منذ أزمة كوبا.</p>
+    <p class="tsrc">المصادر: <a href="https://history.state.gov/milestones/1969-1976/arab-israeli-war-1973">Office of the Historian (U.S. State Dept): The Arab-Israeli War of 1973</a>، و<a href="https://www.nixonfoundation.org/2014/10/defcon-iii/">Richard Nixon Foundation: DefCon III</a></p>
+  </article>
+
+  <article class="battle">
+    <h3>المواقف: أوروبا ترفض، وأفريقيا تقطع</h3>
+    <dl class="facts">
+      <div><dt>أوروبا</dt><dd>أغلب الحكومات رفضت السماح لطائرات الإمداد الأمريكية، وانتقدت واشنطن لأنها هي التي استفزت الحظر</dd></div>
+      <div><dt>أفريقيا</dt><dd>٢٥ دولة قطعت علاقاتها الدبلوماسية بإسرائيل في ١٩٧٣</dd></div>
+      <div><dt>نوفمبر ١٩٧٣</dt><dd>لم يبقَ لإسرائيل في أفريقيا جنوب الصحراء إلا خمس بعثات، بعد أن كانت ٣١</dd></div>
+    </dl>
+    <p>أوروبا انقسمت على واشنطن لأن اقتصادها هي واليابان يعتمد على بترول الشرق الأوسط أكثر من أمريكا. وفي أفريقيا كانت الحركة أسرع: القطع جاء على دفعات منذ الأيام الأولى للحرب.</p>
+    <p class="tsrc">المصادر: <a href="https://doi.org/10.1080/13530190802180621">British Journal of Middle Eastern Studies: Israel&#8217;s Exit from Africa, 1973</a>، و<a href="https://www.nytimes.com/1973/11/06/archives/israel-isolated-in-black-africa-keeps-ties-with-only-5-of-31arab.html">The New York Times، ٦ نوفمبر ١٩٧٣</a></p>
+  </article>
+
+  <h3 class="sub">من الحرب إلى الطاولة: جنيف</h3>
+  <p>في ٢١ ديسمبر ١٩٧٣ افتُتح مؤتمر جنيف برئاسة مشتركة أمريكية-سوفيتية، وبحضور مصر والأردن وإسرائيل، ومقعد سوريا فارغ. لم يتوصل إلى اتفاق، لكنه فتح طريق فض الاشتباك: مع مصر في ١٨ يناير ١٩٧٤، ومع سوريا في ٣١ مايو ١٩٧٤.</p>
+  <p class="tsrc">المصدر: <a href="https://en.wikipedia.org/wiki/Geneva_Conference_(1973)">Wikipedia (English): Geneva Conference (1973)</a></p>
+
+  <div class="note">
+    <strong>ملاحظة على الأرقام</strong>
+    <p>أسعار البترول وأرقام الشحن تقديرات تختلف من مصدر لآخر، وتاريخ الحظر على أمريكا يُذكر ١٩ أكتوبر (وقرار الملك مساء ذلك اليوم) و٢٠ أكتوبر في مصادر أخرى، وعدد الدول الأفريقية يُذكر ٢٥ أو ٢٦ أو ٢٧ بحسب المصدر. الحظر نفسه كان قرارًا سياسيًا لا تجاريًا، والمذكور هنا ما ورد في المصدر المرتبط بكل سطر.</p>
+  </div>
+</section>
+
+
 <section id="taba">
   <h2><span class="kicker">ما بعد الحرب</span>من وقف النار إلى طابا</h2>
   <ol class="timeline">
@@ -1315,7 +1393,16 @@
     <li><a href="https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A_%D9%81%D9%87%D9%85%D9%8A">ويكيبيديا العربية: محمد علي فهمي</a></li>
     <li><a href="https://ar.wikipedia.org/wiki/%D8%B3%D8%B9%D8%AF_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%B4%D8%A7%D8%B0%D9%84%D9%8A">ويكيبيديا العربية: سعد الدين الشاذلي</a></li>
     <li><a href="https://www.gomhuriaonline.com/1340457">الجمهورية: أكتوبر ١٩٧٣.. قصص بطولية ومواقف إنسانية</a></li>
-  </ul>
+      <li><a href="https://en.wikipedia.org/wiki/1973_oil_crisis">Wikipedia (English): 1973 oil crisis</a></li>
+    <li><a href="https://www.federalreservehistory.org/essays/oil-shock-of-1973-74">Federal Reserve History: Oil Shock of 1973–74</a></li>
+    <li><a href="https://wikileaks.org/plusd/cables/1973KUWAIT03940_b.html">نص بيان الأوابك، ٥ نوفمبر ١٩٧٣ (برقية السفارة الأمريكية في الكويت)</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Operation_Nickel_Grass">Wikipedia (English): Operation Nickel Grass</a></li>
+    <li><a href="https://history.state.gov/milestones/1969-1976/arab-israeli-war-1973">Office of the Historian (U.S. State Department): The Arab-Israeli War of 1973</a></li>
+    <li><a href="https://www.nixonfoundation.org/2014/10/defcon-iii/">Richard Nixon Foundation: DefCon III</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Geneva_Conference_(1973)">Wikipedia (English): Geneva Conference (1973)</a></li>
+    <li><a href="https://doi.org/10.1080/13530190802180621">British Journal of Middle Eastern Studies: Israel&#8217;s Exit from Africa, 1973</a></li>
+    <li><a href="https://www.nytimes.com/1973/11/06/archives/israel-isolated-in-black-africa-keeps-ties-with-only-5-of-31arab.html">The New York Times، ٦ نوفمبر ١٩٧٣: إسرائيل معزولة في أفريقيا السوداء</a></li>
+</ul>
 </section>
 
 <footer>راجعنا المحتوى في ٢٨ ديسمبر ٢٠٢٦. الصور ملكية عامة من ويكيميديا كومنز. الصفحة نص عادي بلا سكربتات ولا خطوط خارجية.</footer>
@@ -1498,3 +1585,4 @@
 </script>
 </body>
 </html>
+
