@@ -256,6 +256,26 @@
   #memory .mem .tsrc{margin:0; font-size:.78rem; color:var(--ink2); line-height:1.7}
   #memory h3{font-size:1.05rem; color:var(--gold); margin:1.5rem 0 .4rem}
   @media (min-width:48rem){ #memory .mem{grid-template-columns:repeat(2,minmax(0,1fr))} }
+
+  #golan-map .mk{cursor:pointer}
+  #golan-map .mkhit{fill:transparent}
+  #golan-map .mkdot{fill:#fffdf8; stroke:#8a3f2b; stroke-width:2.2}
+  #golan-map .mknum{font-size:11px; font-weight:700; fill:#8a3f2b; pointer-events:none}
+  #golan-map .mklab{font-size:10px; fill:#1c2320; pointer-events:none; paint-order:stroke; stroke:#eee2ca; stroke-width:3px; stroke-linejoin:round}
+  #golan-map .mk.on .mkdot{fill:#8a3f2b; stroke:#fffdf8; stroke-width:3}
+  #golan-map .mk.on .mknum{fill:#fffdf8}
+  #golan-map .mk:focus{outline:none}
+  #golan-map .mk:focus-visible .mkdot{stroke:#a5762b; stroke-width:3.4}
+  #golan-map .mapinfo{margin:.9rem 0 .3rem; background:var(--card); border:1px solid var(--hair); border-inline-start:4px solid var(--clay); border-radius:.7rem; padding:.75rem .9rem}
+  #golan-map .mi-item h3{margin:0 0 .1rem; font-size:1.02rem}
+  #golan-map .mi-sub{margin:0 0 .4rem !important; font-size:.8rem; font-weight:700; color:var(--clay)}
+  #golan-map .mi-item p{margin:0 0 .4rem; font-size:.94rem; line-height:1.9}
+  #golan-map .mi-src{margin:0 !important; font-size:.79rem; color:var(--ink2); line-height:1.7}
+  #golan-map .mapchips{list-style:none; display:flex; flex-wrap:wrap; gap:.4rem; padding:0; margin:.7rem 0 1rem}
+  #golan-map .mapchips button{font:inherit; font-size:.82rem; background:#fff; border:1px solid var(--hair); border-radius:99px; padding:.28rem .7rem; cursor:pointer; color:var(--ink)}
+  #golan-map .mapchips button:hover{border-color:var(--clay)}
+  #golan-map .mapchips button.on{background:var(--clay); border-color:var(--clay); color:#fff}
+  #golan-map .mapchips button:focus-visible{outline:2px solid var(--gold); outline-offset:2px}
 </style>
 </head>
 <body>
@@ -282,6 +302,7 @@
     <li><a href="#barlev">خط بارليف</a></li>
     <li><a href="#crossing">العبور</a></li>
     <li><a href="#golan">الجولان</a></li>
+      <li><a href="#golan-map">خريطة الجولان</a></li>
     <li><a href="#turning">الثغرة</a></li>
       <li><a href="#battles">المعارك الكبيرة</a></li>
     <li><a href="#days">يوم بيوم</a></li>
@@ -334,6 +355,120 @@
   <p>في التوقيت نفسه هاجمت سوريا على جبهة الجولان، ووصلت قواتها في الأيام الأولى إلى مواقع متقدمة داخل الهضبة. عبّأت إسرائيل الاحتياط، ودفعت القوات السورية إلى خط وقف إطلاق النار السابق في نحو ثلاثة أيام، ثم شنّت هجومًا مضادًا وصل إلى حدود الهضبة على طريق دمشق وقصفت أطرافها.</p>
 </section>
 
+
+<section id="golan-map">
+  <h2><span class="kicker">للتوضيح</span>خريطة الجولان التفاعلية</h2>
+  <p>خريطة تخطيطية صغيرة لجبهة الجولان في أكتوبر ١٩٧٣، وليست صورة جوية ولا خريطة عسكرية. الشمال في الأعلى، والجليل غربًا، وهضبة الجولان في الوسط، ودمشق شرقًا. اضغط على أي نقطة مرقّمة لتقرأ ما جرى فيها ومصدره.</p>
+  <figure class="map">
+    <svg viewBox="0 0 400 520" role="img" aria-label="خريطة تخطيطية لجبهة الجولان في أكتوبر ١٩٧٣: هجوم سوري، ثم هجوم إسرائيلي مضاد حتى أطراف دمشق">
+      <defs>
+        <marker id="garwA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="#2f6d6a"></path>
+        </marker>
+        <marker id="garwI" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="#8a3f2b"></path>
+        </marker>
+      </defs>
+      <rect x="0" y="0" width="400" height="520" fill="#eee2ca"></rect>
+      <rect x="0" y="0" width="112" height="520" fill="#e2e8d2"></rect>
+      <ellipse cx="78" cy="452" rx="36" ry="26" fill="#cddfe1"></ellipse>
+      <text x="78" y="496" text-anchor="middle" font-size="11" fill="#2b5a58">بحيرة طبريا</text>
+      <text x="52" y="60" text-anchor="middle" font-size="12" fill="#8b8574">الجليل</text>
+      <text x="162" y="486" text-anchor="middle" font-size="14" fill="#8b8574">الجولان</text>
+      <text x="338" y="464" text-anchor="middle" font-size="11" fill="#8b8574">سوريا</text>
+      <path d="M246,44 C238,110 242,170 234,240 C228,310 216,380 206,470" fill="none" stroke="#7a4b9c" stroke-width="2" stroke-dasharray="6 5" opacity=".85"></path>
+      <polygon points="186,104 230,104 208,54" fill="#cfd3c0" stroke="#b9bda6" stroke-width="1"></polygon>
+      <path d="M160,158 L212,150" stroke="#b9bda6" stroke-width="7" stroke-linecap="round"></path>
+      <line x1="345" y1="150" x2="230" y2="136" stroke="#2f6d6a" stroke-width="4" marker-end="url(#garwA)"></line>
+      <line x1="352" y1="246" x2="200" y2="262" stroke="#2f6d6a" stroke-width="4" marker-end="url(#garwA)"></line>
+      <text x="306" y="196" text-anchor="middle" font-size="10.5" fill="#2f6d6a" paint-order="stroke" stroke="#eee2ca" stroke-width="3" stroke-linejoin="round">هجوم سوري</text>
+      <line x1="176" y1="284" x2="326" y2="356" stroke="#8a3f2b" stroke-width="4.5" marker-end="url(#garwI)"></line>
+      <text x="238" y="352" text-anchor="middle" font-size="10.5" fill="#8a3f2b" paint-order="stroke" stroke="#eee2ca" stroke-width="3" stroke-linejoin="round">هجوم مضاد</text>
+      <line x1="332" y1="360" x2="386" y2="384" stroke="#8b8574" stroke-width="2.5" stroke-dasharray="3 4"></line>
+      <g class="mk-g">
+        <g class="mk on" data-i="1" tabindex="0" role="button" aria-pressed="true" aria-label="جبل الشيخ">
+          <circle class="mkhit" cx="208" cy="80" r="17"></circle>
+          <circle class="mkdot" cx="208" cy="80" r="11"></circle>
+          <text class="mknum" x="208" y="84" text-anchor="middle">١</text>
+          <text class="mklab" x="196" y="120" text-anchor="middle">جبل الشيخ</text>
+        </g>
+        <g class="mk" data-i="2" tabindex="0" role="button" aria-pressed="false" aria-label="وادي الدموع">
+          <circle class="mkhit" cx="186" cy="152" r="17"></circle>
+          <circle class="mkdot" cx="186" cy="152" r="11"></circle>
+          <text class="mknum" x="186" y="156" text-anchor="middle">٢</text>
+          <text class="mklab" x="186" y="190" text-anchor="middle">وادي الدموع</text>
+        </g>
+        <g class="mk" data-i="3" tabindex="0" role="button" aria-pressed="false" aria-label="القنيطرة">
+          <circle class="mkhit" cx="152" cy="258" r="17"></circle>
+          <circle class="mkdot" cx="152" cy="258" r="11"></circle>
+          <text class="mknum" x="152" y="262" text-anchor="middle">٣</text>
+          <text class="mklab" x="152" y="236" text-anchor="middle">القنيطرة</text>
+        </g>
+        <g class="mk" data-i="4" tabindex="0" role="button" aria-pressed="false" aria-label="الخط البنفسجي">
+          <circle class="mkhit" cx="216" cy="430" r="17"></circle>
+          <circle class="mkdot" cx="216" cy="430" r="11"></circle>
+          <text class="mknum" x="216" y="434" text-anchor="middle">٤</text>
+          <text class="mklab" x="164" y="438" text-anchor="middle">الخط البنفسجي</text>
+        </g>
+        <g class="mk" data-i="5" tabindex="0" role="button" aria-pressed="false" aria-label="طريق دمشق">
+          <circle class="mkhit" cx="352" cy="372" r="17"></circle>
+          <circle class="mkdot" cx="352" cy="372" r="11"></circle>
+          <text class="mknum" x="352" y="376" text-anchor="middle">٥</text>
+          <text class="mklab" x="352" y="404" text-anchor="middle">طريق دمشق</text>
+        </g>
+      </g>
+    </svg>
+    <figcaption>خريطة تخطيطية، وليست بمقياس رسم. المواقع تقريبية، ومبنية على المصادر المذكورة تحت كل نقطة.</figcaption>
+  </figure>
+  <div class="mapinfo" aria-live="polite">
+    <div class="mi-item" data-i="1">
+      <h3>جبل الشيخ</h3>
+      <p class="mi-sub">أقصى شمال الجولان</p>
+      <p>سقط موقع الجبل الإسرائيلي في ٦ أكتوبر، وفشلت محاولة استعادته في اليوم التالي، ثم استُعيدت القمة ليلة ٢١–٢٢ أكتوبر، في آخر ليلة قتال في الشمال.</p>
+      <p class="mi-src">المصدر: <a href="https://en.wikipedia.org/wiki/Third_Battle_of_Mount_Hermon">Wikipedia: Third Battle of Mount Hermon</a></p>
+    </div>
+    <div class="mi-item" data-i="2" hidden>
+      <h3>وادي الدموع</h3>
+      <p class="mi-sub">٦–٩ أكتوبر</p>
+      <p>في وادٍ بين تلّة وحافة في شمال الجولان، صدّ اللواء السابع المدرع الإسرائيلي تقدمًا سوريًا أكبر منه عدة مرات، وبقيت المعركة معروفة بهذا الاسم.</p>
+      <p class="mi-src">المصدر: <a href="https://www.warsofisrael.com/en/battles/battle-of-the-valley-of-tears-1973/">Wars of Israel: the Valley of Tears</a> و<a href="https://en.wikipedia.org/wiki/Valley_of_Tears">Wikipedia: Valley of Tears</a></p>
+    </div>
+    <div class="mi-item" data-i="3" hidden>
+      <h3>القنيطرة</h3>
+      <p class="mi-sub">عاصمة الجولان</p>
+      <p>كانت بيد إسرائيل منذ ١٠ يونيو ١٩٦٧. سقطت بيد القوات السورية في الأيام الأولى من قتال أكتوبر، واستعادتها إسرائيل في الهجوم المضاد، وتضررت بشدة.</p>
+      <p class="mi-src">المصدر: <a href="https://en.wikipedia.org/wiki/Quneitra">Wikipedia: Quneitra</a> و<a href="https://en.wikipedia.org/wiki/Quneitra_Governorate">Wikipedia: Quneitra Governorate</a></p>
+    </div>
+    <div class="mi-item" data-i="4" hidden>
+      <h3>الخط البنفسجي</h3>
+      <p class="mi-sub">خط وقف إطلاق النار بعد حزيران ١٩٦٧</p>
+      <p>هو الخط الذي وقف عنده القتال في يونيو ١٩٦٧، وظل قائمًا حتى أكتوبر ١٩٧٣. عبرته القوات السورية غربًا في الأيام الأولى، وبعد ثلاثة أيام دفعتها إسرائيل إليه، ثم بدأ الهجوم المضاد داخل سوريا.</p>
+      <p class="mi-src">المصدر: <a href="https://en.wikipedia.org/wiki/Syrian_Front_(Yom_Kippur_War)">Wikipedia: the Syrian front in the Yom Kippur War</a></p>
+    </div>
+    <div class="mi-item" data-i="5" hidden>
+      <h3>طريق دمشق</h3>
+      <p class="mi-sub">الهجوم المضاد</p>
+      <p>بعد استعادة المواقع، تقدمت القوات الإسرائيلية شرقًا وقصفت أطراف دمشق، ثم توقف التقدم.</p>
+      <p class="mi-src">المصدر: <a href="https://en.wikipedia.org/wiki/1973_October_War">Wikipedia: 1973 October War</a></p>
+    </div>
+  </div>
+  <ul class="mapchips">
+    <li><button type="button" data-i="1" class="on">١ جبل الشيخ</button></li>
+    <li><button type="button" data-i="2">٢ وادي الدموع</button></li>
+    <li><button type="button" data-i="3">٣ القنيطرة</button></li>
+    <li><button type="button" data-i="4">٤ الخط البنفسجي</button></li>
+    <li><button type="button" data-i="5">٥ طريق دمشق</button></li>
+  </ul>
+  <ul class="legend">
+    <li><span class="sw teal"></span>الأسهم الخضراء: هجوم القوات السورية من الشرق إلى الغرب في ٦ أكتوبر.</li>
+    <li><span class="sw clay"></span>السهم الأحمر: الهجوم الإسرائيلي المضاد شرقًا حتى أطراف دمشق.</li>
+    <li><span class="sw dash"></span>الخط المتقطع البنفسجي: خط وقف إطلاق النار بعد حزيران ١٩٦٧، وهو الخط الذي كان قائمًا صباح ٦ أكتوبر.</li>
+  </ul>
+  <div class="note">
+    <strong>ما في الخريطة وما ليس فيها</strong>
+    <p>الخريطة تعرض اتجاهات القتال والمواقع، ولا تعرض أرقام القوات ولا الخسائر: تقديرات الجبهة السورية تختلف بين المصادر اختلافًا كبيرًا، وتفاصيلها في قسم «الجولان» وفي المصادر أسفل كل نقطة. والمسافات ليست حقيقية.</p>
+  </div>
+</section>
 <section id="turning">
   <h2><span class="kicker">الأسبوع الثاني</span>الثغرة ووقف إطلاق النار</h2>
   <ol class="timeline">
@@ -1285,6 +1420,32 @@
 <script>
 (function(){
   var sec = document.getElementById('map');
+  if(!sec || !sec.querySelectorAll) return;
+  var mks = [].slice.call(sec.querySelectorAll('.mk'));
+  var chips = [].slice.call(sec.querySelectorAll('.mapchips button'));
+  var items = [].slice.call(sec.querySelectorAll('.mi-item'));
+  function select(i){
+    items.forEach(function(it){ it.hidden = it.getAttribute('data-i') !== i; });
+    mks.forEach(function(m){
+      var on = m.getAttribute('data-i') === i;
+      m.classList.toggle('on', on);
+      m.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    chips.forEach(function(c){ c.classList.toggle('on', c.getAttribute('data-i') === i); });
+  }
+  function bind(el){
+    el.addEventListener('click', function(){ select(el.getAttribute('data-i')); });
+    el.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); select(el.getAttribute('data-i')); }
+    });
+  }
+  mks.forEach(bind); chips.forEach(bind);
+})();
+</script>
+
+<script>
+(function(){
+  var sec = document.getElementById('golan-map');
   if(!sec || !sec.querySelectorAll) return;
   var mks = [].slice.call(sec.querySelectorAll('.mk'));
   var chips = [].slice.call(sec.querySelectorAll('.mapchips button'));
