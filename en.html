@@ -370,6 +370,62 @@
   }
 
 </style>
+<style>
+  /* ── zero-hour: the crossing hour by hour ───────────────────────── */
+  .zh{margin:1.2rem 0 .8rem; background:var(--card); border:1px solid var(--hair);
+      border-radius:14px; padding:1rem 1rem 1.05rem}
+  .zh-stage{display:block}
+  .zh-scene{margin-bottom:.95rem}
+  @media (min-width:760px){
+    .zh-panel{display:grid; grid-template-columns:minmax(0,.42fr) minmax(0,.58fr); gap:.2rem 1.2rem; align-items:start}
+    .zh-panel .zh-clock{grid-column:1; grid-row:1}
+    .zh-panel .zh-kicker{grid-column:1; grid-row:2}
+    .zh-panel .zh-title{grid-column:1; grid-row:3}
+    .zh-panel .zh-body{grid-column:2; grid-row:1 / span 3; min-height:0}
+    .zh-panel .zh-rail{grid-column:1 / -1; grid-row:4; margin-top:1rem}
+    .zh-panel .zh-scale{grid-column:1 / -1; grid-row:5}
+    .zh-panel .zh-ctl{grid-column:1 / -1; grid-row:6}
+  }
+  .zh-scene{background:linear-gradient(180deg,#f3eee2,#e9e1d1); border:1px solid var(--hair);
+            border-radius:12px; overflow:hidden; display:flex; align-items:center; justify-content:center}
+  .zh-scene svg{display:block; width:100%; height:auto}
+  .zh-scene g[data-g]{opacity:0; transition:opacity .5s ease}
+  .zh-scene svg[data-show~="air"] .g-air,
+  .zh-scene svg[data-show~="shells"] .g-shells,
+  .zh-scene svg[data-show~="boats"] .g-boats,
+  .zh-scene svg[data-show~="jet"] .g-jet,
+  .zh-scene svg[data-show~="gap"] .g-gap,
+  .zh-scene svg[data-show~="flag"] .g-flag,
+  .zh-scene svg[data-show~="ferry"] .g-ferry,
+  .zh-scene svg[data-show~="bridge"] .g-bridge,
+  .zh-scene svg[data-show~="tanks"] .g-tanks,
+  .zh-scene svg[data-show~="night"] .g-night{opacity:1}
+  @media (prefers-reduced-motion:reduce){ .zh-scene g[data-g]{transition:none} }
+
+  .zh-clock{margin:0 0 .15rem; font-size:1.95rem; font-weight:700; color:var(--teal); line-height:1.1}
+  .zh-clock small{display:block; font-size:.76rem; font-weight:700; color:var(--gold);
+                  letter-spacing:.06em; margin-bottom:.2rem}
+  .zh-kicker{margin:.55rem 0 .1rem; font-size:.78rem; font-weight:700; color:var(--ink2); letter-spacing:.02em}
+  .zh-title{margin:.05rem 0 .35rem; font-size:1.14rem; line-height:1.45}
+  .zh-body{margin:0; color:var(--ink2); font-size:.98rem; line-height:1.9; min-height:5.4em}
+  .zh-rail{position:relative; margin:.85rem 0 0}
+  .zh-rail input{width:100%; margin:0; accent-color:var(--teal); height:1.6rem; cursor:pointer}
+  .zh-scale{margin:.1rem 0 0; font-size:.76rem; color:var(--ink2)}
+  .zh-ctl{display:flex; gap:.45rem; margin-top:.75rem; flex-wrap:wrap}
+  .zh-ctl button{font:inherit; font-size:.86rem; font-weight:600; padding:.42rem .95rem;
+                 border-radius:999px; border:1px solid var(--hair); background:#fffdf8;
+                 color:var(--ink); cursor:pointer; line-height:1.5}
+  .zh-ctl button:hover{border-color:var(--teal); color:var(--teal)}
+  .zh-ctl .zh-play{background:var(--teal); border-color:var(--teal); color:#fff}
+  .zh-ctl .zh-play:hover{background:#184c46; color:#fff}
+  .zh-on .zh-list{display:none}
+  .zh-list{margin:1.1rem 0 0; padding:0; list-style:none; border-top:1px solid var(--hair)}
+  .zh-list li{padding:.7rem 0; border-bottom:1px solid var(--hair)}
+  .zh-list .t{display:inline-block; min-width:6.4rem; font-weight:700; color:var(--gold); font-size:.9rem}
+  .zh-list b{font-size:.98rem}
+  .zh-list .b{display:block; color:var(--ink2); font-size:.94rem; margin-top:.2rem}
+  .zh-note{margin-top:.9rem; font-size:.86rem; color:var(--ink2); line-height:1.8}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -401,6 +457,7 @@
     <li><a href="#before">Before the war</a></li>
     <li><a href="#barlev">Bar-Lev Line</a></li>
     <li><a href="#crossing">The crossing</a></li>
+      <li><a href="#zero-hour">Hour by hour</a></li>
     <li><a href="#golan">The Golan</a></li>
       <li><a href="#golan-map">Golan map</a></li>
     <li><a href="#turning">The turning point</a></li>
@@ -451,7 +508,172 @@
     <li>6:30 pm: about 30,000 soldiers of five infantry divisions are on the east bank.</li>
     <li>Morning of 7 October: five divisions with their full equipment and about 1,000 tanks are east of the canal, and the Bar-Lev Line has fallen.</li>
   </ol>
+  <p>The hour-by-hour account, from 2 pm to midnight, is in <a href="#zero-hour">Hour by hour</a>.</p>
 </section>
+
+<section id="zero-hour" data-digits="en">
+  <h2><span class="kicker">Hour by hour</span>6 October: from 2 pm to midnight</h2>
+  <p>The first day in one place: twelve stops from the morning of 6 October to midnight, Cairo time. Move the slider or play it through, and watch the canal open: the aircraft, then 53 minutes of shelling, then the waves in their boats, then the engineers cutting the sand wall with water, and finally the bridges and the tanks.</p>
+
+  <div class="zh">
+    <div class="zh-stage">
+      <div class="zh-scene"><svg viewBox="0 0 420 210" role="img" aria-label="Diagram of a Suez Canal cross-section: the Egyptian west bank on the left, the water in the middle, the sand wall on the east bank in Sinai" data-show="air">
+  <defs>
+    <linearGradient id="zhwater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfe3dd"/><stop offset="1" stop-color="#b3d2c9"/>
+    </linearGradient>
+  </defs>
+  <!-- ground -->
+  <rect x="0" y="116" width="110" height="64" fill="#ddd2ba"/>
+  <rect x="300" y="116" width="120" height="64" fill="#ddd2ba"/>
+  <rect x="110" y="116" width="190" height="64" fill="url(#zhwater)"/>
+  <path d="M110 128 q24 -5 48 0 t48 0 t48 0 t48 0" fill="none" stroke="#a7c8be" stroke-width="1.4"/>
+  <!-- sand rampart on the east bank -->
+  <polygon points="300,116 322,62 396,62 420,116 420,170 300,170" fill="#cfc0a0" stroke="#b6a583" stroke-width="1.2"/>
+  <!-- gap cut by the water cannon -->
+  <g data-g="gap" class="g-gap">
+    <polygon points="300,116 312,62 332,62 344,116" fill="#f3eee2"/>
+    <path d="M300 116 L312 62" stroke="#a3936f" stroke-width="1.2"/>
+    <path d="M344 116 L332 62" stroke="#a3936f" stroke-width="1.2"/>
+  </g>
+  <!-- water cannon jet -->
+  <g data-g="jet" class="g-jet">
+    <path d="M262 128 Q292 122 312 104" fill="none" stroke="#2f7f74" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="292" cy="118" r="3" fill="#7fb6ab"/>
+    <circle cx="304" cy="110" r="2.4" fill="#7fb6ab"/>
+    <circle cx="280" cy="123" r="2.2" fill="#7fb6ab"/>
+  </g>
+  <!-- assault boats -->
+  <g data-g="boats" class="g-boats">
+    <ellipse cx="150" cy="126" rx="15" ry="5" fill="#5c6157"/>
+    <ellipse cx="186" cy="136" rx="15" ry="5" fill="#5c6157"/>
+    <ellipse cx="222" cy="124" rx="15" ry="5" fill="#5c6157"/>
+    <circle cx="150" cy="120" r="2.6" fill="#8a3f2b"/>
+    <circle cx="186" cy="130" r="2.6" fill="#8a3f2b"/>
+    <circle cx="222" cy="118" r="2.6" fill="#8a3f2b"/>
+  </g>
+  <!-- ferry -->
+  <g data-g="ferry" class="g-ferry">
+    <rect x="238" y="116" width="36" height="7" rx="2" fill="#8a3f2b"/>
+    <rect x="248" y="108" width="16" height="8" rx="1.5" fill="#5c6157"/>
+  </g>
+  <!-- bridge and armour -->
+  <g data-g="bridge" class="g-bridge">
+    <rect x="104" y="106" width="204" height="5" rx="1.5" fill="#7a6a4d"/>
+    <path d="M128 111 L128 170 M196 111 L196 170 M264 111 L264 170 M300 111 L300 170" stroke="#7a6a4d" stroke-width="2"/>
+  </g>
+  <g data-g="tanks" class="g-tanks">
+    <rect x="146" y="97" width="18" height="9" rx="1.5" fill="#1f5d55"/>
+    <path d="M164 101 h9" stroke="#1f5d55" stroke-width="2"/>
+    <rect x="196" y="97" width="18" height="9" rx="1.5" fill="#1f5d55"/>
+    <path d="M214 101 h9" stroke="#1f5d55" stroke-width="2"/>
+  </g>
+  <!-- aircraft -->
+  <g data-g="air" class="g-air">
+    <polygon points="70,26 96,31 70,36 74,31" fill="#1c2320"/>
+    <polygon points="130,18 156,23 130,28 134,23" fill="#1c2320"/>
+    <polygon points="196,30 222,35 196,40 200,35" fill="#1c2320"/>
+  </g>
+  <!-- artillery arcs -->
+  <g data-g="shells" class="g-shells">
+    <path d="M14 34 Q170 6 316 70" fill="none" stroke="#a5762b" stroke-width="1.6" stroke-dasharray="5 6"/>
+    <path d="M14 52 Q160 26 306 82" fill="none" stroke="#a5762b" stroke-width="1.6" stroke-dasharray="5 6"/>
+    <path d="M14 16 Q180 2 326 60" fill="none" stroke="#a5762b" stroke-width="1.6" stroke-dasharray="5 6"/>
+  </g>
+  <!-- flag on the east bank -->
+  <g data-g="flag" class="g-flag">
+    <path d="M400 62 L400 34" stroke="#5c6157" stroke-width="1.6"/>
+    <polygon points="400,34 386,39 400,44" fill="#8a3f2b"/>
+  </g>
+  <!-- night -->
+  <g data-g="night" class="g-night">
+    <rect x="0" y="0" width="420" height="210" fill="#0b2a33" opacity=".13"/>
+    <circle cx="46" cy="30" r="9" fill="#f4d99a" opacity=".9"/>
+  </g>
+  <text x="52" y="190" font-size="11.5" fill="#5f5e52" text-anchor="middle">Egypt</text>
+  <text x="368" y="190" font-size="11.5" fill="#5f5e52" text-anchor="middle">Sinai</text>
+  <text x="205" y="152" font-size="9.5" fill="#4b7a72" text-anchor="middle">Canal</text>
+</svg>
+</div>
+      <div class="zh-panel">
+        <p class="zh-clock"><small>CAIRO TIME</small><b class="zh-time">2:00 pm</b></p>
+        <p class="zh-kicker">The air strike</p>
+        <h3 class="zh-title">More than 200 aircraft</h3>
+        <p class="zh-body" aria-live="polite">More than 200 Egyptian aircraft hit three air bases, Hawk batteries, command posts and radar stations in Sinai, putting Bir Gifgafa and Bir Thamada out of action for 48 hours.</p>
+        <div class="zh-rail">
+          <input type="range" min="0" max="11" step="1" value="2" aria-label="Pick an hour of 6 October">
+        </div>
+        <p class="zh-scale">Twelve stops, from the morning of 6 October to midnight</p>
+        <div class="zh-ctl">
+          <button type="button" class="zh-play" aria-pressed="false">Play</button>
+          <button type="button" class="zh-prev">Back</button>
+          <button type="button" class="zh-next">Next</button>
+        </div>
+      </div>
+    </div>
+
+    <ol class="zh-list">
+      <li data-time="8:00 am" data-kicker="Before zero hour" data-show="">
+        <span class="t">8:00 am</span><b>The junior commanders learn</b>
+        <span class="b">Zero hour was 2 pm. Platoon commanders and the troops were told that same morning, six hours before the start, while Israel expected the attack at 6 pm.</span>
+      </li>
+      <li data-time="1:00 pm" data-kicker="Before zero hour" data-show="">
+        <span class="t">1:00 pm</span><b>The last hour</b>
+        <span class="b">Boats and ferries are in position, the pumps are loaded on the rafts ready to cross with the first wave, and the smoke is ready to cover the five crossing points.</span>
+      </li>
+      <li data-time="2:00 pm" data-kicker="The air strike" data-show="air">
+        <span class="t">2:00 pm</span><b>More than 200 aircraft</b>
+        <span class="b">More than 200 Egyptian aircraft hit three air bases, Hawk batteries, command posts and radar stations in Sinai, putting Bir Gifgafa and Bir Thamada out of action for 48 hours.</span>
+      </li>
+      <li data-time="2:05 pm" data-kicker="The barrage" data-show="air shells">
+        <span class="t">2:05 pm</span><b>53 minutes of fire</b>
+        <span class="b">Nearly 2,000 guns open in four barrages; about 10,500 shells fall in the first minute alone. The shelling ran 53 minutes, hitting the first 1.5 kilometres and then up to 3 kilometres east of the canal.</span>
+      </li>
+      <li data-time="2:20 pm" data-kicker="The crossing" data-show="shells boats">
+        <span class="t">2:20 pm</span><b>The first wave</b>
+        <span class="b">4,000 men cross in about 2,500 rubber and wooden boats at five crossing points, cutting the wire and the minefields, while the engineers begin moving the pumps to the east bank.</span>
+      </li>
+      <li data-time="2:40 pm" data-kicker="The crossing" data-show="shells boats">
+        <span class="t">2:40 pm</span><b>Through the Bitter Lakes</b>
+        <span class="b">The 130th Amphibious Brigade crosses at the Bitter Lakes, where there is no sand wall and no defences: 100 amphibious carriers and 20 PT-76 tanks reach the east bank without loss.</span>
+      </li>
+      <li data-time="3:00 pm" data-kicker="The engineers" data-show="boats jet gap">
+        <span class="t">3:00 pm</span><b>Water against sand</b>
+        <span class="b">The pumps reach the east bank and the cutting begins: each gap is 7 metres wide and takes about 1,500 cubic metres of sand out of a wall close to 20 metres high, sloped at 45 to 65 degrees.</span>
+      </li>
+      <li data-time="4:00 pm" data-kicker="The engineers" data-show="jet gap">
+        <span class="t">4:00 pm</span><b>Two hours a gap</b>
+        <span class="b">Five British pumps clear a gap in three hours; three British and two German pumps do it in two. The old way needed 60 men, a bulldozer, 300 kg of explosives and five to six hours for one gap.</span>
+      </li>
+      <li data-time="5:30 pm" data-kicker="The crossing" data-show="gap flag">
+        <span class="t">5:30 pm</span><b>The last infantry wave</b>
+        <span class="b">32,000 men crossed in twelve waves at five points between 2:05 and 5:30. The forts are being surrounded one after another, and the flags go up east of the canal.</span>
+      </li>
+      <li data-time="7:00 pm" data-kicker="The bridges" data-show="gap flag ferry">
+        <span class="t">7:00 pm</span><b>Ferries before bridges</b>
+        <span class="b">Once the gaps are open come the ferries, and the heavy bridges two hours behind them: ten heavy bridges, five light, ten pontoon bridges and 35 ferries, all built under artillery fire.</span>
+      </li>
+      <li data-time="8:30 pm" data-kicker="The bridges" data-show="gap flag bridge tanks">
+        <span class="t">8:30 pm</span><b>The first tank across</b>
+        <span class="b">The first Egyptian tanks cross to the east bank over the bridges and the armour starts to follow the infantry, while Israeli aircraft try to hit the bridges and only knock out sections that are repaired on the spot.</span>
+      </li>
+      <li data-time="11:00 pm" data-kicker="Night" data-show="gap flag bridge tanks night">
+        <span class="t">11:00 pm</span><b>The bridgehead holds</b>
+        <span class="b">Five infantry divisions are on the east bank: about 30,000 men by the evening and around 1,000 tanks by the morning of 7 October. The Bar-Lev Line has fallen and the canal is in Egyptian hands.</span>
+      </li>
+    </ol>
+
+    <p class="zh-note">Times are Cairo time, taken from the Wikipedia articles on <a href="https://en.wikipedia.org/wiki/Operation_Badr_(1973)">Operation Badr</a> and the <a href="https://en.wikipedia.org/wiki/Yom_Kippur_War">Yom Kippur War</a>. Some hours are approximate because the sources differ by minutes, and the gun and aircraft figures are given as those sources state them, not as one final number.</p>
+  </div>
+
+  <div class="numband">
+    <div class="nb"><b class="cnt" data-to="70">70</b><span>gaps cut in the sand wall, each 7 metres wide</span></div>
+    <div class="nb"><b class="cnt" data-to="1500">1,500</b><span>cubic metres of sand in every gap</span></div>
+    <div class="nb"><b class="cnt" data-to="450">450</b><span>water pumps Egypt bought for the crossing</span></div>
+    <div class="nb"><b class="cnt" data-to="2">2</b><span>hours to cut one gap, at the fastest</span></div>
+  </div>
+</section>
+
 
 <section id="golan">
   <h2><span class="kicker">The second front</span>The Golan, the same day</h2>
@@ -1532,6 +1754,7 @@
   <ul class="sources">
     <li><a href="https://www.britannica.com/event/Yom-Kippur-War">Encyclopaedia Britannica: Yom Kippur War</a></li>
     <li><a href="https://en.wikipedia.org/wiki/Yom_Kippur_War">Wikipedia (English): Yom Kippur War</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Operation_Badr_(1973)">Wikipedia (English): Operation Badr (1973)</a></li>
     <li><a href="https://ar.wikipedia.org/wiki/حرب_أكتوبر">ويكيبيديا العربية: حرب أكتوبر</a></li>
     <li><a href="https://en.wikipedia.org/wiki/Taba,_Egypt">Wikipedia (English): Taba, Egypt</a></li>
     <li><a href="https://sis.gov.eg/ar/مصر/اعياد-ومناسبات/ذكرى-عودة-طابا-للسيادة-المصرية/">Egypt State Information Service: the return of Taba to Egyptian sovereignty</a></li>
@@ -1781,6 +2004,78 @@
   setTimeout(function(){
     if (!fired) targets.forEach(function(el){ el.classList.add('in'); });
   }, 1800);
+})();
+</script>
+<script>
+(function(){
+  var sec = document.getElementById('zero-hour');
+  if(!sec) return;
+  var items = [].slice.call(sec.querySelectorAll('.zh-list li'));
+  var svg = sec.querySelector('.zh-scene svg');
+  var timeEl = sec.querySelector('.zh-time');
+  var kickEl = sec.querySelector('.zh-kicker');
+  var titleEl = sec.querySelector('.zh-title');
+  var bodyEl = sec.querySelector('.zh-body');
+  var rail = sec.querySelector('.zh-rail input');
+  var playBtn = sec.querySelector('.zh-play');
+  var prevBtn = sec.querySelector('.zh-prev');
+  var nextBtn = sec.querySelector('.zh-next');
+  if(!items.length || !rail || !timeEl) return;
+
+  var isAr = (document.documentElement.getAttribute('lang') || '').indexOf('ar') === 0;
+  var L = isAr ? {play:'شغّل العرض', pause:'وقّف العرض'} : {play:'Play', pause:'Pause'};
+  var i = 2, timer = null;
+
+  function text(li, sel){ var el = li.querySelector(sel); return el ? el.textContent : ''; }
+
+  function set(n, quiet){
+    i = Math.max(0, Math.min(items.length - 1, n));
+    var li = items[i];
+    timeEl.textContent = li.getAttribute('data-time') || text(li, '.t');
+    kickEl.textContent = li.getAttribute('data-kicker') || '';
+    titleEl.textContent = text(li, 'b');
+    bodyEl.textContent = text(li, '.b');
+    if(svg) svg.setAttribute('data-show', li.getAttribute('data-show') || '');
+    rail.value = String(i);
+    rail.setAttribute('aria-valuetext', timeEl.textContent);
+    if(prevBtn) prevBtn.disabled = i === 0;
+    if(nextBtn) nextBtn.disabled = i === items.length - 1;
+    if(!quiet && i === items.length - 1) stop();
+  }
+
+  function stop(){
+    if(timer){ clearInterval(timer); timer = null; }
+    if(playBtn){ playBtn.setAttribute('aria-pressed','false'); playBtn.textContent = L.play; }
+  }
+  function start(){
+    if(timer) { stop(); return; }
+    if(i >= items.length - 1) set(0, true);
+    playBtn.setAttribute('aria-pressed','true');
+    playBtn.textContent = L.pause;
+    timer = setInterval(function(){
+      if(i >= items.length - 1){ stop(); return; }
+      set(i + 1);
+    }, 2800);
+  }
+
+  rail.addEventListener('input', function(){ stop(); set(parseInt(rail.value, 10) || 0, true); });
+  if(playBtn) playBtn.addEventListener('click', start);
+  if(prevBtn) prevBtn.addEventListener('click', function(){ stop(); set(i - 1); });
+  if(nextBtn) nextBtn.addEventListener('click', function(){ stop(); set(i + 1); });
+  sec.addEventListener('keydown', function(e){
+    if(e.target === rail) return;
+    if(e.key === 'ArrowLeft' || e.key === 'ArrowRight'){
+      e.preventDefault();
+      stop();
+      var dir = (e.key === 'ArrowRight') ? 1 : -1;
+      if(isAr) dir = -dir;
+      set(i + dir);
+    }
+  });
+
+  sec.classList.add('zh-on');
+  var q = (location.search.match(/[?&]zh=(\d+)/) || [])[1];
+  set(q ? parseInt(q, 10) : 2, true);
 })();
 </script>
 </body>

@@ -391,6 +391,62 @@
   }
 
 </style>
+<style>
+  /* ── zero-hour: the crossing hour by hour ───────────────────────── */
+  .zh{margin:1.2rem 0 .8rem; background:var(--card); border:1px solid var(--hair);
+      border-radius:14px; padding:1rem 1rem 1.05rem}
+  .zh-stage{display:block}
+  .zh-scene{margin-bottom:.95rem}
+  @media (min-width:760px){
+    .zh-panel{display:grid; grid-template-columns:minmax(0,.42fr) minmax(0,.58fr); gap:.2rem 1.2rem; align-items:start}
+    .zh-panel .zh-clock{grid-column:1; grid-row:1}
+    .zh-panel .zh-kicker{grid-column:1; grid-row:2}
+    .zh-panel .zh-title{grid-column:1; grid-row:3}
+    .zh-panel .zh-body{grid-column:2; grid-row:1 / span 3; min-height:0}
+    .zh-panel .zh-rail{grid-column:1 / -1; grid-row:4; margin-top:1rem}
+    .zh-panel .zh-scale{grid-column:1 / -1; grid-row:5}
+    .zh-panel .zh-ctl{grid-column:1 / -1; grid-row:6}
+  }
+  .zh-scene{background:linear-gradient(180deg,#f3eee2,#e9e1d1); border:1px solid var(--hair);
+            border-radius:12px; overflow:hidden; display:flex; align-items:center; justify-content:center}
+  .zh-scene svg{display:block; width:100%; height:auto}
+  .zh-scene g[data-g]{opacity:0; transition:opacity .5s ease}
+  .zh-scene svg[data-show~="air"] .g-air,
+  .zh-scene svg[data-show~="shells"] .g-shells,
+  .zh-scene svg[data-show~="boats"] .g-boats,
+  .zh-scene svg[data-show~="jet"] .g-jet,
+  .zh-scene svg[data-show~="gap"] .g-gap,
+  .zh-scene svg[data-show~="flag"] .g-flag,
+  .zh-scene svg[data-show~="ferry"] .g-ferry,
+  .zh-scene svg[data-show~="bridge"] .g-bridge,
+  .zh-scene svg[data-show~="tanks"] .g-tanks,
+  .zh-scene svg[data-show~="night"] .g-night{opacity:1}
+  @media (prefers-reduced-motion:reduce){ .zh-scene g[data-g]{transition:none} }
+
+  .zh-clock{margin:0 0 .15rem; font-size:1.95rem; font-weight:700; color:var(--teal); line-height:1.1}
+  .zh-clock small{display:block; font-size:.76rem; font-weight:700; color:var(--gold);
+                  letter-spacing:.06em; margin-bottom:.2rem}
+  .zh-kicker{margin:.55rem 0 .1rem; font-size:.78rem; font-weight:700; color:var(--ink2); letter-spacing:.02em}
+  .zh-title{margin:.05rem 0 .35rem; font-size:1.14rem; line-height:1.45}
+  .zh-body{margin:0; color:var(--ink2); font-size:.98rem; line-height:1.9; min-height:5.4em}
+  .zh-rail{position:relative; margin:.85rem 0 0}
+  .zh-rail input{width:100%; margin:0; accent-color:var(--teal); height:1.6rem; cursor:pointer}
+  .zh-scale{margin:.1rem 0 0; font-size:.76rem; color:var(--ink2)}
+  .zh-ctl{display:flex; gap:.45rem; margin-top:.75rem; flex-wrap:wrap}
+  .zh-ctl button{font:inherit; font-size:.86rem; font-weight:600; padding:.42rem .95rem;
+                 border-radius:999px; border:1px solid var(--hair); background:#fffdf8;
+                 color:var(--ink); cursor:pointer; line-height:1.5}
+  .zh-ctl button:hover{border-color:var(--teal); color:var(--teal)}
+  .zh-ctl .zh-play{background:var(--teal); border-color:var(--teal); color:#fff}
+  .zh-ctl .zh-play:hover{background:#184c46; color:#fff}
+  .zh-on .zh-list{display:none}
+  .zh-list{margin:1.1rem 0 0; padding:0; list-style:none; border-top:1px solid var(--hair)}
+  .zh-list li{padding:.7rem 0; border-bottom:1px solid var(--hair)}
+  .zh-list .t{display:inline-block; min-width:6.4rem; font-weight:700; color:var(--gold); font-size:.9rem}
+  .zh-list b{font-size:.98rem}
+  .zh-list .b{display:block; color:var(--ink2); font-size:.94rem; margin-top:.2rem}
+  .zh-note{margin-top:.9rem; font-size:.86rem; color:var(--ink2); line-height:1.8}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -435,6 +491,7 @@
     <li><a href="#before">قبل الحرب</a></li>
     <li><a href="#barlev">خط بارليف</a></li>
     <li><a href="#crossing">العبور</a></li>
+      <li><a href="#zero-hour">ساعة العبور</a></li>
     <li><a href="#golan">الجولان</a></li>
       <li><a href="#golan-map">خريطة الجولان</a></li>
     <li><a href="#turning">الثغرة</a></li>
@@ -485,7 +542,172 @@
     <li>الساعة ٦:٣٠ مساءً: نحو ٣٠ ألف جندي من خمس فرق مشاة على الضفة الشرقية.</li>
     <li>صباح ٧ أكتوبر: خمس فرق بكامل أسلحتها ونحو ألف دبابة شرق القناة، وسقط خط بارليف.</li>
   </ol>
+  <p>التفصيل ساعة بساعة، من ٢ الظهر إلى منتصف الليل، في <a href="#zero-hour">ساعة العبور</a>.</p>
 </section>
+
+<section id="zero-hour" data-digits="ar">
+  <h2><span class="kicker">ساعة بساعة</span>٦ أكتوبر: من ٢ الظهر إلى منتصف الليل</h2>
+  <p>اليوم الأول كله في مكان واحد: اثنتا عشرة محطة من صباح ٦ أكتوبر إلى منتصف ليله، بتوقيت القاهرة. حرّك الشريط أو شغّل العرض، وشاهد القناة وهي تنفتح: الطائرات، ثم ٥٣ دقيقة قصف، ثم الموجات في القوارب، ثم المهندسون وهم ينحتون الساتر بالمياه، وأخيرًا الكباري والدبابات.</p>
+
+  <div class="zh">
+    <div class="zh-stage">
+      <div class="zh-scene"><svg viewBox="0 0 420 210" role="img" aria-label="رسم تخطيطي لمقطع في قناة السويس: الضفة الغربية لمصر على اليسار، والمياه في الوسط، والساتر الترابي على الضفة الشرقية في سيناء" data-show="air">
+  <defs>
+    <linearGradient id="zhwater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfe3dd"/><stop offset="1" stop-color="#b3d2c9"/>
+    </linearGradient>
+  </defs>
+  <!-- ground -->
+  <rect x="0" y="116" width="110" height="64" fill="#ddd2ba"/>
+  <rect x="300" y="116" width="120" height="64" fill="#ddd2ba"/>
+  <rect x="110" y="116" width="190" height="64" fill="url(#zhwater)"/>
+  <path d="M110 128 q24 -5 48 0 t48 0 t48 0 t48 0" fill="none" stroke="#a7c8be" stroke-width="1.4"/>
+  <!-- sand rampart on the east bank -->
+  <polygon points="300,116 322,62 396,62 420,116 420,170 300,170" fill="#cfc0a0" stroke="#b6a583" stroke-width="1.2"/>
+  <!-- gap cut by the water cannon -->
+  <g data-g="gap" class="g-gap">
+    <polygon points="300,116 312,62 332,62 344,116" fill="#f3eee2"/>
+    <path d="M300 116 L312 62" stroke="#a3936f" stroke-width="1.2"/>
+    <path d="M344 116 L332 62" stroke="#a3936f" stroke-width="1.2"/>
+  </g>
+  <!-- water cannon jet -->
+  <g data-g="jet" class="g-jet">
+    <path d="M262 128 Q292 122 312 104" fill="none" stroke="#2f7f74" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="292" cy="118" r="3" fill="#7fb6ab"/>
+    <circle cx="304" cy="110" r="2.4" fill="#7fb6ab"/>
+    <circle cx="280" cy="123" r="2.2" fill="#7fb6ab"/>
+  </g>
+  <!-- assault boats -->
+  <g data-g="boats" class="g-boats">
+    <ellipse cx="150" cy="126" rx="15" ry="5" fill="#5c6157"/>
+    <ellipse cx="186" cy="136" rx="15" ry="5" fill="#5c6157"/>
+    <ellipse cx="222" cy="124" rx="15" ry="5" fill="#5c6157"/>
+    <circle cx="150" cy="120" r="2.6" fill="#8a3f2b"/>
+    <circle cx="186" cy="130" r="2.6" fill="#8a3f2b"/>
+    <circle cx="222" cy="118" r="2.6" fill="#8a3f2b"/>
+  </g>
+  <!-- ferry -->
+  <g data-g="ferry" class="g-ferry">
+    <rect x="238" y="116" width="36" height="7" rx="2" fill="#8a3f2b"/>
+    <rect x="248" y="108" width="16" height="8" rx="1.5" fill="#5c6157"/>
+  </g>
+  <!-- bridge and armour -->
+  <g data-g="bridge" class="g-bridge">
+    <rect x="104" y="106" width="204" height="5" rx="1.5" fill="#7a6a4d"/>
+    <path d="M128 111 L128 170 M196 111 L196 170 M264 111 L264 170 M300 111 L300 170" stroke="#7a6a4d" stroke-width="2"/>
+  </g>
+  <g data-g="tanks" class="g-tanks">
+    <rect x="146" y="97" width="18" height="9" rx="1.5" fill="#1f5d55"/>
+    <path d="M164 101 h9" stroke="#1f5d55" stroke-width="2"/>
+    <rect x="196" y="97" width="18" height="9" rx="1.5" fill="#1f5d55"/>
+    <path d="M214 101 h9" stroke="#1f5d55" stroke-width="2"/>
+  </g>
+  <!-- aircraft -->
+  <g data-g="air" class="g-air">
+    <polygon points="70,26 96,31 70,36 74,31" fill="#1c2320"/>
+    <polygon points="130,18 156,23 130,28 134,23" fill="#1c2320"/>
+    <polygon points="196,30 222,35 196,40 200,35" fill="#1c2320"/>
+  </g>
+  <!-- artillery arcs -->
+  <g data-g="shells" class="g-shells">
+    <path d="M14 34 Q170 6 316 70" fill="none" stroke="#a5762b" stroke-width="1.6" stroke-dasharray="5 6"/>
+    <path d="M14 52 Q160 26 306 82" fill="none" stroke="#a5762b" stroke-width="1.6" stroke-dasharray="5 6"/>
+    <path d="M14 16 Q180 2 326 60" fill="none" stroke="#a5762b" stroke-width="1.6" stroke-dasharray="5 6"/>
+  </g>
+  <!-- flag on the east bank -->
+  <g data-g="flag" class="g-flag">
+    <path d="M400 62 L400 34" stroke="#5c6157" stroke-width="1.6"/>
+    <polygon points="400,34 386,39 400,44" fill="#8a3f2b"/>
+  </g>
+  <!-- night -->
+  <g data-g="night" class="g-night">
+    <rect x="0" y="0" width="420" height="210" fill="#0b2a33" opacity=".13"/>
+    <circle cx="46" cy="30" r="9" fill="#f4d99a" opacity=".9"/>
+  </g>
+  <text x="52" y="190" font-size="11.5" fill="#5f5e52" text-anchor="middle">مصر</text>
+  <text x="368" y="190" font-size="11.5" fill="#5f5e52" text-anchor="middle">سيناء</text>
+  <text x="205" y="152" font-size="9.5" fill="#4b7a72" text-anchor="middle">القناة</text>
+</svg>
+</div>
+      <div class="zh-panel">
+        <p class="zh-clock"><small>بتوقيت القاهرة</small><b class="zh-time">٢:٠٠ بعد الظهر</b></p>
+        <p class="zh-kicker">الضربة الجوية</p>
+        <h3 class="zh-title">أكثر من ٢٠٠ طائرة</h3>
+        <p class="zh-body" aria-live="polite">أكثر من ٢٠٠ طائرة مصرية تضرب ثلاث قواعد جوية وبطاريات هوك ومراكز قيادة ومحطات رادار في سيناء، وتُخرج قاعدتي بئر الجفجافة وبئر ثمادة من الخدمة ٤٨ ساعة.</p>
+        <div class="zh-rail">
+          <input type="range" min="0" max="11" step="1" value="2" aria-label="اختر ساعة من ساعات ٦ أكتوبر">
+        </div>
+        <p class="zh-scale">١٢ محطة، من صباح ٦ أكتوبر إلى منتصف ليله</p>
+        <div class="zh-ctl">
+          <button type="button" class="zh-play" aria-pressed="false">شغّل العرض</button>
+          <button type="button" class="zh-prev">اللي قبله</button>
+          <button type="button" class="zh-next">اللي بعده</button>
+        </div>
+      </div>
+    </div>
+
+    <ol class="zh-list">
+      <li data-time="٨:٠٠ صباحًا" data-kicker="قبل الصفر" data-show="">
+        <span class="t">٨:٠٠ صباحًا</span><b>القادة الصغار يعرفون</b>
+        <span class="b">ساعة الصفر كانت ٢ بعد الظهر. قادة السرايا والجنود عرفوا بالهجوم في صباح اليوم نفسه، أي ست ساعات قبل البداية، بينما كانت إسرائيل تتوقع الهجوم عند السادسة مساءً.</span>
+      </li>
+      <li data-time="١:٠٠ بعد الظهر" data-kicker="قبل الصفر" data-show="">
+        <span class="t">١:٠٠ بعد الظهر</span><b>آخر ساعة</b>
+        <span class="b">القوارب والمعديات في مواقعها، والمضخات محمولة على المعديات تستعد للعبور مع الموجة الأولى، والدخان جاهز لتغطية المعابر الخمسة.</span>
+      </li>
+      <li data-time="٢:٠٠ بعد الظهر" data-kicker="الضربة الجوية" data-show="air">
+        <span class="t">٢:٠٠ بعد الظهر</span><b>أكثر من ٢٠٠ طائرة</b>
+        <span class="b">أكثر من ٢٠٠ طائرة مصرية تضرب ثلاث قواعد جوية وبطاريات هوك ومراكز قيادة ومحطات رادار في سيناء، وتُخرج قاعدتي بئر الجفجافة وبئر ثمادة من الخدمة ٤٨ ساعة.</span>
+      </li>
+      <li data-time="٢:٠٥ بعد الظهر" data-kicker="القصف" data-show="air shells">
+        <span class="t">٢:٠٥ بعد الظهر</span><b>٥٣ دقيقة من النار</b>
+        <span class="b">نحو ٢٠٠٠ مدفع تفتح النار في أربع موجات؛ في الدقيقة الأولى وحدها نحو ١٠٥٠٠ قذيفة. القصف استمر ٥٣ دقيقة، وضرب أول ١٫٥ كيلومتر ثم حتى ٣ كيلومترات شرق القناة.</span>
+      </li>
+      <li data-time="٢:٢٠ بعد الظهر" data-kicker="العبور" data-show="shells boats">
+        <span class="t">٢:٢٠ بعد الظهر</span><b>الموجة الأولى</b>
+        <span class="b">٤٠٠٠ مقاتل يعبرون في نحو ٢٥٠٠ قارب مطاطي ومركب خشبي على خمسة معابر، ويقطعون الأسلاك والألغام، والمهندسون يبدأون في نقل المضخات إلى الضفة الشرقية.</span>
+      </li>
+      <li data-time="٢:٤٠ بعد الظهر" data-kicker="العبور" data-show="shells boats">
+        <span class="t">٢:٤٠ بعد الظهر</span><b>من البحيرات المرة</b>
+        <span class="b">اللواء ١٣٠ المدرع البرمائي يعبر في البحيرات المرة، حيث لا ساتر ترابي ولا دفاعات، بمئة ناقلة برمائية وعشرين دبابة PT-76، ويصل الضفة الشرقية بلا خسائر.</span>
+      </li>
+      <li data-time="٣:٠٠ بعد الظهر" data-kicker="الهندسة" data-show="boats jet gap">
+        <span class="t">٣:٠٠ بعد الظهر</span><b>المياه تفتح الطريق</b>
+        <span class="b">المضخات تصل إلى الشرق ويبدأ النحت: كل فتحة عرضها ٧ أمتار، وتحتاج نحو ١٥٠٠ متر مكعب من الرمل، وساتر بارتفاع يقترب من ٢٠ مترًا وبميل من ٤٥ إلى ٦٥ درجة.</span>
+      </li>
+      <li data-time="٤:٠٠ بعد الظهر" data-kicker="الهندسة" data-show="jet gap">
+        <span class="t">٤:٠٠ بعد الظهر</span><b>ساعتان لكل فتحة</b>
+        <span class="b">خمس مضخات بريطانية تنجز الفتحة في ثلاث ساعات، وثلاث بريطانية مع اثنتين ألمانيتين تنجزها في ساعتين. بالطريقة التقليدية كانت الفتحة الواحدة تحتاج ٦٠ جنديًا وجرافة و٣٠٠ كيلوجرام متفجرات و٥ إلى ٦ ساعات.</span>
+      </li>
+      <li data-time="٥:٣٠ بعد الظهر" data-kicker="العبور" data-show="gap flag">
+        <span class="t">٥:٣٠ بعد الظهر</span><b>آخر موجة مشاة</b>
+        <span class="b">٣٢ ألف جندي عبروا في ١٢ موجة على خمسة معابر بين ٢:٠٥ و٥:٣٠. الحصون تُطوّق واحدًا بعد الآخر، والأعلام تُرفع شرق القناة.</span>
+      </li>
+      <li data-time="٧:٠٠ مساءً" data-kicker="الكباري" data-show="gap flag ferry">
+        <span class="t">٧:٠٠ مساءً</span><b>المعديات قبل الكباري</b>
+        <span class="b">بعد فتح المعابر تأتي المعديات، والكباري الثقيلة بعدها بساعتين: عشر كباري ثقيلة وخمس خفيفة وعشر عائمة و٣٥ معدية، تُركّب كلها تحت نيران المدفعية.</span>
+      </li>
+      <li data-time="٨:٣٠ مساءً" data-kicker="الكباري" data-show="gap flag bridge tanks">
+        <span class="t">٨:٣٠ مساءً</span><b>أول دبابة تعبر</b>
+        <span class="b">أول الدبابات المصرية تعبر إلى الضفة الشرقية على الكباري، ويبدأ المدرع في اللحاق بالمشاة، والطيران الإسرائيلي يحاول ضرب الكباري فلا يصيب منها إلا أجزاء تُصلَح في مكانها.</span>
+      </li>
+      <li data-time="١١:٠٠ مساءً" data-kicker="الليل" data-show="gap flag bridge tanks night">
+        <span class="t">١١:٠٠ مساءً</span><b>الرأس ثابت</b>
+        <span class="b">خمس فرق مشاة على الضفة الشرقية، ونحو ٣٠ ألف جندي بحلول المساء، ثم نحو ألف دبابة مع صباح ٧ أكتوبر. خط بارليف سقط، والقناة صارت في اليد المصرية.</span>
+      </li>
+    </ol>
+
+    <p class="zh-note">التوقيتات بتوقيت القاهرة، وهي من <a href="https://en.wikipedia.org/wiki/Operation_Badr_(1973)">صفحة «عملية بدر»</a> و<a href="https://en.wikipedia.org/wiki/Yom_Kippur_War">مقالة حرب أكتوبر</a> على ويكيبيديا الإنجليزية. بعض الساعات تقديرية لأن المصادر تختلف في دقائقها، وأرقام المدافع والطائرات تُعرض كما وردت فيها لا كرقم نهائي.</p>
+  </div>
+
+  <div class="numband">
+    <div class="nb"><b class="cnt" data-to="70">٧٠</b><span>فتحة في الساتر الترابي، عرض كل واحدة ٧ أمتار</span></div>
+    <div class="nb"><b class="cnt" data-to="1500">١٥٠٠</b><span>متر مكعب من الرمل في كل فتحة</span></div>
+    <div class="nb"><b class="cnt" data-to="450">٤٥٠</b><span>مضخة مياه اشترتها مصر للعبور</span></div>
+    <div class="nb"><b class="cnt" data-to="2">٢</b><span>ساعتان لفتح الفتحة بالطريقة الأسرع</span></div>
+  </div>
+</section>
+
 
 <section id="golan">
   <h2><span class="kicker">الجبهة الثانية</span>الجولان في نفس اليوم</h2>
@@ -1618,6 +1840,7 @@
   <ul class="sources">
     <li><a href="https://www.britannica.com/event/Yom-Kippur-War">Encyclopaedia Britannica: Yom Kippur War</a></li>
     <li><a href="https://en.wikipedia.org/wiki/Yom_Kippur_War">Wikipedia (English): Yom Kippur War</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Operation_Badr_(1973)">Wikipedia (English): Operation Badr (1973)</a></li>
     <li><a href="https://ar.wikipedia.org/wiki/%D8%AD%D8%B1%D8%A8_%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1">ويكيبيديا العربية: حرب أكتوبر</a></li>
     <li><a href="https://en.wikipedia.org/wiki/Taba,_Egypt">Wikipedia (English): Taba, Egypt</a></li>
     <li><a href="https://sis.gov.eg/ar/%D9%85%D8%B5%D8%B1/%D8%A7%D8%B9%D9%8A%D8%A7%D8%AF-%D9%88%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA/%D8%B0%D9%83%D8%B1%D9%89-%D8%B9%D9%88%D8%AF%D8%A9-%D8%B7%D8%A7%D8%A8%D8%A7-%D9%84%D9%84%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9/">الهيئة العامة للاستعلامات: ذكرى عودة طابا للسيادة المصرية</a></li>
@@ -1907,6 +2130,78 @@
   setTimeout(function(){
     if (!fired) targets.forEach(function(el){ el.classList.add('in'); });
   }, 1800);
+})();
+</script>
+<script>
+(function(){
+  var sec = document.getElementById('zero-hour');
+  if(!sec) return;
+  var items = [].slice.call(sec.querySelectorAll('.zh-list li'));
+  var svg = sec.querySelector('.zh-scene svg');
+  var timeEl = sec.querySelector('.zh-time');
+  var kickEl = sec.querySelector('.zh-kicker');
+  var titleEl = sec.querySelector('.zh-title');
+  var bodyEl = sec.querySelector('.zh-body');
+  var rail = sec.querySelector('.zh-rail input');
+  var playBtn = sec.querySelector('.zh-play');
+  var prevBtn = sec.querySelector('.zh-prev');
+  var nextBtn = sec.querySelector('.zh-next');
+  if(!items.length || !rail || !timeEl) return;
+
+  var isAr = (document.documentElement.getAttribute('lang') || '').indexOf('ar') === 0;
+  var L = isAr ? {play:'شغّل العرض', pause:'وقّف العرض'} : {play:'Play', pause:'Pause'};
+  var i = 2, timer = null;
+
+  function text(li, sel){ var el = li.querySelector(sel); return el ? el.textContent : ''; }
+
+  function set(n, quiet){
+    i = Math.max(0, Math.min(items.length - 1, n));
+    var li = items[i];
+    timeEl.textContent = li.getAttribute('data-time') || text(li, '.t');
+    kickEl.textContent = li.getAttribute('data-kicker') || '';
+    titleEl.textContent = text(li, 'b');
+    bodyEl.textContent = text(li, '.b');
+    if(svg) svg.setAttribute('data-show', li.getAttribute('data-show') || '');
+    rail.value = String(i);
+    rail.setAttribute('aria-valuetext', timeEl.textContent);
+    if(prevBtn) prevBtn.disabled = i === 0;
+    if(nextBtn) nextBtn.disabled = i === items.length - 1;
+    if(!quiet && i === items.length - 1) stop();
+  }
+
+  function stop(){
+    if(timer){ clearInterval(timer); timer = null; }
+    if(playBtn){ playBtn.setAttribute('aria-pressed','false'); playBtn.textContent = L.play; }
+  }
+  function start(){
+    if(timer) { stop(); return; }
+    if(i >= items.length - 1) set(0, true);
+    playBtn.setAttribute('aria-pressed','true');
+    playBtn.textContent = L.pause;
+    timer = setInterval(function(){
+      if(i >= items.length - 1){ stop(); return; }
+      set(i + 1);
+    }, 2800);
+  }
+
+  rail.addEventListener('input', function(){ stop(); set(parseInt(rail.value, 10) || 0, true); });
+  if(playBtn) playBtn.addEventListener('click', start);
+  if(prevBtn) prevBtn.addEventListener('click', function(){ stop(); set(i - 1); });
+  if(nextBtn) nextBtn.addEventListener('click', function(){ stop(); set(i + 1); });
+  sec.addEventListener('keydown', function(e){
+    if(e.target === rail) return;
+    if(e.key === 'ArrowLeft' || e.key === 'ArrowRight'){
+      e.preventDefault();
+      stop();
+      var dir = (e.key === 'ArrowRight') ? 1 : -1;
+      if(isAr) dir = -dir;
+      set(i + dir);
+    }
+  });
+
+  sec.classList.add('zh-on');
+  var q = (location.search.match(/[?&]zh=(\d+)/) || [])[1];
+  set(q ? parseInt(q, 10) : 2, true);
 })();
 </script>
 </body>
