@@ -1859,22 +1859,49 @@
 
 <section id="illustrations">
   <h2><span class="kicker">Illustrations</span>Three scenes from the crossing days</h2>
-  <p>Computer-generated illustrations of scenes from the crossing days: artillery striking east of the canal, tanks in the first light, and infantry on the sand wall. Each is labelled an illustration; they are not archive photographs.</p>
+  <p>Computer-generated illustrations of scenes from the crossing days: artillery striking east of the canal, tanks in the first light, and infantry on the sand wall. Each scene appears twice, from two different generations, so you can see it from two angles. Every image is labelled an illustration; none of them is an archive photograph.</p>
   <div class="ilg">
-    <figure class="xfig" id="illus-artillery">
-      <img src="photos/illus-artillery.jpg" alt="Egyptian self-propelled artillery shelling the fortifications east of the canal, with rockets crossing the sky" width="1344" height="756" loading="lazy">
-      <figcaption><span class="xfig-tag">Illustration</span>Egyptian self-propelled artillery shelling the fortifications east of the canal, with rockets crossing the sky above the water.</figcaption>
-    </figure>
-    <figure class="xfig" id="illus-tanks">
-      <img src="photos/illus-tanks.jpg" alt="Egyptian tanks advancing in Sinai in the first light, with smoke rising behind them" width="1344" height="756" loading="lazy">
-      <figcaption><span class="xfig-tag">Illustration</span>Egyptian tanks advancing in Sinai in the first light, with smoke rising behind them.</figcaption>
-    </figure>
-    <figure class="xfig" id="illus-infantry">
-      <img src="photos/illus-infantry.jpg" alt="Egyptian infantry climbing the sand wall on ladders and ropes, with boats at the bank" width="1344" height="756" loading="lazy">
-      <figcaption><span class="xfig-tag">Illustration</span>Egyptian infantry climbing the sand wall on ladders and ropes, with the boats at the bank.</figcaption>
-    </figure>
+    <div class="ilg-scene">
+      <h3 class="ilg-scene-h">Artillery at night</h3>
+      <div class="ilg-pair">
+        <figure class="xfig" id="illus-artillery">
+          <img src="photos/illus-artillery.jpg" alt="Egyptian self-propelled artillery shelling the fortifications east of the canal, with rockets crossing the sky" width="1344" height="756" loading="lazy">
+          <figcaption><span class="xfig-tag">Illustration · first take</span>Egyptian self-propelled artillery shelling the fortifications east of the canal, with rockets crossing the sky above the water.</figcaption>
+        </figure>
+        <figure class="xfig" id="illus-artillery-sdxl">
+          <img src="photos/illus2-artillery.jpg" alt="A tank on a desert road firing at night, with fires burning on the horizon" width="1024" height="1024" loading="lazy">
+          <figcaption><span class="xfig-tag">Illustration · second take</span>A tank on the road firing at night, with fires burning on the horizon.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="ilg-scene">
+      <h3 class="ilg-scene-h">Tanks at dawn</h3>
+      <div class="ilg-pair">
+        <figure class="xfig" id="illus-tanks">
+          <img src="photos/illus-tanks.jpg" alt="Egyptian tanks advancing in Sinai in the first light, with smoke rising behind them" width="1344" height="756" loading="lazy">
+          <figcaption><span class="xfig-tag">Illustration · first take</span>Egyptian tanks advancing in Sinai in the first light, with smoke rising behind them.</figcaption>
+        </figure>
+        <figure class="xfig" id="illus-tanks-sdxl">
+          <img src="photos/illus2-tanks.jpg" alt="Two tanks advancing across the sand, a thick smoke cloud behind them" width="1024" height="1024" loading="lazy">
+          <figcaption><span class="xfig-tag">Illustration · second take</span>Two tanks advancing across the sand, a thick smoke cloud behind them.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="ilg-scene">
+      <h3 class="ilg-scene-h">Infantry on the sand wall</h3>
+      <div class="ilg-pair">
+        <figure class="xfig" id="illus-infantry">
+          <img src="photos/illus-infantry.jpg" alt="Egyptian infantry climbing the sand wall on ladders and ropes, with boats at the bank" width="1344" height="756" loading="lazy">
+          <figcaption><span class="xfig-tag">Illustration · first take</span>Egyptian infantry climbing the sand wall on ladders and ropes, with the boats at the bank.</figcaption>
+        </figure>
+        <figure class="xfig" id="illus-infantry-sdxl">
+          <img src="photos/illus2-infantry.jpg" alt="Infantry climbing the sand wall on ropes through the dust" width="1024" height="1024" loading="lazy">
+          <figcaption><span class="xfig-tag">Illustration · second take</span>Infantry climbing the sand wall on ropes, the dust covering the slope.</figcaption>
+        </figure>
+      </div>
+    </div>
   </div>
-  <p class="xfig-note">These three images are computer-generated illustrations made for this site, not archive photographs; the original photographs are in the <a href="#gallery">Photos and documents</a> section.</p>
+  <p class="xfig-note">These six images are computer-generated illustrations made for this site, not archive photographs; the original photographs are in the <a href="#gallery">Photos and documents</a> section.</p>
 </section>
 
 <section id="gallery">
@@ -2559,16 +2586,21 @@
 </style>
 <style>
 /* ── illustrations gallery ───────────────────────────────────────── */
-.ilg{display:grid; gap:1rem; margin:1.1rem 0 1.4rem}
+.ilg{margin:1.1rem 0 1.4rem}
+.ilg-scene{margin:0 0 1.8rem}
+.ilg-scene:last-child{margin-bottom:0}
+.ilg-scene-h{margin:0 0 .75rem; font-size:1.06rem; font-weight:700; color:#4a4433}
+.ilg-scene-h::after{content:""; display:block; width:2.6rem; height:2px; margin-top:.45rem; background:var(--gold); opacity:.55}
+.ilg-pair{display:grid; gap:1rem}
+.ilg-pair img{aspect-ratio:4/3; object-fit:cover; object-position:center}
 .ilg figure{margin:0; background:#fffdf8; border:1px solid var(--hair); border-radius:.9rem; overflow:hidden}
 .ilg img{display:block; width:100%; height:auto; background:#e7dfd0}
 .ilg figcaption{padding:.7rem .85rem .85rem; font-size:.98rem; line-height:1.75; color:var(--ink2)}
 .ilg .xfig-tag{display:block; margin-bottom:.15rem; font-size:.82rem; font-weight:700; color:var(--gold); letter-spacing:.02em}
 @media (min-width:48rem){
-  .ilg{grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start}
-  .ilg figure:last-child:nth-child(odd){grid-column:1 / -1}
+  .ilg-pair{grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start}
+  .ilg figcaption{font-size:1.02rem}
 }
 </style>
 </body>
 </html>
-
