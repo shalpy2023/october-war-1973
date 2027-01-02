@@ -457,6 +457,7 @@
     <li><a href="#before">Before the war</a></li><li><a href="#road">The road to October</a></li>
     <li><a href="#barlev">Bar-Lev Line</a></li>
     <li><a href="#crossing">The crossing</a></li>
+      <li><a href="#first-strike">The first air strike</a></li>
       <li><a href="#zero-hour">Hour by hour</a></li>
     <li><a href="#golan">The Golan</a></li>
       <li><a href="#golan-map">Golan map</a></li>
@@ -648,6 +649,40 @@
   <p class="xfig-note">These three images are computer-generated illustrations made for this site, not archive photographs; the original photographs are in the <a href="#gallery">Photos and documents</a> section.</p>
 </section>
 
+
+<section id="first-strike">
+  <h2><span class="kicker">Zero hour</span>The first air strike: 2:00 pm</h2>
+  <p>At exactly 2:00 pm on 6 October 1973, and at the same moment on both fronts, more than 200 Egyptian aircraft opened the war. In minutes the strike hit airbases, Hawk batteries, command centres, artillery positions and radar stations in Sinai, and opened the way for 53 minutes of shelling and then a crossing in boats. Here is the detail of the first hour, each figure with its source.</p>
+
+  <figure class="xfig xfig-hero" id="first-strike-fig">
+    <img src="photos/first-strike.jpg" alt="Five Egyptian fighter aircraft flying over palms with thick smoke rising from the bombardment" width="1024" height="1024" loading="lazy">
+    <figcaption><span class="xfig-tag">Illustration</span>Egyptian fighters on their way to targets east of the canal, with smoke rising from the shelling.</figcaption>
+  </figure>
+
+  <div class="stats">
+    <div class="stat"><b>More than 200</b><span>Egyptian aircraft in the first strike</span></div>
+    <div class="stat"><b>48 hours</b><span>out of action: Bir Gifgafa and Bir Thamada airbases</span></div>
+    <div class="stat"><b>About 10</b><span>Hawk batteries destroyed in the strike</span></div>
+    <div class="stat"><b>53 minutes</b><span>of shelling, starting five minutes after the strike</span></div>
+  </div>
+
+  <article class="battle">
+    <h3>The first ten minutes</h3>
+    <dl class="facts">
+      <div><dt>2:00 pm</dt><dd>More than 200 aircraft — MiG-21s, MiG-17s and Su-7s — strike at once: three airbases, Hawk batteries, three command centres, artillery positions and radar stations in Sinai</dd></div>
+      <div><dt>During the strike</dt><dd>Tu-16 bombers fire more than a dozen Kelt missiles, two of them radar-seeking</dd></div>
+      <div><dt>2:05</dt><dd>Artillery opens from nearly 2,000 guns: 53 minutes in four barrages, about 10,500 shells in the first minute alone</dd></div>
+      <div><dt>2:20</dt><dd>The first infantry wave, 4,000 men, begins crossing in about 2,500 dinghies and boats, while the aircraft are on their way back</dd></div>
+      <div><dt>The result</dt><dd>Bir Gifgafa and Bir Thamada out of action for 48 hours, damage at Ras Nasrani and Bir Hasanah, and about ten Hawk batteries, two 175mm artillery batteries and the electronic jamming centre at Umm Khashib destroyed</dd></div>
+      <div><dt>The cost</dt><dd>Egypt acknowledged five aircraft lost in the strike (ten by the end of the day in one account); another account says 18 were shot down and the second wave was cancelled</dd></div>
+    </dl>
+
+    <p>Israel expected the attack at 6 pm, not 2, so most of the troops meant to man the Bar-Lev Line were not in position: only sixteen forts were fully manned, and two partly. The strike came four hours before the time they were waiting for.</p>
+    <p>The most important target was the electronic jamming centre at Umm Khashib. Once it was gone, the Egyptian air force fought the rest of the war without ground-based jamming, because the only other jamming centre in Sinai was at el-Arish, well behind the front.</p>
+    <p>What the two sides disagree on is the price. Egypt acknowledged five aircraft in the strike and ten by the end of the day; Kenneth Pollack wrote that 18 Egyptian aircraft were shot down and that this is what made the command cancel the second wave. In one engagement over Sharm el-Sheikh, two F-4E Phantoms met 28 Egyptian MiGs and shot down seven or eight of them without loss; among the Egyptian pilots killed was Captain Atef Sadat, the president's half-brother.</p>
+    <p class="tsrc">Sources: <a href="https://en.wikipedia.org/wiki/Operation_Badr_(1973)" dir="ltr">Wikipedia (English): Operation Badr (1973)</a> and <a href="https://en.wikipedia.org/wiki/Yom_Kippur_War" dir="ltr">Wikipedia (English): Yom Kippur War</a>.</p>
+  </article>
+</section>
 <section id="zero-hour" data-digits="en">
   <h2><span class="kicker">Hour by hour</span>6 October: from 2 pm to midnight</h2>
   <p>The first day in one place: twelve stops from the morning of 6 October to midnight, Cairo time. Move the slider or play it through, and watch the canal open: the aircraft, then 53 minutes of shelling, then the waves in their boats, then the engineers cutting the sand wall with water, and finally the bridges and the tanks.</p>
@@ -2489,6 +2524,17 @@
   .xfigs.two{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; align-items:start}
   .xfig figcaption{font-size:1.04rem}
 }
+</style>
+<style>
+/* ── first air strike: reserved illustration slot ────────────────── */
+#first-strike .stats{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.55rem; margin:.9rem 0 1.2rem}
+#first-strike .stat{background:var(--card); border:1px solid var(--hair); border-radius:.7rem; padding:.75rem .8rem}
+#first-strike .stat b{display:block; font-size:1.06rem; color:var(--teal); line-height:1.5}
+#first-strike .stat:nth-child(2n) b{color:var(--clay)}
+#first-strike .stat span{display:block; font-size:.85rem; color:var(--ink2); line-height:1.6; margin-top:.15rem}
+@media (min-width:48rem){ #first-strike .stats{grid-template-columns:repeat(4,minmax(0,1fr))} }
+.fig-slot{display:flex; align-items:center; justify-content:center; min-height:15rem; background:#efe7d7; color:#8b8574; font-size:.95rem; letter-spacing:.02em; border-bottom:1px dashed var(--hair)}
+@media (min-width:48rem){ .fig-slot{min-height:20rem} }
 </style>
 </body>
 </html>
