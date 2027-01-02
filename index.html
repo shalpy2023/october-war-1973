@@ -509,6 +509,7 @@
     <li><a href="#numbers">بالأرقام</a></li>
     <li><a href="#balance">ميزان القوى</a></li>
     <li><a href="#losses">الخسائر</a></li>
+    <li><a href="#illustrations">رسوم توضيحية</a></li>
     <li><a href="#gallery">صور ووثائق</a></li>
       <li><a href="#quiz">اختبر معلوماتك</a></li>
       <li><a href="#sources">المصادر</a></li>
@@ -1939,6 +1940,26 @@
   </div>
 </section>
 
+<section id="illustrations" data-digits="ar">
+  <h2><span class="kicker">رسوم توضيحية</span>ثلاث لوحات من أيام العبور</h2>
+  <p>لوحات مولّدة بالحاسب تصوّر مشاهد من أيام العبور: المدفعية وهي تضرب شرق القناة، والدبابات مع أول ضوء، والمشاة على الساتر الترابي. كل واحدة معلَّمة «رسم توضيحي»، وهي ليست صورًا أرشيفية.</p>
+  <div class="ilg">
+    <figure class="xfig" id="illus-artillery">
+      <img src="photos/illus-artillery.jpg" alt="مدفعية مصرية ذاتية الحركة تضرب التحصينات شرق القناة، وصواريخ تعبر السماء" width="1344" height="756" loading="lazy">
+      <figcaption><span class="xfig-tag">رسم توضيحي</span>مدفعية مصرية ذاتية الحركة تضرب التحصينات شرق القناة، وصواريخ تعبر السماء فوق المياه.</figcaption>
+    </figure>
+    <figure class="xfig" id="illus-tanks">
+      <img src="photos/illus-tanks.jpg" alt="دبابات مصرية تتقدم في سيناء مع أول ضوء، والدخان يتصاعد خلفها" width="1344" height="756" loading="lazy">
+      <figcaption><span class="xfig-tag">رسم توضيحي</span>دبابات مصرية تتقدم في سيناء مع أول ضوء، والدخان يتصاعد خلفها.</figcaption>
+    </figure>
+    <figure class="xfig" id="illus-infantry">
+      <img src="photos/illus-infantry.jpg" alt="مشاة مصريون يصعدون الساتر الترابي بالسلالم والحبال، والزوارق على الضفة" width="1344" height="756" loading="lazy">
+      <figcaption><span class="xfig-tag">رسم توضيحي</span>مشاة مصريون يصعدون الساتر الترابي بالسلالم والحبال، والزوارق على الضفة.</figcaption>
+    </figure>
+  </div>
+  <p class="xfig-note">اللوحات الثلاث رسوم توضيحية مولّدة بالحاسب لهذا الموقع، وليست صورًا أرشيفية؛ الصور الفوتوغرافية الأصلية في قسم <a href="#gallery">صور ووثائق</a>.</p>
+</section>
+
 <section id="gallery">
   <h2><span class="kicker">المصدر والحقوق</span>صور ووثائق</h2>
   <p>كل صورة هنا مذكور تحتها مصدرها ورخصة استخدامها، وكل وثيقة مربوطة بنصها المنشور عند جهة رسمية. الصور كلها ملكية عامة ما عدا واحدة، وهي مذكورة برخصتها، ولا صورة منها لعمل فني معاصر.</p>
@@ -2661,6 +2682,18 @@
 @media (min-width:48rem){ #first-strike .stats{grid-template-columns:repeat(4,minmax(0,1fr))} }
 .fig-slot{display:flex; align-items:center; justify-content:center; min-height:15rem; background:#efe7d7; color:#8b8574; font-size:.95rem; letter-spacing:.02em; border-bottom:1px dashed var(--hair)}
 @media (min-width:48rem){ .fig-slot{min-height:20rem} }
+</style>
+<style>
+/* ── illustrations gallery ───────────────────────────────────────── */
+.ilg{display:grid; gap:1rem; margin:1.1rem 0 1.4rem}
+.ilg figure{margin:0; background:#fffdf8; border:1px solid var(--hair); border-radius:.9rem; overflow:hidden}
+.ilg img{display:block; width:100%; height:auto; background:#e7dfd0}
+.ilg figcaption{padding:.7rem .85rem .85rem; font-size:.98rem; line-height:1.75; color:var(--ink2)}
+.ilg .xfig-tag{display:block; margin-bottom:.15rem; font-size:.82rem; font-weight:700; color:var(--gold); letter-spacing:.02em}
+@media (min-width:48rem){
+  .ilg{grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start}
+  .ilg figure:last-child:nth-child(odd){grid-column:1 / -1}
+}
 </style>
 </body>
 </html>
